@@ -1,0 +1,40 @@
+# Medical genomics course
+In this course, you will learn the basics of medical genomics, with a special focus on cancer genomics, through lectures, practicals, and projects
+
+# What you'll learn
+- medical genomic concepts 
+- knowledge of resources (references, databases, workflow repositories)
+- sequencing techniques
+
+# Prerequisites
+- basics of molecular biology
+- basics of next-generation sequencing and chip sequencing
+- R scripting
+
+# Course organization
+## Lectures
+- Genomics
+- Transcriptomics, multi-omics and beyond
+- Metabolomics
+- Epigenomics
+
+## Practicals
+- Developing and deploying an open-source medical genomic bioinformatic workflow
+- Performing a multi-omic analysis of cancer data with R
+
+## Projects
+Several projects will be proposed to process (bioinformatic workflow development) and analyze cancer data, related to the interests of researchers of the International Agency for Research on Cancer - WHO (rare cancers, pan-cancer analyses, intra-tumor heterogeneity and evolution). Students will work in small groups (~4-5 people). Weekly meetings (in person or remotely) will take place with the supervisor. A final project restitution and debriefing will be held at the end of the module.
+
+# Resources
+## Domain-Specific programming Languages for bioinformatic workflows
+- [nextflow](https://www.nextflow.io/)
+- [snakemake](https://snakemake.readthedocs.io/en/v4.5.0/#)
+- [wdl](https://openwdl.org/)
+## Workflows
+- [GATK Best practices](https://gatk.broadinstitute.org/hc/en-us/articles/360035894751)
+- nextflow: [nf-core](https://nf-co.re/), [IARCbioinfo](https://github.com/IARCbioinfo/IARC-nf)
+- snakemake: [snakemake-workflows](https://github.com/snakemake-workflows/docs)
+- wdl: [GATK](https://github.com/gatk-workflows)
+## Cancer genomics
+- [TCGA](https://www.cancer.gov/about-nci/organization/ccg/research/structural-genomics/tcga)
+- [Rare cancers genomics initiative](http://rarecancersgenomics.com/)
