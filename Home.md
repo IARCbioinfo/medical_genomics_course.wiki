@@ -19,7 +19,7 @@ In this course, you will learn the basics of medical genomics, with a special fo
 - Epigenomics
 
 ## Practicals
-- Developing and deploying an open-source medical genomic bioinformatic workflow
+- [Developing and deploying an open-source medical genomic bioinformatic workflow](https://github.com/nalcala/medical_genomics_course/wiki/Practical-1)
 - Performing a multi-omic analysis of cancer data with R
 
 ## Projects
