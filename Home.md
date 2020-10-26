@@ -25,13 +25,13 @@ metabolite identification and metabolic pathway analysis
 - [Performing a multi-omic analysis of cancer data with R](https://github.com/nalcala/medical_genomics_course/wiki/Practical-2)
 
 ## Projects
-Several projects will be proposed to process (bioinformatic workflow development) and analyze cancer data, related to the interests of researchers of the International Agency for Research on Cancer - WHO (rare cancers, pan-cancer analyses, intra-tumor heterogeneity and evolution). Students will work in small groups (~4-5 people). Weekly meetings (in person or remotely) will take place with the supervisor. A final project restitution and debriefing will be held at the end of the module.
+Several projects will be proposed to process (bioinformatic workflow development) and analyze cancer data, related to the interests of researchers of the International Agency for Research on Cancer - WHO. Students will work in small groups (~4-5 people). Weekly meetings (in person or remotely) will take place with the supervisor. A final project restitution and debriefing will be held at the end of the module.
 
 - [Project 1: Building a transcriptomic map of small intestine neuroendocrine neoplasms](https://github.com/nalcala/medical_genomics_course/wiki/Project-1) 
-- Project 2: Building a methylation map and multi-omic map for lung cancer 
-- Project 3: Creating a gistic workflow for CNV data
-- Project 4: Testing deconvolution methods
-- Project 5: Metabolomics
+- [Project 2: Building a methylation map and multi-omic map for lung cancers](https://github.com/nalcala/medical_genomics_course/wiki/Project-2)
+- [Project 3: Creating a workflow to identify recurrent somatic copy number alterations](https://github.com/nalcala/medical_genomics_course/wiki/Project-3)
+- [Project 4: Testing deconvolution methods for transcriptomic data](https://github.com/nalcala/medical_genomics_course/wiki/Project-4)
+- [Project 5: Metabolomics](https://github.com/nalcala/medical_genomics_course/wiki/Project-5)
 
 # Resources
 ## Domain-Specific programming Languages for bioinformatic workflows
