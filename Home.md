@@ -35,6 +35,9 @@ Several projects will be proposed to process (bioinformatic workflow development
 - [Project 5: Metabolomics](https://github.com/nalcala/medical_genomics_course/wiki/Project-5)
 
 # Resources
+
+## Don't forget to join the Slack channel!
+
 ## Domain-Specific programming Languages for bioinformatic workflows
 - [nextflow](https://www.nextflow.io/)
 - [snakemake](https://snakemake.readthedocs.io/en/v4.5.0/#)
