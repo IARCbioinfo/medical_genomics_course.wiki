@@ -2,6 +2,10 @@
 - performing uni-omic and multi-omic molecular classifications
 - interpreting the results and finding clinical implications
 
+## Prerequisites
+- R and python (v>3.0) installed
+- [MOFA+ installed](https://biofam.github.io/MOFA2/installation.html)
+
 ## Steps
 ### Getting everything ready
 - RNA-seq preprocessing
