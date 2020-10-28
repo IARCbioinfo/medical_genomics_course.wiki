@@ -3,16 +3,24 @@
 - interpreting the results and finding clinical implications
 
 ## Steps
+### Getting everything ready
 - RNA-seq preprocessing
 - DNA Methylation preprocessing
 - MOFA object creation
 - MOFA run settings
+### Training the model
 - MOFA run
+### Quality control
 - MOFA variation explained
 - MOFA LF outliers
 - MOFA factors QC
+### Analysis and interpretation
 - MOFA plot LF1-LF2
 - MOFA LFs weights
+- LFs and clinical data
+- Clustering
+- GSEA
+
 
 ## Resources
 - [MOFA article](https://www.embopress.org/doi/full/10.15252/msb.20178124) and [MOFA+ article](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-02015-1)
