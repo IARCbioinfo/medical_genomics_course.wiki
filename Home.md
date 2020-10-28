@@ -1,5 +1,5 @@
 # Medical genomics course
-In this course, you will learn the basics of medical genomics, with a special focus on cancer genomics, through lectures, practicals, and projects
+In this course, you will learn the basics of medical genomics, with a special focus on cancer genomics, through **lectures**, **practicals**, and **projects**
 
 <img src="https://github.com/nalcala/medical_genomics_course/blob/main/.wiki/Slide_genomics_v3.png" width="800">
 
