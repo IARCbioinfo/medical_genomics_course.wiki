@@ -10,6 +10,7 @@ In this course, you will learn the basics of medical genomics, with a special fo
 - basics of molecular biology
 - basics of next-generation sequencing and chip sequencing
 - R scripting
+- basics of programming
 
 # Course organization
 ## Lectures
