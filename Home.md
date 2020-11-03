@@ -19,7 +19,7 @@ In this course, you will learn the basics of medical genomics, with a special fo
 # Course organization
 ## Lectures
 1. **Genomics**: germline and somatic variation (SNVs, indels, structural variants, mutational signatures, cf DNA), resources (genome references, annotation, databases), sequencing strategies (whole-genome sequencing, whole-exome sequencing, arrays)
-2. **Transcriptomics, multi-omics and beyond**: heterogeneity and microenvironment, resources (tissue expression reference databases), sequencing strategies (bulk, single-cell), deconvolution, multi-omic integration, deep learning and integration with image analysis
+2. [**Transcriptomics, multi-omics and beyond**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Medical_Genomics_Lecture2_RNAseq_alcalan_4Nov2020.pdf): heterogeneity and microenvironment, resources (tissue expression reference databases), sequencing strategies (bulk, single-cell), deconvolution, multi-omic integration, deep learning and integration with image analysis
 3. **Metabolomics**: metabolome and biomarkers, resources (databases, workflow repositories and cloud resources), NMR, mass-spectrometry,
 metabolite identification and metabolic pathway analysis
 4. **Epigenomics**: chromatin and histone modification, resources (annotations and databases for tissue-specific profiles), ATAC-seq, bisulfite sequencing, methylation arrays, methylation quantification, peak calling, differentially methylated positions and regions, deconvolution and identification of cell types, inference of environmental risk factors
@@ -40,7 +40,7 @@ Several projects will be proposed to process (bioinformatic workflow development
 
 # Resources
 
-## Don't forget to join the Slack channel!
+## Don't forget to join the Slack channel: https://join.slack.com/t/medicalgenomi-wkc1941/shared_invite/zt-imf2vepv-GK7MLJ~qhgjKIuVkjnu9mg
 
 ## Domain-Specific programming Languages for bioinformatic workflows
 - [nextflow](https://www.nextflow.io/)
