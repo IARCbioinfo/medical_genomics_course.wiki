@@ -37,7 +37,7 @@ Several projects will be proposed to process (bioinformatic workflow development
 - [Project 2: Building a methylation map and multi-omic map for lung cancers](https://github.com/nalcala/medical_genomics_course/wiki/Project-2)
 - [Project 3: Creating a workflow to identify recurrent somatic copy number alterations](https://github.com/nalcala/medical_genomics_course/wiki/Project-3)
 - [Project 4: Testing deconvolution methods for transcriptomic data](https://github.com/nalcala/medical_genomics_course/wiki/Project-4)
-- [Project 5: Metabolomics](https://github.com/nalcala/medical_genomics_course/wiki/Project-5)
+- [Project 5: Metabolomics](https://github.com/adam-amara/Metabolomics-tutorial)
 
 # Resources
 
