@@ -46,11 +46,13 @@ Several projects will be proposed to process (bioinformatic workflow development
 - [nextflow](https://www.nextflow.io/)
 - [snakemake](https://snakemake.readthedocs.io/en/v4.5.0/#)
 - [wdl](https://openwdl.org/)
-## Workflows
+## Tools and Workflows
 - [GATK Best practices](https://gatk.broadinstitute.org/hc/en-us/articles/360035894751)
 - nextflow: [nf-core](https://nf-co.re/), [IARCbioinfo](https://github.com/IARCbioinfo/IARC-nf)
 - snakemake: [snakemake-workflows](https://github.com/snakemake-workflows/docs)
 - wdl: [GATK](https://github.com/gatk-workflows)
+- jupyter notebook: [jupyter](https://jupyter.org)
+- binder [binder](https://mybinder.org)
 ## Cancer genomics
 - [TCGA](https://www.cancer.gov/about-nci/organization/ccg/research/structural-genomics/tcga)
 - [Rare cancers genomics initiative](http://rarecancersgenomics.com/)
