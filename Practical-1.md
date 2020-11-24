@@ -51,8 +51,8 @@ If you have anaconda or (miniconda) continue the setup process following the ins
 </ol>
 
 ### **Case 3 (any other case):**
-Follow the official instructions:
-- [Nextflow installed](https://www.nextflow.io/docs/latest/getstarted.html)
+Follow the official miniconda install instructions:
+- [Conda install](https://docs.conda.io/en/latest/miniconda.html)
 
 ## Resources
 
