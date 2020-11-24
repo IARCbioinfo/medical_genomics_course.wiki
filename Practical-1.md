@@ -159,7 +159,13 @@ You will adapt the previous pipeline to quantify RNAseq from dataset [SRP156394]
 
 **c)** Ensure that the work directory is set to a folder appropriate for handling large data
 
-**d)** Adapt the Channel to retrieve data directly from SRA
+**d)** Adapt the Channel to retrieve data directly from SRA (restrict to a few files; students can use different ones)
 
+**e)** Run!
+
+<span style='color:#0000b3'>**Question 8:**</span>  Check the work directory during runtime
+- where are the files downloaded?
+- how can we access the current output (stdout) of the salmon run? how many fragments have been processed so far?
+- what is the current resource usage (memory and cpu) on your machine? 
 
 
