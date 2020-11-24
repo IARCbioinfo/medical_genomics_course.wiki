@@ -26,8 +26,8 @@ In this course, you will learn the basics of medical genomics, with a special fo
 
 
 ## Practicals
-- [Developing and deploying an open-source medical genomic bioinformatic workflow](https://github.com/nalcala/medical_genomics_course/wiki/Practical-1)
-- [Performing a multi-omic analysis of cancer data with R](https://github.com/nalcala/medical_genomics_course/wiki/Practical-2)
+- [TP1: Developing and deploying an open-source medical genomic bioinformatic workflow](https://github.com/nalcala/medical_genomics_course/wiki/Practical-1)
+- [TP2: Performing a multi-omic analysis of cancer data with R](https://github.com/nalcala/medical_genomics_course/wiki/Practical-2)
 
 ## Projects
 Several projects will be proposed to process (bioinformatic workflow development) and analyze cancer data, related to the interests of researchers of the International Agency for Research on Cancer - WHO. Students will work in small groups (~4-5 people). Weekly meetings (in person or remotely) will take place with the supervisor. A final project restitution and debriefing will be held at the end of the module.
