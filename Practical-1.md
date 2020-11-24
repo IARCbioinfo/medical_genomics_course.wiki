@@ -12,10 +12,6 @@ If you are using conda for the first time, you will need to initialize conda, ex
 export PATH=$PATH:/opt/anaconda3/bin
 conda init bash
 ```
-To reduce environment building time, you might also want to change the channel priority (avoids back and forth between channels)
-
-`conda config --set channel_priority strict`
-
 
 Then,
 <ol>
@@ -63,33 +59,33 @@ You can have a look at the [NextFlow tutorial](https://seqera.io/training/). And
 
 <span style='color:#0000b3'>**Question 1:**</span> 
 
-**a)** Create a working directory and clone inside the github repository https://github.com/IARCbioinfo/data_test.git. 
+**a)** Create a working directory, and clone inside it the github repository https://github.com/IARCbioinfo/data_test.git (command `git clone`). 
 
 **b)** A data test set is particularly useful to develop bioinformatics tools. Can you explain why? 
 
 <span style='color:#0000b3'>**Question 2:**</span> 
 
-**a)** Browse the repository https://github.com/IARCbioinfo/RNAseq-nf.
+**a)** Browse the repository https://github.com/IARCbioinfo/fastqc-nf for information on how to run the pipeline using conda on some of the test data from https://github.com/IARCbioinfo/data_test
 
 **b)** Run the pipeline.
 
 **Expected outputs:**
 
-`[4b/a37d19] process > fastqc_pretrim (NA06984_T_RG1) [100%] 3 of 3 ✔
-[4a/5fe731] process > alignment (NA06984_T_RG1)      [100%] 3 of 3 ✔
-[63/12a97e] process > RSEQC (NA06984_T_RG1)          [100%] 3 of 3 ✔
-[-        ] process > RSEQCsplit                     -
-[a4/1afaec] process > quantification (NA06984_T_RG1) [100%] 3 of 3 ✔
-[52/de307e] process > multiqc_pretrim (all)          [100%] 1 of 1 ✔
-[97/96c127] process > multiqc_posttrim (all)         [100%] 1 of 1 ✔
-Completed at: 19-Nov-2020 09:08:47
-Duration    : 15m 13s
-CPU hours   : 0.1
-Succeeded   : 14`
+```[4b/a37d19] process > fastqc_pretrim (NA06984_T_RG1) [100%] 3 of 3 ✔
+[f9/f275c7] process > fastqc (NA06984_T_1.fastq)     [100%] 8 of 8 ✔
+[9b/f34b11] process > multiqc (multiqc)              [100%] 1 of 1 ✔
+Completed at: 24-nov.-2020 11:06:06
+Duration    : 3m 15s
+CPU hours   : (a few seconds)
+Succeeded   : 9
+```
+*Note: conda env creation takes some time*
 
-<span style='color:#0000b3'>**Question 3:**</span> While the pipeline is running ...
+## Create your first nextflow script
 
-Try to create your first Nexflow script. Call it "HelloWorld.nf". This script should contain:
+<span style='color:#0000b3'>**Question 3:**</span> Try to create your first Nexflow script. 
+
+Call it "HelloWorld.nf". This script should contain:
 
 **a)** A parameter named greeting equivalent to "Hello world!" and a queue channel built from the previous parameter;
 
