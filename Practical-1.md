@@ -113,13 +113,13 @@ You will create a pipeline aiming at mapping RNAseq paired reads to a reference 
 
 <span style='color:#0000b3'>**Question 4:**</span>  [Salmon](https://salmon.readthedocs.io/en/latest/) will be used as a pseudo aligner tool.
 <ol>
-<li> Create an `environment.yml` file specifying that Salmon is requested. 
+<li> Create an `environment.yml` file specifying the Salmon dependency (see the anaconda cloud at https://anaconda.org/ to find available packages, versions, and their corresponding conda channels). 
 <li> To use the command <code>-profile conda</code>, you should create a <code>nextflow.config</code> file.
 </ol>
 
 
 
-<span style='color:#0000b3'>**Question 5:**</span>  Create a Nextflow script allowing indexing the reference genome with Salmon.
+<span style='color:#0000b3'>**Question 5:**</span>  Create a Nextflow script allowing indexing the reference genome with Salmon (see Salmon doc for usage).
 
 **a)** Use the directive `publishDir` to **copy** the output files in a folder named `INDEX`;
 
@@ -131,23 +131,20 @@ You will create a pipeline aiming at mapping RNAseq paired reads to a reference 
 
 **a)** Write a new process in the previous script;
 
-**b)** Create an input section including the index and the read;
+**b)** Create an input section including the index and the reads;
 
-**c)** The output from the indexing process must be converted into a parameter;
+**c)** Create a directive specifying the number of threads (CPUs) to use;
 
-**d)** Create a directive specifying the number of CPUs to use;
-
-**e)** The output files should be in a directory named `Alignments`
+**d)** The output files should be in a directory named `Quantification`
 
 **Expected outputs:**
 
-`N E X T F L O W  ~  version 20.10.0
-Launching `alignment_transcriptome.nf` [magical_franklin] - revision: 53a3dd9b56
-executor >  local (4)
-[46/7bdec3] process > IndexRef (1) [100%] 1 of 1 ✔
-[93/3f625d] process > Mapping (1)  [100%] 3 of 3 ✔
-`
+```
+N E X T F L O W  ~  version 20.10.0
+Launching `Salmon.nf` [lethal_wright] - revision: 6507edfc84
+executor >  local (3)
+[26/346a47] process > index       [100%] 1 of 1, cached: 1 ✔
+[fa/2c458b] process > quantif (1) [100%] 3 of 3 ✔
+```
 <span style='color:red'>**Question 7:**</span> How many reads have been mapped for the sample NA06984_T_RG1?
 
-<span style='color:#0000b3'>**Question Bonus:**</span> 
-Do you have a better idea than creating a parameter targetting the index folder? How can the output channel from the indexing process, can be used in order to run the quantification process **for each** sample?
