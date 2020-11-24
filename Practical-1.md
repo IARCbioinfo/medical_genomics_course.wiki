@@ -1,40 +1,43 @@
 # Practical 1: Developing and deploying an open-source medical genomic bioinformatics workflow
 
 - use the Nextflow DSL to run parallel, scalable analyses on High Performance Computing and cloud computing facilities
-- efficient use of github for open-source development and Continuous Integration automated tests
 - reliance on conda and docker/singularity containers for reproducibility
+- efficient use of github for open-source development and Continuous Integration automated tests
 
 ## Prerequisites
-**Case 1 You are on an INSA machine:**
+### **Case 1 You are on an INSA machine (physically or through ssh):**
+
+If you are using conda for the first time, you will need to initialize conda, exit and reconnect
+```
+export PATH=$PATH:/opt/anaconda3/bin
+conda init bash
+```
+To reduce environment building time, you might also want to change the channel priority (avoids back and forth between channels)
+
+`conda config --set channel_priority strict`
+
+
+Then,
 <ol>
 <li> Create a conda environment eg.
  
  `conda create -n nf_tp1`
 
+<li> Activate the environment you just created
+ 
+ `conda activate nf_tp1`
+
+
 <li> Install Nextflow through the following command: 
         
 `conda install -c bioconda nextflow`
-
-<li> Install Singularity such as:
-
-`conda install -c conda-forge singularity`
-<li> Install the pseudo aligner Salmon:
-
-`conda install -c bioconda salmon`
-
-Check if the package is correctly installed running: `salmon --version` in a terminal the expected output is `version : 0.8.1`, if not try `conda install -c bioconda/label/cf201901 salmon`.
 </ol>
 
+### **Case 2 You are working locally on your own Linux machine (or on a Linux VM):**
+If you have anaconda or (miniconda) continue the setup process following the instructions given for the first case.
 
-**Case 2 You are working locally on your own Linux machine (or on a Linux VM):**
 <ol>
-<li> Check your version of java:
-
-`java version`
-
-If you don't have java or if you have a version lower than 8 please run the following command: `sudo apt-get install openjdk-8-jre`
-
-<li> If you have anaconda or (miniconda) continue the setup process following the instructions given for the first case.
+<li> 
     Otherwise install miniconda:
     <ol>
     <li>Download miniconda:
@@ -43,21 +46,20 @@ If you don't have java or if you have a version lower than 8 please run the foll
     <li> Install miniconda eg. 
 `bash /home/username/miniconda.sh`
     <li> Export the path eg. `export PATH=$PATH:/miniconda3/bin` (or edit the .bashrc file)
-    <li> Init conda: `conda init`
-    <li> Restart a new terminal and continue the setup process with the instructions given for the first case.
+    <li> Follow the instructions from Case 1
     </ol>
 </ol>
 
-**Case 3 Any of these solutions work:**
+### **Case 3 (any other case):**
 Follow the official instructions:
 - [Nextflow installed](https://www.nextflow.io/docs/latest/getstarted.html)
 
-**In ANY case:**
-Have a look at the [NextFlow tutorial](https://seqera.io/training/). 
+## Resources
 
-*What is [singularity](https://sylabs.io/guides/3.6/user-guide/)?* *Maybe to delete if we use conda.*
+You can have a look at the [NextFlow tutorial](https://seqera.io/training/). And the official [Nextflow documentation](https://www.nextflow.io/docs/latest/index.html)
 
-## How to use the available resources?
+
+## How to use publicly available workflows?
 
 <span style='color:#0000b3'>**Question 1:**</span> 
 
