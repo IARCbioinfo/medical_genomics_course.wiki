@@ -143,7 +143,7 @@ You will create a pipeline aiming at mapping RNAseq paired reads to a reference 
 N E X T F L O W  ~  version 20.10.0
 Launching `Salmon.nf` [lethal_wright] - revision: 6507edfc84
 executor >  local (3)
-[26/346a47] process > index       [100%] 1 of 1, cached: 1 ✔
+[26/346a47] process > index       [100%] 1 of 1 ✔
 [fa/2c458b] process > quantif (1) [100%] 3 of 3 ✔
 ```
 <span style='color:red'>**Question 7:**</span> How many reads have been mapped for the sample NA06984_T_RG1?
