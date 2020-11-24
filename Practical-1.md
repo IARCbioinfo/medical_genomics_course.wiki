@@ -148,3 +148,18 @@ executor >  local (3)
 ```
 <span style='color:red'>**Question 7:**</span> How many reads have been mapped for the sample NA06984_T_RG1?
 
+## Process the lung tumor data from Lhadda et al. 2019
+You will adapt the previous pipeline to quantify RNAseq from dataset [SRP156394](https://www.ncbi.nlm.nih.gov/sra?term=SRP156394)
+
+<span style='color:#0000b3'>**Question 8:**</span>  Create a Nextflow script to quantify the sets of paired reads from an SRA dataset using Salmon:
+
+**a)** Download a pre-built partial decoy transcriptome reference (see salmon documentation) into an appropriate folder
+
+**b)** Adapt your previous script to use this index instead of generating a new one
+
+**c)** Ensure that the work directory is set to a folder appropriate for handling large data
+
+**d)** Adapt the Channel to retrieve data directly from SRA
+
+
+
