@@ -4,6 +4,10 @@
 - reliance on conda and docker/singularity containers for reproducibility
 - efficient use of github for open-source development and Continuous Integration automated tests
 
+## Lecture
+
+The slides are available [here](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Medical_Genomics_TP1_Nextflow_alcalan_23Nov2020.pdf).
+
 ## Prerequisites
 ### **Case 1 You are on an INSA machine (physically or through ssh):**
 
