@@ -5,6 +5,7 @@
 ## Prerequisites
 - R and python (v>3.0) installed
 - [MOFA+ installed](https://biofam.github.io/MOFA2/installation.html)
+- [DESeq2 installed](http://bioconductor.org/packages/release/bioc/html/DESeq2.html)
 
 ## Steps
 ### Getting everything ready
