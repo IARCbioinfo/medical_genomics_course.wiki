@@ -17,7 +17,7 @@ Light understanding of the two practicals:
 
 ## **Steps**
 1. download the gene expression matrices and methylation beta-values matrices (link to be given by supervisor)
-2. pre-process (normalization, variance filtering) the data 
+2. pre-process the data (variance normalization of RNA-seq read counts, variance filtering of features) 
 3. perform unsupervised analyses (MOFA2, UMAP, clustering)
 4. compare with clinical data
 
