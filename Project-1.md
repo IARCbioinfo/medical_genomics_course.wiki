@@ -24,7 +24,8 @@ Light understanding of the two practicals:
 
 ## **Expected difficulties**
 Storage (100+ RNA-seq ~1Tb) and computation (STAR requires 40-50Gb RAM, HPC Required, long processing time-parallelization is key).
-**Solutions**:
+
+**Tips**:
 - downloading and processing by small batches necessary, prioritizing primary tumors
 - adapt memory and cpu specifications to the cluster (see params files; also see -qs and -bg nextflow options)
 - might be better to explore the processed read counts given as supplement of the dataset while the pipelines are running (available https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98894)
