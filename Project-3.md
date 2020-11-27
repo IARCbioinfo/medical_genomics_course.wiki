@@ -1,11 +1,11 @@
-# **Project 3: Creating a workflow to detect CNV recurrence**
+# **Project 3: Creating a bioinformatic workflow to detect recurrent copy number variants**
 
 ## **Background**
 
-Many cancers are at least partly initiated by somatic copy number alterations. An important aspect of CNV anaysis is determining which events are driving the tumor and which are just passengers that have no influence on tumor growth. A major technique to do so is to identify recurrent events in a cohort, that is, events that are reported in multiple individuals. 
+Many cancers are at least partly initiated by somatic copy number variants (CNVs), where parts of the genome are duplicated (for example going from diploid with 2 copies of each gene to 3 or more copies) or lost (for example going from diploid to haploid). In particular, the very aggressive malignant pleural mesothelioma is known to be strongly influenced by CNVs ([Bueno et al. Nature Genetics 2016](https://www.nature.com/articles/ng.3520)). An important aspect of CNV anaysis is determining which events are driving the tumor and which are just passengers that have no influence on tumor growth. A major technique to do so is to identify recurrent events in a cohort, that is, events that are reported in multiple individuals. 
 
 ## **Data**
-- copy number calls for 76 exomes (TCGA MESO cohort), available at 
+- copy number variation files for ~80 samples (TCGA MESO cohort), available at https://portal.gdc.cancer.gov/
 
 ## **Requirements**
 - basic bash scripting (running a software in command line)
@@ -13,21 +13,17 @@ Many cancers are at least partly initiated by somatic copy number alterations. A
 - possibly more advanced bash, R, python, or perl scripting for manipulating input files (e.g., selecting columns)
 
 ## **Steps**
-1. download the gene expression matrices and methylation beta-values matrices (link to be given by supervisor)
-2. pre-process (normalization, variance filtering) the data 
-3. perform unsupervised analyses (MOFA2, UMAP, clustering)
-4. compare with clinical data
-
-- testing the gistic software
-- implementing in Nextflow
-- running on small cohort
-- analyzing the results
+1. download the CNV segmentation files
+2. download and test software [GISTIC2](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2011-12-4-r41) (see [documentation](https://portals.broadinstitute.org/cgi-bin/cancer/publications/view/216)), familiarizing with CNV segmentation files and GISTIC's input format
+3. write a nextflow pipeline, following the IARCbioinfo template ([IARCbioinfo/template-nf](https://github.com/IARCbioinfo)). The script would require (1) a process to gather CNV segmentation files and create and return a GISTIC input file; (2) a process that runs GISTIC; (3) optionally, a process that produces summary plots (e.g., using [ACNViewer](https://github.com/FJD-CEPH/aCNViewer)). 
+4. running the script on the mesothelioma cohort
+5. analyzing the results: which regions/genes are recurrently altered? does it match your expectations (Bueno et al. Nature Genetics 2016)? 
 
 ## **Expected difficulties**
 - coding in Nextflow
 
 **Tips**:
-- look at examples (e.g., ), possibly using them as a starting point instead of doing it from scratch
+- look at examples of nextflow pipelines (e.g., [IARCbioinfo/fastqc-nf](https://github.com/IARCbioinfo/fastqc-nf)), possibly using them as a starting point instead of doing it from scratch
 
 ## Resources
 - [Nextflow documentation](https://www.nextflow.io/docs/latest/index.html)
