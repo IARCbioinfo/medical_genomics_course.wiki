@@ -1,6 +1,32 @@
-**Project 2: Building a methylation map and multi-omic map for lung cancer**
-- **Background**: the lungNENomics project aims to characterize lung neuroendocrine neoplasms. An important step is to integrate the NEN data with that of other more common lung cancer types (adenocarcinoma, squamous cell carcinoma).
-- **Requirements**: light understanding of the two practicals (launching nextflow pipeline, analysing data with MOFA and UMAP), understanding of basics of epigenetics and methylation (course 4)
-- **Steps**: retrieve process data with IARCbioinfo methylation workflow, analyze (unsupervised analysis), compare with clinical data
-- **Expected difficulties**: needs some computation power (memory) for Preprocessing (R script requires ~1Gb RAM/100 samples, might crash on a simple desktop)
+# **Project 2: Building a methylation map and multi-omic map for lung cancer**
 
+## **Background**
+
+<img src="https://github.com/nalcala/medical_genomics_course/blob/main/.wiki/lungNENomics.png" width="800">
+
+The [lungNENomics](http://rarecancersgenomics.com/lungnenomics/) project aims to characterize lung neuroendocrine neoplasms (LNENs), in particular by generating tumor maps that summarize the diverse molecular profiles of lung cancers. Although we recently generated such a map for LNENs based on transcriptomic data ([Gabriel, Mathian *et al*. *Gigascience*, 2020](https://academic.oup.com/gigascience/article/9/11/giaa112/5943495)), the relationship between these rare cancers and more common lung cancers (adenocarcinoma, squamous cell carcinoma) is still mysterious, .and other molecular data types that are also informative about molecular groups-in particular epigenomic data-need to be included.
+
+## **Data**
+- raw read counts of gene transcriptomes (RNA-seq) for 240 LNENs (pulmonary carcinoids, large cell neuroendocrine carcinoma, small cell lung cancer), ~500 adenocarcinoma, and ~500 squamous cell carcinoma
+- beta-values of 450K and methylomes (EPIC 850K methylation arrays) for ~80 LNENs (pulmonary carcinoids and large cell neuroendocrine carcinoma), ~500 adenocarcinoma, and ~400 squamous cell carcinoma
+
+## **Requirements**
+Light understanding of the two practicals:
+- understanding of basics of epigenetics and methylation (course 4)
+- good understanding of practical 2 (MOFA and UMAP)
+
+## **Steps**
+1. download the gene expression matrices and methylation beta-values matrices (link to be given by supervisor)
+2. pre-process (normalization, variance filtering) the data 
+3. perform unsupervised analyses (MOFA2, UMAP, clustering)
+4. compare with clinical data
+
+## **Expected difficulties**
+Needs large memory for preprocessing (for methylation alone, ~1Gb RAM/100 samples, might crash on a simple desktop)
+
+**Tips**:
+- if necessary, process data in smaller batches
+- use a large-memory computer
+
+## Resources
+- [Practical 2](https://github.com/nalcala/medical_genomics_course/wiki/Practical-2)
