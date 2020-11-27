@@ -17,9 +17,11 @@ Light understanding of the two practicals:
 
 ## **Steps**
 1. download the gene expression matrices and methylation beta-values matrices (link to be given by supervisor)
-2. pre-process the data (variance normalization of RNA-seq read counts, variance filtering of features) 
-3. perform unsupervised analyses (MOFA2, UMAP, clustering)
-4. compare with clinical data
+2. create the multi-omic dataset, separating methylation probes in gene body, promoter regions, and enhancers, into different views (see the array annotation packages [IlluminaHumanMethylationEPICmanifest](http://bioconductor.org/packages/release/data/annotation/html/IlluminaHumanMethylationEPICmanifest.html) and [IlluminaHumanMethylation450kmanifest](http://bioconductor.org/packages/release/data/annotation/html/IlluminaHumanMethylation450kmanifest.html))
+3. pre-process the data (variance normalization of RNA-seq read counts, M-values computation, variance filtering of features) 
+4. run MOFA2 
+5. analyse the results (UMAP, clustering)
+6. compare with clinical data
 
 ## **Expected difficulties**
 Needs large memory for preprocessing (for methylation alone, ~1Gb RAM/100 samples, might crash on a simple desktop)
@@ -32,3 +34,5 @@ Needs large memory for preprocessing (for methylation alone, ~1Gb RAM/100 sample
 - [Practical 2](https://github.com/nalcala/medical_genomics_course/wiki/Practical-2)
 - [Nextjournal entry](https://nextjournal.com/rarecancersgenomics/a-molecular-map-of-lung-neuroendocrine-neoplasms/) with the entire R code used in Gabriel, Mathian et al. Gigascience 2020
 - [MOFA2 documentation and tutorials](https://biofam.github.io/MOFA2/)
+- [StringTie](http://ccb.jhu.edu/software/stringtie/index.shtml), which was used to compute the read counts
+- [the methylation pre-processing R script](https://github.com/IARCbioinfo/Methylation_analysis_scripts) that was used to process the array data
