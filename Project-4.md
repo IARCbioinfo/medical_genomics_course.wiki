@@ -15,18 +15,19 @@ Bulk RNA-seq data is a mixture of cells of multiple types (normal tissue, tumor 
 
 ## **Steps**
 1. download gene expression matrices and methylation beta-values matrices (link to be given by supervisor)
-2. create the multi-omic dataset, separating methylation probes in gene body, promoter regions, and enhancers, into different views (see the array annotation packages [IlluminaHumanMethylationEPICmanifest](http://bioconductor.org/packages/release/data/annotation/html/IlluminaHumanMethylationEPICmanifest.html) and [IlluminaHumanMethylation450kmanifest](http://bioconductor.org/packages/release/data/annotation/html/IlluminaHumanMethylation450kmanifest.html))
-3. pre-process the data (variance normalization of RNA-seq read counts, M-values computation, variance filtering of features) 
-4. run MOFA2 
-5. analyse the results (UMAP, clustering)
-6. compare with clinical data
+2. install the different packages
+3. analyse the results 
+4. compare the results from the different techniques
+4. compare with clinical data (e.g., survival, environmental exposure to tobacco)
 
 ## **Expected difficulties**
 Understanding multiple statistical techniques
 
 **Tips**:
-- read carefully about the different techniques to understand their details
+- read carefully about the different techniques to understand their details (scientific manuscript, package documentation, AND vignette)
+- split the different methods among the group members
 
 ## Resources
 - [Practical 2](https://github.com/nalcala/medical_genomics_course/wiki/Practical-2)
 - [StringTie](http://ccb.jhu.edu/software/stringtie/index.shtml), which was used to compute the read counts
+- [the methylation pre-processing R script](https://github.com/IARCbioinfo/Methylation_analysis_scripts) that was used to process the array data
