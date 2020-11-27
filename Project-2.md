@@ -2,7 +2,7 @@
 
 ## **Background**
 
-<img src="https://github.com/nalcala/medical_genomics_course/blob/main/.wiki/lungNENomics.png" width="800">
+<img src="http://rarecancersgenomics.com/wp-content/uploads/2019/08/lungNENomics.png" width="800">
 
 The [lungNENomics](http://rarecancersgenomics.com/lungnenomics/) project aims to characterize lung neuroendocrine neoplasms (LNENs), in particular by generating tumor maps that summarize the diverse molecular profiles of lung cancers. Although we recently generated such a map for LNENs based on transcriptomic data ([Gabriel, Mathian *et al*. *Gigascience*, 2020](https://academic.oup.com/gigascience/article/9/11/giaa112/5943495)), the relationship between these rare cancers and more common lung cancers (adenocarcinoma, squamous cell carcinoma) is still mysterious, .and other molecular data types that are also informative about molecular groups-in particular epigenomic data-need to be included.
 
