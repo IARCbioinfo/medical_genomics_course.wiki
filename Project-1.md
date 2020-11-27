@@ -14,15 +14,16 @@ Light understanding of the two practicals:
 
 ## **Steps**
 1. download and convert to fastq (see fasterq-dump from the SRAtoolkit; https://github.com/ncbi/sra-tools/wiki/HowTo:-fasterq-dump)
-3. process the data with pipelines from the github IARCbioinfo platform to ensure smooth integration with the other data
+2. process the data with pipelines from the github IARCbioinfo platform to ensure smooth integration with the other data
 - download the genome reference GRCh38_gencode_v33_CTAT_lib_Apr062020.plug-n-play (https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/)
-- run [IARCbioinfo/RNAseq-nf](https://github.com/IARCbioinfo/RNAseq-nf)
-- run [IARCbioinfo/BQSR-nf](https://github.com/IARCbioinfo/BQSR-nf)
-- run [IARCbioinfo/abra-nf](https://github.com/IARCbioinfo/abra-nf)
-- run [IARCbioinfo/RNAseq-transcript-nf](https://github.com/IARCbioinfo/RNAseq-transcript-nf)
-4. perform unsupervised analyses with R (dimensionality reduction with PCA and UMAP, clustering)
+- run [IARCbioinfo/RNAseq-nf](https://github.com/IARCbioinfo/RNAseq-nf), adapting the parameters in file [Documents_Project1/params-1-RNAseq-nf.yml](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Documents_Project1/params-1-RNAseq-nf.yml) and the input file [Documents_Project1/input_RNAseq-nf-batch1.tsv](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Documents_Project1/input_RNAseq-nf-batch1.tsv), and using the bed file at [Documents_Project1/hg38_Gencode_V33.bed](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Documents_Project1/hg38_Gencode_V33.bed)
+- run [IARCbioinfo/BQSR-nf](https://github.com/IARCbioinfo/BQSR-nf) on the resulting BAM files
+- run [IARCbioinfo/abra-nf](https://github.com/IARCbioinfo/abra-nf) on the bam files from BQSR-nf to obtain the final alignments
+- run [IARCbioinfo/RNAseq-transcript-nf](https://github.com/IARCbioinfo/RNAseq-transcript-nf) to obtain gene and transcript quantifications
+3. perform unsupervised analyses with R (dimensionality reduction with PCA and UMAP, clustering)
 
 ## **Expected difficulties**
 Storage (100+ RNA-seq ~1Tb) and computation (STAR requires 40-50Gb RAM, HPC Required).
 - downloading and processing by small batches necessary, prioritizing primary tumors
+- adapt memory and cpu specifications to the cluster
 - might be better to explore the processed given as supplement of the dataset during the run
