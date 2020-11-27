@@ -1,6 +1,9 @@
 # **Project 1: Building a transcriptomic map of small intestine neuroendocrine tumors**
 
 ## **Background**
+
+<img src="https://github.com/nalcala/medical_genomics_course/blob/main/.wiki/panNENomics.png" width="800">
+
 The [panNENomics](http://rarecancersgenomics.com/pannenomics/) project aims to unveil the molecular pathways underlying the development of the understudied neuroendocrine neoplasms (NENs) from all body sites. Although we have recently integrated all transcriptomic studies of lung NENs ([Gabriel, Mathian *et al*. *Gigascience*, 2020](https://academic.oup.com/gigascience/article/9/11/giaa112/5943495)), a comprehensive molecular map spanning NENs from all body sites, including gastro-intestinal NENs ([Alvarez *et al*. Nat Genet 2018](https://www.nature.com/articles/s41588-018-0138-4)) has yet to be generated. 
 
 ## **Data**
