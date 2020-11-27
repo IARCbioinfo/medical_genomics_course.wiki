@@ -30,3 +30,5 @@ Needs large memory for preprocessing (for methylation alone, ~1Gb RAM/100 sample
 
 ## Resources
 - [Practical 2](https://github.com/nalcala/medical_genomics_course/wiki/Practical-2)
+- [Nextjournal entry](https://nextjournal.com/rarecancersgenomics/a-molecular-map-of-lung-neuroendocrine-neoplasms/) with the entire R code used in Gabriel, Mathian et al. Gigascience 2020
+- [MOFA2 documentation and tutorials](https://biofam.github.io/MOFA2/)
