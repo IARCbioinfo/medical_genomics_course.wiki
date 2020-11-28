@@ -3,9 +3,33 @@
 - interpreting the results and finding clinical implications
 
 ## Prerequisites
-- R and python (v>3.0) installed
+- R (v>=4.0) and python (v>3.0) installed
 - [MOFA+ installed](https://biofam.github.io/MOFA2/installation.html)
 - [DESeq2 installed](http://bioconductor.org/packages/release/bioc/html/DESeq2.html)
+
+
+### conda install
+If you want, to avoid conflicts with your existing R version and packages, you can use conda. 
+
+1. First, check that the environment was not already created:
+
+`conda env list`
+
+if there is already an environment mofa2_tp2, you can directly activate it and you can start the practical
+ `conda activate nf_tp1`
+
+2. Otherwise, create an environment
+
+`conda create -n mofa2_tp2`
+
+3. Activate it
+ `conda activate mofa2_tp2`
+
+4. Install the packages
+```
+conda install -c bioconda bioconductor-mofa2 bioconductor-deseq2
+```
+
 
 ## Steps
 ### Getting everything ready
@@ -13,12 +37,15 @@
 - DNA Methylation preprocessing
 - MOFA object creation
 - MOFA run settings
+
 ### Training the model
 - MOFA run
+
 ### Quality control
 - MOFA variation explained
 - MOFA LF outliers
 - MOFA factors QC
+
 ### Analysis and interpretation
 - MOFA plot LF1-LF2
 - MOFA LFs weights
