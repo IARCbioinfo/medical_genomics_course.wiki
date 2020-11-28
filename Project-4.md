@@ -25,7 +25,7 @@ The goal of this project is to explore multiple deconvolution techniques on both
 #### For methylation arrays
 - RefFreeEWAS ([manuscript](https://academic.oup.com/bioinformatics/article/30/10/1431/266465), [package](https://cran.r-project.org/web/packages/RefFreeEWAS/index.html))
 - medepir ([package](https://bcm-uga.github.io/medepir/index.html))
-- DecompPipeline ([package](https://github.com/CompEpigen/DecompPipeline)), MeDeCom ((manuscript)[https://genomebiology.biomedcentral.com/articles/10.1186/s13059-017-1182-6], [package](https://github.com/lutsik/MeDeCom)), and FactorViz ([package](https://github.com/CompEpigen/FactorViz)), described in a protocol paper ([manuscript](https://www.nature.com/articles/s41596-020-0369-6))
+- DecompPipeline ([package](https://github.com/CompEpigen/DecompPipeline)), MeDeCom ([manuscript](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-017-1182-6), [package](https://github.com/lutsik/MeDeCom)), and FactorViz ([package](https://github.com/CompEpigen/FactorViz)), described in a protocol paper ([manuscript](https://www.nature.com/articles/s41596-020-0369-6))
 
 #### For any
 - Decoder ([manuscript](https://www.nature.com/articles/s41467-019-12517-7), [package](https://github.com/laurapeng/decoder))
