@@ -27,7 +27,7 @@ if there is already an environment mofa2_tp2, you can directly activate it and y
 
 4. Install the packages
 ```
-conda install -c bioconda conda-forge bioconductor-mofa2 bioconductor-deseq2
+conda install -c bioconda -c conda-forge bioconductor-mofa2 bioconductor-deseq2
 ```
 
 
