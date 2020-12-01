@@ -125,7 +125,7 @@ Get the expression data: https://github.com/IARCbioinfo/medical_genomics_course/
 
 <span style='color:#0000b3'>**Bonus question: Downstream analyses - bonus**</span> 
 
-**a)** Identify COSMIC genes, highly involved in the definition of LF1 and LF2 by their expression data using **plot_weight** function. 
+**a)** Identify COSMIC genes, highly involved in the definition of LF1 and LF2 by their expression data using **plot_weights** function. 
 
 **b)** Using the **DESeq2** package, perform a differential expression analyses on two of the clusters you identify in Question 7. What are the COSMIC genes in common between the list of differentially expressed genes and the one identified in point **a)**?
 
