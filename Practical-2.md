@@ -85,7 +85,7 @@ Get the expression data: https://github.com/IARCbioinfo/medical_genomics_course/
 
 <span style='color:#0000b3'>**Question 4: MOFA run settings and training the MOFA model**</span> 
 
-**a)** By using **get_default_xxx_options** functions, set the data, model, and training options to the default values except for the number of factors, choose 10 factors and the convergence mode, choose “slow” mode. 
+**a)** By using **get_default_xxx_options** functions, set the data, model, and training options to the default values except for the number of factors, choose 5 factors and the convergence mode, choose “slow” mode. 
 
 **b)** Using the **prepare_mofa** function, prepare the created MOFA object for proper training.
 
