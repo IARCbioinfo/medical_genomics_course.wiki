@@ -53,26 +53,81 @@ MOFAmodel <- run_mofa(MOFAmodel)
 
 ## Steps
 ### Getting everything ready
-- RNA-seq preprocessing
-- DNA Methylation preprocessing
-- MOFA object creation
-- MOFA run settings
+Get the clinical data and the methylation data: https://drive.google.com/drive/folders/1-b39__wIc8yQVBUaN8NNQCDIRQmW8BHd?usp=sharing
+
+Get the expression data: https://github.com/IARCbioinfo/medical_genomics_course/tree/main/Data_TP2 
+
+<span style='color:#0000b3'>**Question 1: RNA-seq pre-processing**</span> 
+
+**a)** Using the FPKM matrix, select in the raw read count matrix only the genes for which there is at least 1 FPKM difference across the samples. What is the interest of such early filtering? 
+
+**b)** Using the **DESeq2** package, generate an expression matrix with normalised read counts using the variance stabilisation transformation. 
+
+**c)** From the resulting matrix, select the 5,000 most variable genes.
+
+<span style='color:#0000b3'>**Question 2: 450K methylation arrays pre-processing**</span> 
+
+**a)** Using the beta-value matrix, create an M-values matrix by selecting in the M-value matrix only the probes for which there is at least a 0.1 beta-value range across the samples. What is the difference between beta-values and M-values? 
+
+**b)** Subdivide the resulting M-value matrix into three matrices according to the regulatory association of each probes using the Manifest annotation file. 
+
+**c)** From the resulting M-value matrices, get the 5,000 most variable probes.
+
+<span style='color:#0000b3'>**Question 3: Create a MOFA object**</span> 
+
+**a)** For all the omic data sets, create matrices, with samples as columns and features as rows, containing the same samples and make sure they are added in the same order. Of note, if one omic data is not available for one sample, add this sample in the corresponding matrix with NA. 
+
+**b)** Check that each data set distribution approximately follows a Gaussian distribution. Why is this assumption important?
+
+**c)** Using the **create_mofa** function, create a MOFA object containing the resulting data sets.
 
 ### Training the model
-- MOFA run
+
+<span style='color:#0000b3'>**Question 4: MOFA run settings and training the MOFA model**</span> 
+
+**a)** By using **get_default_xxx_options** functions, set the data, model, and training options to the default values except for the number of factors, choose 10 factors and the convergence mode, choose “slow” mode. 
+
+**b)** Using the **prepare_mofa** function, prepare the created MOFA object for proper training.
+
+**c)** Run MOFA using the **run_mofa** function and save the resulting MOFA model locally.
 
 ### Quality control
-- MOFA variation explained
-- MOFA LF outliers
-- MOFA factors QC
+<span style='color:#0000b3'>**Question 5: MOFA run quality controls**</span> 
+
+**a)** Using the **plot_variance_explained** function, get the contribution of each data set in the MOFA axes definition. Write a short description about the resulting plot. 
+
+**b)** Check for outliers on all the MOFA axes, in your opinion, which axes should be removed from the downstream analyses? What can be the cause of such outliers?
+
+**c)** Using the **plot_factors_cor** function, assess the uniqueness of each MOFA axis. What would you do if some factors were highly correlated?
+
+<span style='color:#0000b3'>**Bonus question: Comparison with uni-omic unsupervised analyses**</span> 
+
+**a)** Using the **ade4** package, perform PCA using, first, RNA-seq data (PCA-exp) and second, DNA methylation data (PCA-meth). 
+
+**b)** Compare the resulting PCA-exp and PCA-meth with MOFA. Complete your quality control on MOFA.
 
 ### Analysis and interpretation
-- MOFA plot LF1-LF2
-- MOFA LFs weights
-- LFs and clinical data
-- Clustering
-- GSEA
+<span style='color:#0000b3'>**Question 6: Downstream analyses - part 1**</span> 
 
+**a)** Which parameter drives the MOFA latent factors (LFs) order? Plot the LF1-LF2 space and describe the distribution of the samples. 
+
+**b)** Using the **umap** package, compare your first observation of the LF1-LF2 space with umap using the 10 first LFs defined by MOFA.
+
+**c)** Using **plot_weight** function, identify the 10 genes for which the expression data contribute the most to LF1 and LF2, respectively. What are the top 10 enhancer CpGs contributing the most to LF1? Give the related genes using the Manifest file.
+
+**d)** Using the GOrilla web page and the RNA-seq data set, perform a GSEA giving the most contributing pathways to the LF1 and LF2 definition, respectively. What are the common pathways?
+
+<span style='color:#0000b3'>**Question 7: Downstream analyses - part 2**</span> 
+
+**a)** In a table, provide the statistical association test results between clinical annotations given in the Clinical table and the 10 LFs defined by MOFA. Don’t forget the multiple-testing correction. Which clinical associations can you underline? 
+
+**b)** Using k-means clustering, identify the clusters of samples in the LF1-LF2 space. What kind of supervised analyses can be used to characterise these groups of samples?
+
+<span style='color:#0000b3'>**Bonus question: Downstream analyses - bonus**</span> 
+
+**a)** Identify COSMIC genes, highly involved in the definition of LF1 and LF2 by their expression data using **plot_weight** function. 
+
+**b)** Using the **DESeq2** package, perform a differential expression analyses on two of the clusters you identify in Question 7. What are the COSMIC genes in common between the list of differentially expressed genes and the one identified in point **a)**?
 
 ## Resources
 - [MOFA article](https://www.embopress.org/doi/full/10.15252/msb.20178124) and [MOFA+ article](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-02015-1)
