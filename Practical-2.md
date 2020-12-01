@@ -25,9 +25,15 @@ if there is already an environment mofa2_tp2, you can directly activate it and y
 3. Activate it
  `conda activate mofa2_tp2`
 
-4. Install the packages
+4. Install the R packages
 ```
 conda install -c bioconda -c conda-forge bioconductor-mofa2 bioconductor-deseq2 bioconductor-illuminahumanmethylationepicanno.ilm10b4.hg19
+```
+
+5. Install the python packages
+
+```
+pip install mofapy2
 ```
 
 ### Check MOFA2 install
