@@ -6,7 +6,7 @@
 - R (v>=4.0) and python (v>3.0) installed
 - [MOFA+ installed](https://biofam.github.io/MOFA2/installation.html)
 - [DESeq2 installed](http://bioconductor.org/packages/release/bioc/html/DESeq2.html)
-
+- the annotation package [illuminahumanmethylationepicanno.ilm10b4.hg19 installed](http://bioconductor.org/packages/release/data/annotation/html/IlluminaHumanMethylationEPICanno.ilm10b4.hg19.html)
 
 ### conda install
 If you want, to avoid conflicts with your existing R version and packages, you can use conda. 
