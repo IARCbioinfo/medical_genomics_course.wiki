@@ -113,7 +113,7 @@ Get the expression data: https://github.com/IARCbioinfo/medical_genomics_course/
 
 **b)** Using the **umap** package, compare your first observation of the LF1-LF2 space with umap using the 10 first LFs defined by MOFA.
 
-**c)** Using **plot_weight** function, identify the 10 genes for which the expression data contribute the most to LF1 and LF2, respectively. What are the top 10 enhancer CpGs contributing the most to LF1? Give the related genes using the Manifest file.
+**c)** Using **plot_weights** function, identify the 10 genes for which the expression data contribute the most to LF1 and LF2, respectively. What are the top 10 enhancer CpGs contributing the most to LF1? Give the related genes using the Manifest file.
 
 **d)** Using the GOrilla web page and the RNA-seq data set, perform a GSEA giving the most contributing pathways to the LF1 and LF2 definition, respectively. What are the common pathways?
 
