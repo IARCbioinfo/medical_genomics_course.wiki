@@ -30,6 +30,20 @@ if there is already an environment mofa2_tp2, you can directly activate it and y
 conda install -c bioconda -c conda-forge bioconductor-mofa2 bioconductor-deseq2 bioconductor-illuminahumanmethylationepicanno.ilm10b4.hg19
 ```
 
+### Check MOFA2 install
+Tu make sure that MOFA2 is well installed with all dependencies, you can run the simple code from the help from the `run_mofa` function:
+```
+library(MOFA2)
+file <- system.file("extdata", "test_data.RData", package = "MOFA2")
+load(file)
+# Create the MOFA object
+MOFAmodel <- create_mofa(dt)
+# Prepare the MOFA object with default options
+MOFAmodel <- prepare_mofa(MOFAmodel)
+# Run the MOFA model
+MOFAmodel <- run_mofa(MOFAmodel)
+```
+
 
 ## Steps
 ### Getting everything ready
