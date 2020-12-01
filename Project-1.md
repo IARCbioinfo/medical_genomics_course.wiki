@@ -16,7 +16,7 @@ Light understanding of the two practicals:
 - analysing data with PCA and UMAP
 
 ## **Steps**
-1. download and convert to fastq (see fasterq-dump from the SRAtoolkit; https://github.com/ncbi/sra-tools/wiki/HowTo:-fasterq-dump)
+1. download and convert to fastq (see fastq-dump or fasterq-dump from the SRAtoolkit; https://github.com/ncbi/sra-tools/wiki/HowTo:-fasterq-dump)
 2. process the data with pipelines from the github IARCbioinfo platform to ensure smooth integration with the other data, using parameters files (see nextflow option -params-file)
 - download the genome reference GRCh38_gencode_v33_CTAT_lib_Apr062020.plug-n-play (https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/)
 - run [IARCbioinfo/RNAseq-nf](https://github.com/IARCbioinfo/RNAseq-nf), adapting the parameters in file [Documents_Project1/params-1-RNAseq-nf.yml](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Documents_Project1/params-1-RNAseq-nf.yml) and the input file [Documents_Project1/input_RNAseq-nf-batch1.tsv](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Documents_Project1/input_RNAseq-nf-batch1.tsv), and using the bed file at [Documents_Project1/hg38_Gencode_V33.bed](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Documents_Project1/hg38_Gencode_V33.bed)
