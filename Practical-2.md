@@ -58,7 +58,20 @@ MOFAmodel <- run_mofa(MOFAmodel)
 ### Getting everything ready
 Get the clinical data and the methylation data: https://drive.google.com/drive/folders/1-b39__wIc8yQVBUaN8NNQCDIRQmW8BHd?usp=sharing
 
-**1** Load the csv files using **read.table** function with `sep = ","` as argument. Load the txt files using the same function but setting sep = `"\t"`.
+**1** Load the csv files using **read.table** function with `sep = ","` as argument. Load the txt files using the same function but setting `sep = "\t"`.
+
+e.g. 
+`Data.Clin = read.table("Data.Clin.txt", header = TRUE, sep = "\t")`
+`D_met = read.table("NormalisedFilteredMTable_noInf.csv", header = TRUE, sep = ",")`
+`D_beta = read.table("NormalisedFilteredBetaTable.csv", header = TRUE, sep = ",")`
+`rownames(D_met) = D_met$X`
+`D_met = D_met[,-1]`
+`colnames(D_met) = sapply(colnames(D_met), function(x) as.character(Data.Clin$Sample_ID[which(as.character(Data.Clin$Meth_ID) == x)]))`
+`D_beta = read.table("NormalisedFilteredBetaTable.csv",header = TRUE, sep = ",")`
+`rownames(D_beta) = D_beta$X`
+`D_beta = D_beta[,-1]`
+`colnames(D_beta) = sapply(colnames(D_beta), function(x) as.character(Data.Clin$Sample_ID[which(as.character(Data.Clin$Meth_ID) == x)]))`
+
 
 **2** Check the objects you just created by using **head** and **dim** functions.
 
