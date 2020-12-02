@@ -127,7 +127,12 @@ e.g.
 - `vstexpr_nosex = assay(vstexpr_nosex)`
 
 **c)** From the resulting matrix, select the 5,000 most variable genes.
-
+```
+vv = apply(vstexpr_nosex,1,var)
+cv = cumsum(sort(vv,decreasing = T))/sum(vv)
+vstexpr_nosex = vstexpr_nosex[order(match(rownames(vstexpr_nosex),names(cv))),]
+D_expr_redB = vstexpr_nosex[1:5000,]
+```
 <span style='color:#0000b3'>**Question 2: 450K methylation arrays pre-processing**</span> 
 
 **a)** Using the beta-value matrix, create an M-values matrix by selecting in the M-value matrix only the probes for which there is at least a 0.1 beta-value range across the samples. What is the difference between beta-values and M-values? 
