@@ -57,6 +57,8 @@ MOFAmodel <- run_mofa(MOFAmodel)
 ## Steps
 ### Getting everything ready
 Get the clinical data and the methylation data: https://drive.google.com/drive/folders/1-b39__wIc8yQVBUaN8NNQCDIRQmW8BHd?usp=sharing
+**1** Load the csv files using **read.table** function with `sep = ","` as argument. Load the txt files using the same function but setting sep = `"\t"`.
+**2** Check the objects you just created by using **head** and **dim** functions
 
 Get the expression data: https://github.com/IARCbioinfo/medical_genomics_course/tree/main/Data_TP2 
 
