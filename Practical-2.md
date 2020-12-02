@@ -94,7 +94,7 @@ e.g.
 - `FPKM.diff = FPKM.diff[which(FPKM.diff >= 1)]`
 - `expr_all = expr_all[which(rownames(expr_all) %in% names(FPKM.diff)),]`
 
-**b)** Using the **DESeq2** package, generate an expression matrix with normalised read counts using the variance stabilisation transformation. Use: **DESeqDataSetFromMatrix**, **varianceStabilizingTransformation** functions
+**b)** Using the **DESeq2** package, generate an expression matrix with normalised read counts using the variance stabilisation transformation. Use: **DESeqDataSetFromMatrix**, **varianceStabilizingTransformation** functions with design argument "~1".
 
 
 **c)** From the resulting matrix, select the 5,000 most variable genes.
