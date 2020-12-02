@@ -99,6 +99,9 @@ e.g.
 WARNING: remove sex chromosomes genes before doing the normalisation by using the annotations from:
 - `library(IlluminaHumanMethylationEPICanno.ilm10b4.hg19)`
 - `sexcpgs = rownames(Locations)[Locations$chr %in% c("chrX","chrY","chrM")]`
+- `expr_annot = read.table("SRR7646229_pass1_gene_abund.tab",header = T,sep = "\t")[,1:6]`
+- `expr_annot$Reference` gives for each gene the related chromosome
+
 
 **c)** From the resulting matrix, select the 5,000 most variable genes.
 
