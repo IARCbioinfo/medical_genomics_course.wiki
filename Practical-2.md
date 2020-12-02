@@ -62,7 +62,7 @@ Get the clinical data and the methylation data: https://drive.google.com/drive/f
 
 e.g. 
 - `Data.Clin=read.table("Data.Clin.txt", header = TRUE, sep = "\t")`
-- `Manifest.hg38 = read.delim("~/MESOMICS/EPIC850Karray/results.b5.txt")`
+- `Manifest.hg38 = read.delim("Manifest_hg38.txt")`
 - `Manifest.hg38$UCSC_RefGene_Name = as.character(Manifest.hg38$UCSC_RefGene_Name)`
 
 - `D_met=read.table("NormalisedFilteredMTable_noInf.csv", header = TRUE, sep = ",")`
@@ -110,6 +110,11 @@ e.g.
 - `D_met_red = D_met[which(rownames(D_met) %in% names(Beta.diff)),]`
 
 **b)** Subdivide the resulting M-value matrix into three matrices according to the regulatory association of each probes using the Manifest annotation file. 
+
+e.g.
+- `D_met.pro = D_met_red[which(rownames(D_met_red) %in% as.character(Manifest.hg38$IlmnID[which(Manifest.hg38$class == "Promoter")])),]`
+- `D_met.bod = D_met_red[which(rownames(D_met_red) %in% as.character(Manifest.hg38$IlmnID[which(Manifest.hg38$class == "Body")])),]`
+- `D_met.enh = D_met_red[which(rownames(D_met_red) %in% as.character(Manifest.hg38$IlmnID[which(Manifest.hg38$class == "Enhancer")])),]`
 
 **c)** From the resulting M-value matrices, get the 5,000 most variable probes.
 
