@@ -94,7 +94,7 @@ e.g.
 - `FPKM.diff = FPKM.diff[which(FPKM.diff >= 1)]`
 - `expr_all = expr_all[which(rownames(expr_all) %in% names(FPKM.diff)),]`
 
-**b)** Using the **DESeq2** package, generate an expression matrix with normalised read counts using the variance stabilisation transformation. Use: **DESeqDataSetFromMatrix**, **varianceStabilizingTransformation** functions with design argument "~1". Use `assay` function to convert the varianceStabilizingTransformation object into a data.frame.
+**b)** Using the **DESeq2** package, generate an expression matrix with normalised read counts using the variance stabilisation transformation. Use: **DESeqDataSetFromMatrix**, **varianceStabilizingTransformation** functions with design argument "~1". Use **assay** function to convert the varianceStabilizingTransformation object into a data.frame.
 
 WARNING: remove sex chromosomes genes before doing the normalisation by using the annotations from:
 - `library(IlluminaHumanMethylationEPICanno.ilm10b4.hg19)`
@@ -102,6 +102,12 @@ WARNING: remove sex chromosomes genes before doing the normalisation by using th
 - `expr_annot = read.table("SRR7646229_pass1_gene_abund.tab",header = T,sep = "\t")[,1:6]`
 - `expr_annot$Reference` gives for each gene the related chromosome
 
+e.g.
+- `deseqexpr = DESeqDataSetFromMatrix(expr_all, colData = data.frame(colnames(expr_all)), design = ~1, tidy = F)`
+- `annot_ordered = expr_annot[sapply( rownames(deseqexpr), function(x) which(expr_annot$Gene.ID==x)[1] ),]`
+- `deseqexpr_nosex = deseqexpr[!annot_ordered$Reference %in% c("chrM","chrX","chrY"),]`
+- `vstexpr_nosex = varianceStabilizingTransformation(deseqexpr_nosex,blind = T)`
+- `vstexpr_nosex = assay(vstexpr_nosex)`
 
 **c)** From the resulting matrix, select the 5,000 most variable genes.
 
