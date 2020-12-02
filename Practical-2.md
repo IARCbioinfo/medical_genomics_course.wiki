@@ -121,6 +121,12 @@ e.g.
 
 **c)** From the resulting M-value matrices, get the 5,000 most variable probes.
 
+e.g. For promoter methylation:
+- `vv = apply(D_met.pro,1,var)`
+- `cv = cumsum(sort(vv,decreasing = T))/sum(vv)`
+- `D_met.pro = D_met.pro[order(match(rownames(D_met.pro),names(cv))),]`
+- `D_met.proB = D_met.pro[1:ifelse(nrow(D_met.pro) > 5000, 5000, nrow(D_met.pro)),]`
+
 <span style='color:#0000b3'>**Question 3: Create a MOFA object**</span> 
 
 **a)** For all the omic data sets, create matrices, with samples as columns and features as rows, containing the same samples and make sure they are added in the same order. Of note, if one omic data is not available for one sample, add this sample in the corresponding matrix with NA. 
