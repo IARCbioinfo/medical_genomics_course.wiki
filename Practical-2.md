@@ -94,7 +94,7 @@ e.g.
 - `FPKM.diff = FPKM.diff[which(FPKM.diff >= 1)]`
 - `expr_all = expr_all[which(rownames(expr_all) %in% names(FPKM.diff)),]`
 
-**b)** Using the **DESeq2** package, generate an expression matrix with normalised read counts using the variance stabilisation transformation. Use: **DESeqDataSetFromMatrix**, **varianceStabilizingTransformation** functions with design argument "~1".
+**b)** Using the **DESeq2** package, generate an expression matrix with normalised read counts using the variance stabilisation transformation. Use: **DESeqDataSetFromMatrix**, **varianceStabilizingTransformation** functions with design argument "~1". Use `assay` function to convert the varianceStabilizingTransformation object into a data.frame.
 
 WARNING: remove sex chromosomes genes before doing the normalisation by using the annotations from:
 - `library(IlluminaHumanMethylationEPICanno.ilm10b4.hg19)`
