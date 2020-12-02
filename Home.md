@@ -24,6 +24,7 @@ In this course, you will learn the basics of medical genomics, with a special fo
 3. [**Metabolomics** Part 1](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Medical_Genomics_Lecture3_Metabolomics_part1.pdf) and [Part 2](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Medical_Genomics_Lecture3_Metabolomics_part2-compressed.pdf): Overview of metabolome and biomarkers, mass-spectrometry, metabolomics data processing and analysis, metabolite identification and metabolic pathway analysis, resources (databases, workflow repositories)
 4. [**Epigenomics**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Medical_Genomics_Lecture4_Epigenomics.pdf): chromatin and histone modification, resources (annotations and databases for tissue-specific profiles), ATAC-seq, bisulfite sequencing, methylation arrays, methylation quantification, peak calling, differentially methylated positions and regions, deconvolution and identification of cell types, inference of environmental risk factors
 
+**Bonus**: [course on cancer evolution](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Bonus_alcala_omics30_evolution_v2.pdf)
 
 ## Practicals
 - [TP1: Developing and deploying an open-source medical genomic bioinformatic workflow](https://github.com/nalcala/medical_genomics_course/wiki/Practical-1)
