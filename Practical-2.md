@@ -62,6 +62,8 @@ Get the clinical data and the methylation data: https://drive.google.com/drive/f
 
 e.g. 
 - `Data.Clin=read.table("Data.Clin.txt", header = TRUE, sep = "\t")`
+- `Manifest.hg38 = read.delim("~/MESOMICS/EPIC850Karray/results.b5.txt")`
+- `Manifest.hg38$UCSC_RefGene_Name = as.character(Manifest.hg38$UCSC_RefGene_Name)`
 - `D_met=read.table("NormalisedFilteredMTable_noInf.csv", header = TRUE, sep = ",")`
 - `D_beta=read.table("NormalisedFilteredBetaTable.csv", header = TRUE, sep = ",")`
 - `rownames(D_met)=D_met$X`
