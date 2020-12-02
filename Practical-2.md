@@ -96,6 +96,9 @@ e.g.
 
 **b)** Using the **DESeq2** package, generate an expression matrix with normalised read counts using the variance stabilisation transformation. Use: **DESeqDataSetFromMatrix**, **varianceStabilizingTransformation** functions with design argument "~1".
 
+WARNING: remove sex chromosomes genes before doing the normalisation by using the annotations from:
+- `library(IlluminaHumanMethylationEPICanno.ilm10b4.hg19)`
+- `sexcpgs = rownames(Locations)[Locations$chr %in% c("chrX","chrY","chrM")]`
 
 **c)** From the resulting matrix, select the 5,000 most variable genes.
 
