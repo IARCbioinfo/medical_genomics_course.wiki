@@ -64,15 +64,21 @@ e.g.
 - `Data.Clin=read.table("Data.Clin.txt", header = TRUE, sep = "\t")`
 - `Manifest.hg38 = read.delim("~/MESOMICS/EPIC850Karray/results.b5.txt")`
 - `Manifest.hg38$UCSC_RefGene_Name = as.character(Manifest.hg38$UCSC_RefGene_Name)`
+
 - `D_met=read.table("NormalisedFilteredMTable_noInf.csv", header = TRUE, sep = ",")`
 - `D_beta=read.table("NormalisedFilteredBetaTable.csv", header = TRUE, sep = ",")`
 - `rownames(D_met)=D_met$X`
 - `D_met=D_met[,-1]`
 - `colnames(D_met)=sapply(colnames(D_met), function(x) as.character(Data.Clin$Sample_ID[which(as.character(Data.Clin$Meth_ID) == x)]))`
+
 - `D_beta=read.table("NormalisedFilteredBetaTable.csv",header = TRUE, sep = ",")`
 - `rownames(D_beta)=D_beta$X`
 - `D_beta=D_beta[,-1]`
 - `colnames(D_beta)=sapply(colnames(D_beta), function(x) as.character(Data.Clin$Sample_ID[which(as.character(Data.Clin$Meth_ID) == x)]))`
+
+- `Gene_exp = read.csv("gene_FPKM_matrix.csv",row.names = 1)`
+- `colnames(Gene_exp) = sapply(strsplit(colnames(Gene_exp),"FPKM."),"[[",2)`
+- `expr_all = read.csv("gene_count_matrix_1pass.csv",row.names = 1)`
 
 
 **2** Check the objects you just created by using **head** and **dim** functions.
