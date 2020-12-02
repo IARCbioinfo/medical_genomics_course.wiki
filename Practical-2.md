@@ -66,7 +66,6 @@ e.g.
 - `Manifest.hg38$UCSC_RefGene_Name = as.character(Manifest.hg38$UCSC_RefGene_Name)`
 
 - `D_met=read.table("NormalisedFilteredMTable_noInf.csv", header = TRUE, sep = ",")`
-- `D_beta=read.table("NormalisedFilteredBetaTable.csv", header = TRUE, sep = ",")`
 - `rownames(D_met)=D_met$X`
 - `D_met=D_met[,-1]`
 - `colnames(D_met)=sapply(colnames(D_met), function(x) as.character(Data.Clin$Sample_ID[which(as.character(Data.Clin$Meth_ID) == x)]))`
@@ -89,12 +88,6 @@ Get the expression data: https://github.com/IARCbioinfo/medical_genomics_course/
 
 **a)** Using the FPKM matrix, select in the raw read count matrix only the genes for which there is at least 1 FPKM difference across the samples. What is the interest of such early filtering? 
 
-e.g.
-- `Beta.diff = apply(D_beta,1,max,na.rm=TRUE) - apply(D_beta,1,min,na.rm=TRUE)`
-- `names(Beta.diff) = rownames(D_beta)`
-- `Beta.diff = Beta.diff[which(Beta.diff >= 0.1)]`
-- `D_met_red = D_met[which(rownames(D_met) %in% names(Beta.diff)),]`
-
 **b)** Using the **DESeq2** package, generate an expression matrix with normalised read counts using the variance stabilisation transformation. Use: **DESeqDataSetFromMatrix**, **varianceStabilizingTransformation** functions
 
 
@@ -103,6 +96,12 @@ e.g.
 <span style='color:#0000b3'>**Question 2: 450K methylation arrays pre-processing**</span> 
 
 **a)** Using the beta-value matrix, create an M-values matrix by selecting in the M-value matrix only the probes for which there is at least a 0.1 beta-value range across the samples. What is the difference between beta-values and M-values? 
+
+e.g.
+- `Beta.diff = apply(D_beta,1,max,na.rm=TRUE) - apply(D_beta,1,min,na.rm=TRUE)`
+- `names(Beta.diff) = rownames(D_beta)`
+- `Beta.diff = Beta.diff[which(Beta.diff >= 0.1)]`
+- `D_met_red = D_met[which(rownames(D_met) %in% names(Beta.diff)),]`
 
 **b)** Subdivide the resulting M-value matrix into three matrices according to the regulatory association of each probes using the Manifest annotation file. 
 
