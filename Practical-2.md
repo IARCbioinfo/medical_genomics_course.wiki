@@ -95,7 +95,8 @@ e.g.
 - `Beta.diff = Beta.diff[which(Beta.diff >= 0.1)]`
 - `D_met_red = D_met[which(rownames(D_met) %in% names(Beta.diff)),]`
 
-**b)** Using the **DESeq2** package, generate an expression matrix with normalised read counts using the variance stabilisation transformation. 
+**b)** Using the **DESeq2** package, generate an expression matrix with normalised read counts using the variance stabilisation transformation. Use: **DESeqDataSetFromMatrix**, **varianceStabilizingTransformation** functions
+
 
 **c)** From the resulting matrix, select the 5,000 most variable genes.
 
