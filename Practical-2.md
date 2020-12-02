@@ -39,6 +39,19 @@ conda install -c bioconda -c conda-forge bioconductor-mofa2 bioconductor-deseq2 
 pip install mofapy2
 ```
 
+### Use rstudio cloud
+On https://rstudio.cloud/, login and create a session
+
+```
+install.packages("reticulate")
+library(reticulate)
+py_discover_config()
+if (!requireNamespace("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+BiocManager::install("MOFA2")
+system("pip install mofapy2")
+```
+
 ### Check MOFA2 install
 Tu make sure that MOFA2 is well installed with all dependencies, you can run the simple code from the help from the `run_mofa` function:
 ```
