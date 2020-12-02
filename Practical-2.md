@@ -88,6 +88,12 @@ Get the expression data: https://github.com/IARCbioinfo/medical_genomics_course/
 
 **a)** Using the FPKM matrix, select in the raw read count matrix only the genes for which there is at least 1 FPKM difference across the samples. What is the interest of such early filtering? 
 
+e.g.
+- `FPKM.diff = apply(Gene_exp,1,max,na.rm=TRUE) - apply(Gene_exp,1,min,na.rm=TRUE)`
+- `names(FPKM.diff) = rownames(Gene_exp)`
+- `FPKM.diff = FPKM.diff[which(FPKM.diff >= 1)]`
+- `expr_all = expr_all[which(rownames(expr_all) %in% names(FPKM.diff)),]`
+
 **b)** Using the **DESeq2** package, generate an expression matrix with normalised read counts using the variance stabilisation transformation. Use: **DESeqDataSetFromMatrix**, **varianceStabilizingTransformation** functions
 
 
