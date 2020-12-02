@@ -2,6 +2,9 @@
 - performing uni-omic and multi-omic molecular classifications
 - interpreting the results and finding clinical implications
 
+# Intro
+The slides, along with the relevant slides from lecture 2 are available [here](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Medical_Genomics_TP2_MOFA2_alcalan_2Dec2020.pdf).
+
 ## Prerequisites
 - R (v>=4.0) and python (v>3.0) installed
 - [MOFA+ installed](https://biofam.github.io/MOFA2/installation.html)
