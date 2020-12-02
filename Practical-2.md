@@ -191,6 +191,13 @@ D_met.enhB_MOFA = as.matrix(D_met.enhB_MOFA)
 ```
 **b)** Check that each data set distribution approximately follows a Gaussian distribution. Why is this assumption important?
 ```
+par(mfrow=c(2,2),mar = rep(2, 4))
+plot(density(as.matrix(D_expr_redB)), xlab="Gene expression (nrc)", ylab="Frequency", main=paste0("Density on RNA-seq data (n=", ncol(D_expr_redB)-1, " ; N=", nrow(D_expr_redB), ")"))
+plot(density(as.matrix(D_met.proB), na.rm=T, from=min(D_met.proB, na.rm=T)), xlab="CpGs methylation (M-values)", ylab="Frequency", main=paste0("Density on MetPro data (n=", ncol(D_met.proB), " ; N=", nrow(D_met.proB), ")"))
+plot(density(as.matrix(D_met.bodB), na.rm=T, from=min(D_met.bodB, na.rm=T)), xlab="CpGs methylation (M-values)", ylab="Frequency", main=paste0("Density on MetBod data (n=", ncol(D_met.bodB), " ; N=", nrow(D_met.bodB), ")"))
+plot(density(as.matrix(D_met.enhB), na.rm=T, from=min(D_met.enhB, na.rm=T)), xlab="CpGs methylation (M-values)", ylab="Frequency", main=paste0("Density on MetEnh data (n=", ncol(D_met.enhB), " ; N=", nrow(D_met.enhB), ")"))
+dev.off()
+```
 
 **c)** Using the **create_mofa** function, create a MOFA object containing the resulting data sets.
 
