@@ -162,6 +162,12 @@ e.g. For promoter methylation:
 
 **a)** For all the omic data sets, create matrices, with samples as columns and features as rows, containing the same samples and make sure they are added in the same order. Of note, if one omic data is not available for one sample, add this sample in the corresponding matrix with NA. 
 
+One way can be to create empty matrices full of NA and then, add the values of samples which do have values in the methylation matrices...
+
+```
+RNA.Meth.samples = sort(unique(c(colnames(D_expr_redB),colnames(D_met.proB)))) #make a vector with all the cohort samples
+
+```
 **b)** Check that each data set distribution approximately follows a Gaussian distribution. Why is this assumption important?
 
 **c)** Using the **create_mofa** function, create a MOFA object containing the resulting data sets.
