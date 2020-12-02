@@ -166,9 +166,31 @@ One way can be to create empty matrices full of NA and then, add the values of s
 
 ```
 RNA.Meth.samples = sort(unique(c(colnames(D_expr_redB),colnames(D_met.proB)))) #make a vector with all the cohort samples
+D_expr_redB = D_expr_redB[,order(match(colnames(D_expr_redB),RNA.Meth.samples))]
+D_exprB_MOFA = as.matrix(D_expr_redB)
+dim(D_exprB_MOFA)
+
+D_met.proB_MOFA = matrix(NA,nrow(D_met.proB),length(which(!RNA.Meth.samples%in%colnames(D_met.proB))),dimnames = list(rownames(D_met.proB),RNA.Meth.samples[which(!RNA.Meth.samples%in%colnames(D_met.proB))]))
+D_met.proB_MOFA = as.data.frame(D_met.proB_MOFA)
+D_met.proB_MOFA = cbind(D_met.proB,D_met.proB_MOFA)
+D_met.proB_MOFA = D_met.proB_MOFA[,order(match(colnames(D_met.proB_MOFA),RNA.Meth.samples))]
+D_met.proB_MOFA = as.matrix(D_met.proB_MOFA)
+
+D_met.bodB_MOFA = matrix(NA,nrow(D_met.bodB),length(which(!RNA.Meth.samples%in%colnames(D_met.bodB))),dimnames = list(rownames(D_met.bodB),RNA.Meth.samples[which(!RNA.Meth.samples%in%colnames(D_met.bodB))]))
+D_met.bodB_MOFA = as.data.frame(D_met.bodB_MOFA)
+D_met.bodB_MOFA = cbind(D_met.bodB,D_met.bodB_MOFA)
+D_met.bodB_MOFA = D_met.bodB_MOFA[,order(match(colnames(D_met.bodB_MOFA),RNA.Meth.samples))]
+D_met.bodB_MOFA = as.matrix(D_met.bodB_MOFA)
+
+D_met.enhB_MOFA = matrix(NA,nrow(D_met.enhB),length(which(!RNA.Meth.samples%in%colnames(D_met.enhB))),dimnames = list(rownames(D_met.enhB),RNA.Meth.samples[which(!RNA.Meth.samples%in%colnames(D_met.enhB))]))
+D_met.enhB_MOFA = as.data.frame(D_met.enhB_MOFA)
+D_met.enhB_MOFA = cbind(D_met.enhB,D_met.enhB_MOFA)
+D_met.enhB_MOFA = D_met.enhB_MOFA[,order(match(colnames(D_met.enhB_MOFA),RNA.Meth.samples))]
+D_met.enhB_MOFA = as.matrix(D_met.enhB_MOFA)
 
 ```
 **b)** Check that each data set distribution approximately follows a Gaussian distribution. Why is this assumption important?
+```
 
 **c)** Using the **create_mofa** function, create a MOFA object containing the resulting data sets.
 
