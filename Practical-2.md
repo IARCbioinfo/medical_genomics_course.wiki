@@ -61,8 +61,8 @@ Get the clinical data and the methylation data: https://drive.google.com/drive/f
 **1** Load the csv files using **read.table** function with `sep = ","` as argument. Load the txt files using the same function but setting `sep = "\t"`.
 
 e.g. 
-- `Data.Clin=read.table("Data.Clin.txt", header = TRUE, sep = "\t")`
-- `Manifest.hg38 = read.delim("Manifest_hg38.txt")`
+3 `Data.Clin=read.table("Data.Clin.txt", header = TRUE, sep = "\t")
+Manifest.hg38 = read.delim("Manifest_hg38.txt") 3 `
 - `Manifest.hg38$UCSC_RefGene_Name = as.character(Manifest.hg38$UCSC_RefGene_Name)`
 
 - `D_met=read.table("NormalisedFilteredMTable_noInf.csv", header = TRUE, sep = ",")`
