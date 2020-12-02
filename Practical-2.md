@@ -52,7 +52,9 @@ BiocManager::install("MOFA2")
 system("pip install mofapy2")
 ```
 To retrieve the data for the practical, you can type inside your rstudio session:
-`system("git clone https://github.com/IARCbioinfo/medical_genomics_course")`
+```
+system("git clone https://github.com/IARCbioinfo/medical_genomics_course")
+```
 
 ### Check MOFA2 install
 Tu make sure that MOFA2 is well installed with all dependencies, you can run the simple code from the help from the `run_mofa` function:
