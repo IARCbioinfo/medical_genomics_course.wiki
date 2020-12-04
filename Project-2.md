@@ -16,7 +16,7 @@ Light understanding of the two practicals:
 - good understanding of practical 2 (MOFA and UMAP)
 
 ## **Steps**
-1. download the gene expression matrices and methylation beta-values matrices (link to be given by supervisor)
+1. download the gene expression matrices and methylation beta-values matrices (https://drive.google.com/drive/folders/1G30efXkRtpgZ44arCLxllYClGxZwATXw?usp=sharing)
 2. create the multi-omic dataset, separating methylation probes in gene body, promoter regions, and enhancers, into different views (see the array annotation packages [IlluminaHumanMethylationEPICmanifest](http://bioconductor.org/packages/release/data/annotation/html/IlluminaHumanMethylationEPICmanifest.html) and [IlluminaHumanMethylation450kmanifest](http://bioconductor.org/packages/release/data/annotation/html/IlluminaHumanMethylation450kmanifest.html))
 3. pre-process the data (variance normalization of RNA-seq read counts, M-values computation, variance filtering of features) 
 4. run MOFA2 
