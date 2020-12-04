@@ -33,9 +33,9 @@ In this course, you will learn the basics of medical genomics, with a special fo
 ## Projects
 Several projects will be proposed to process (bioinformatic workflow development) and analyze cancer data, related to the interests of researchers of the International Agency for Research on Cancer - WHO. Students will work in small groups (~4-5 people). Weekly meetings (in person or remotely) will take place with the supervisor. 
 
-A **final project restitution** and debriefing will be held at the end of the module (Friday December the 18th at 10 am), consisting of **10 min presentations** by each group. **Grades** will be given to each group averaging:
-- a **project grade** given by the supervisor, accounting for 50% of the final grade; it is based on how students address the project and related issues
-- a **presentation grade** given by all supervisors, accounting for 50% of the final grade; it is based on the results from the project and how students can clearly communicate them
+The **code** used to perform the analyses will be annotated and given to the supervisor (e.g., R code for projects 1, 2, and 4, nextflow code for project 3). A **final project restitution** and debriefing will be held at the end of the module (Friday December the 18th at 10 am), consisting of **10 min presentations** by each group. **Grades** will be given to each group averaging:
+- a **project grade** given by the supervisor, accounting for 50% of the final grade. It is based on the supervisor's assessment of how students addressed the project and related issues (focusing on the process rather than the end results).
+- a **presentation grade** given by all supervisors, accounting for 50% of the final grade. It is based on the results from the project and the students' ability to clearly communicate them
 
 Projects are the following:
 - [Project 1: Building a transcriptomic map of small intestine neuroendocrine neoplasms](https://github.com/nalcala/medical_genomics_course/wiki/Project-1) 
