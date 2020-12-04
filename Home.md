@@ -31,8 +31,13 @@ In this course, you will learn the basics of medical genomics, with a special fo
 - [TP2: Performing a multi-omic analysis of cancer data with R](https://github.com/nalcala/medical_genomics_course/wiki/Practical-2)
 
 ## Projects
-Several projects will be proposed to process (bioinformatic workflow development) and analyze cancer data, related to the interests of researchers of the International Agency for Research on Cancer - WHO. Students will work in small groups (~4-5 people). Weekly meetings (in person or remotely) will take place with the supervisor. A final project restitution and debriefing will be held at the end of the module.
+Several projects will be proposed to process (bioinformatic workflow development) and analyze cancer data, related to the interests of researchers of the International Agency for Research on Cancer - WHO. Students will work in small groups (~4-5 people). Weekly meetings (in person or remotely) will take place with the supervisor. 
 
+A **final project restitution** and debriefing will be held at the end of the module (Friday December the 18th at 10 am), consisting of **10 min presentations** by each group. **Grades** will be given to each group averaging:
+- a **project grade** given by the supervisor, accounting for 50% of the final grade; it is based on how students address the project and related issues
+- a **presentation grade** given by all supervisors, accounting for 50% of the final grade; it is based on the results from the project and how students can clearly communicate them
+
+Projects are the following:
 - [Project 1: Building a transcriptomic map of small intestine neuroendocrine neoplasms](https://github.com/nalcala/medical_genomics_course/wiki/Project-1) 
 - [Project 2: Building a methylation map and multi-omic map for lung cancers](https://github.com/nalcala/medical_genomics_course/wiki/Project-2)
 - [Project 3: Creating a workflow to identify recurrent somatic copy number alterations](https://github.com/nalcala/medical_genomics_course/wiki/Project-3)
