@@ -62,9 +62,13 @@ You can have a look at the [NextFlow tutorial](https://seqera.io/training/). And
 ## Understanding Nextflow
 
 **Question 1:** 
+
 **a)** run the HelloWorld pipeline
+
 **b)** What does each line of output mean?
+
 **c)** Run the same command several times. What changes and why?
+
 **d)** Run the same command with the "-resume" flag. What changes and what does it mean?
 
 ## How to use publicly available workflows?
