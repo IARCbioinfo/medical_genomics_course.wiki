@@ -183,5 +183,3 @@ You will adapt the previous pipeline to quantify RNAseq from dataset [SRP156394]
 - how can we access the current output (stdout) of the salmon run? how many fragments have been processed so far?
 - what is the current resource usage (memory and cpu) on your machine? 
 
-## Corrections
-The codes for HelloWorld.nf (Q3-4) and Salmon (Q5-8) are in folder  [correction_TP1](https://github.com/IARCbioinfo/medical_genomics_course/tree/main/correction_TP1).
