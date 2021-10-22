@@ -5,6 +5,7 @@ Somatic mutational processes are numerous, both due to endogenous (e.g., DNA rep
 
 ## **Data**
 - Mutational signatures for cancers from 37 cancer types (https://dcc.icgc.org/api/v1/download?fn=/PCAWG/mutational_signatures/Signatures_in_Samples/SP_Signatures_in_Samples/PCAWG_sigProfiler_SBS_signatures_in_samples.csv , https://dcc.icgc.org/api/v1/download?fn=/PCAWG/mutational_signatures/Signatures_in_Samples/SP_Signatures_in_Samples/PCAWG_SigProfiler_ID_signatures_in_samples.csv , https://dcc.icgc.org/api/v1/download?fn=/PCAWG/mutational_signatures/Signatures_in_Samples/SP_Signatures_in_Samples/PCAWG_sigProfiler_DBS_signatures_in_samples.csv)
+- corresponding clinical data at https://dcc.icgc.org/releases/PCAWG/clinical_and_histology
 
 ## **Requirements**
 Scripting in R, understanding of hypothesis testing and data exploration
