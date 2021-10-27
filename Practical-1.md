@@ -14,11 +14,15 @@ The slides are available [here](https://github.com/IARCbioinfo/medical_genomics_
 ```
 singularity pull docker://iarcbioinfo/medical_genomics_course:practical1
 ```
+Start a shell within the container:
+```
+singularity shell practical1.sif
+```
 
-### **Alternative 1: install software manually**
+### **Alternative: install software manually**
 - Install nextflow: type `wget -qO- https://get.nextflow.io | bash`
-
-
+- Intall fastqc (https://www.bioinformatics.babraham.ac.uk/projects/download.html#fastqc)
+- Install salmon (https://combine-lab.github.io/salmon/getting_started/)
 
 ## Resources
 
@@ -47,7 +51,7 @@ You can have a look at the [NextFlow tutorial](https://seqera.io/training/). And
 
 **Question 3:**
 
-**a)** Browse the repository https://github.com/IARCbioinfo/fastqc-nf for information on how to run the pipeline using singularity on some of the test data from https://github.com/IARCbioinfo/data_test
+**a)** Browse the repository https://github.com/IARCbioinfo/fastqc-nf for information on how to run the pipeline on some of the test data from https://github.com/IARCbioinfo/data_test
 
 **b)** Run the pipeline.
 
@@ -60,11 +64,11 @@ Duration    : 3m 15s
 CPU hours   : (a few seconds)
 Succeeded   : 9
 ```
-*Note: singularity pull takes some time*
+
 
 ## Create your first nextflow script
 
-**Question 3:**</span> Try to create your first Nexflow script. 
+**Question 4:**</span> Try to create your first Nexflow script. 
 
 Call it "HelloWorld.nf". This script should contain:
 
@@ -85,15 +89,7 @@ Hello world!
 `
 
 ## Create your own pipeline
-You will create a pipeline aiming at mapping RNAseq paired reads to a reference genome.
-
-<span style='color:#0000b3'>**Question 4:**</span>  [Salmon](https://salmon.readthedocs.io/en/latest/) will be used as a pseudo aligner tool.
-<ol>
-<li> Create an `environment.yml` file specifying the Salmon dependency (see the anaconda cloud at https://anaconda.org/ to find available packages, versions, and their corresponding conda channels). 
-<li> To use the command <code>-profile conda</code>, you should create a <code>nextflow.config</code> file.
-</ol>
-
-
+You will create a pipeline aiming at mapping RNAseq paired reads to a reference genome using the [Salmon](https://salmon.readthedocs.io/en/latest/) pseudo aligner.
 
 <span style='color:#0000b3'>**Question 5:**</span>  Create a Nextflow script allowing indexing the reference genome with Salmon (see Salmon doc for usage).
 
@@ -143,4 +139,3 @@ You will adapt the previous pipeline to quantify RNAseq from dataset [SRP156394]
 - where are the files downloaded?
 - how can we access the current output (stdout) of the salmon run? how many fragments have been processed so far?
 - what is the current resource usage (memory and cpu) on your machine? 
-
