@@ -12,7 +12,7 @@ The slides are available [here](https://github.com/IARCbioinfo/medical_genomics_
 - Launch a terminal
 - Download the singularity container with all necessary software:
 ```
-singularity pull practical1
+singularity pull docker://nfcore/base
 ```
 
 ### **Alternative 1: install software manually**
