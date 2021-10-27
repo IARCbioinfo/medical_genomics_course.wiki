@@ -67,7 +67,7 @@ You can have a look at the [NextFlow tutorial](https://seqera.io/training/). And
 
 **Question 4:**</span> Try to create your first Nexflow script. 
 
-Call it "HelloWorld.nf". This script should contain:
+Call it "HelloWorld.nf". This script should contain, in addition to the `nextflow.enable.dsl=2` line specifying that we will use the newest version of the language:
 
 **a)** A parameter named *greeting* equal to "Hello world!" and a queue channel built from the previous parameter;
 
