@@ -45,7 +45,7 @@ Projects are the following:
 
 # Resources
 
-## Don't forget to join the Slack channel: https://join.slack.com/t/medicalgenomi-wkc1941/shared_invite/zt-imf2vepv-GK7MLJ~qhgjKIuVkjnu9mg
+## Don't forget to join the Slack channel: https://join.slack.com/t/medicalgenomics2021/shared_invite/zt-xvmqb2x0-XU~TF0lha5n9bW9C7D4Caw
 
 ## Domain-Specific programming Languages for bioinformatic workflows
 - [nextflow](https://www.nextflow.io/)
