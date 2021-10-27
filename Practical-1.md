@@ -54,7 +54,7 @@ You can have a look at the [NextFlow tutorial](https://seqera.io/training/). And
 
 **a)** Browse the repository https://github.com/IARCbioinfo/fastqc-nf for information on how to run the pipeline on some of the test data from https://github.com/IARCbioinfo/data_test
 
-**b)** Run the pipeline.
+**b)** Run the pipeline (note: you do not need to specify "-profile singularity" if you are running nextflow from the singularity container).
 
 **Expected outputs:**
 ```[4b/a37d19] process > fastqc_pretrim (NA06984_T_RG1) [100%] 3 of 3 ✔
