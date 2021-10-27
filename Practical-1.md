@@ -4,7 +4,7 @@
 - reliance on conda and docker/singularity containers for reproducibility
 - efficient use of github for open-source development and Continuous Integration automated tests
 
-## Lecture
+## Part I: Lecture
 
 The slides are available [here](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Medical_Genomics_TP1_Nextflow_alcalan_23Nov2020.pdf).
 
@@ -29,11 +29,12 @@ singularity shell practical1.sif
 You can have a look at the [NextFlow tutorial](https://seqera.io/training/). And the official [Nextflow documentation](https://www.nextflow.io/docs/latest/index.html), in particular that related to the [DSL2 syntax](https://www.nextflow.io/docs/latest/dsl2.html#).
 
 
-## Understanding Nextflow
+## Part II: using Nextflow
+### Understanding Nextflow
 
 **Question 1:** 
 
-**a)** run the HelloWorld nextflow pipeline pipeline (note: does not require any download)
+**a)** run the HelloWorld nextflow pipeline pipeline (note: requires a single command line)
 
 **b)** What does each line of output mean?
 
@@ -41,7 +42,7 @@ You can have a look at the [NextFlow tutorial](https://seqera.io/training/). And
 
 **d)** Run the same command with the "-resume" flag. What changes and what does it mean?
 
-## How to use publicly available workflows?
+### How to use publicly available workflows?
 
 **Question 2:**
 
@@ -66,7 +67,7 @@ Succeeded   : 9
 ```
 
 
-## Create your first nextflow script
+## Part III: Create your first nextflow script
 
 **Question 4:**</span> Try to create your first Nexflow script. 
 
@@ -88,7 +89,7 @@ Call it "HelloWorld.nf". This script should contain:
 Hello world!
 `
 
-## Create your own pipeline
+## Part IV: Create a real pipeline
 You will create a pipeline aiming at mapping RNAseq paired reads to a reference genome using the [Salmon](https://salmon.readthedocs.io/en/latest/) pseudo aligner.
 
 <span style='color:#0000b3'>**Question 5:**</span>  Create a Nextflow script allowing indexing the reference genome with Salmon (see Salmon doc for usage).
@@ -120,7 +121,7 @@ executor >  local (3)
 ```
 <span style='color:red'>**Question 7:**</span> How many reads have been mapped for the sample NA06984_T_RG1?
 
-## Process the lung tumor data from Lhadda et al. 2019
+## Part V: Process the lung tumor data from Lhadda et al. 2019
 You will adapt the previous pipeline to quantify RNAseq from dataset [SRP156394](https://www.ncbi.nlm.nih.gov/sra?term=SRP156394)
 
 <span style='color:#0000b3'>**Question 8:**</span>  Create a Nextflow script to quantify the sets of paired reads from an SRA dataset using Salmon:
