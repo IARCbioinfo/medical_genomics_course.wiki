@@ -60,10 +60,6 @@ You can have a look at the [NextFlow tutorial](https://seqera.io/training/). And
 ```[4b/a37d19] process > fastqc_pretrim (NA06984_T_RG1) [100%] 3 of 3 ✔
 [f9/f275c7] process > fastqc (NA06984_T_1.fastq)     [100%] 8 of 8 ✔
 [9b/f34b11] process > multiqc (multiqc)              [100%] 1 of 1 ✔
-Completed at: 24-nov.-2020 11:06:06
-Duration    : 3m 15s
-CPU hours   : (a few seconds)
-Succeeded   : 9
 ```
 
 
