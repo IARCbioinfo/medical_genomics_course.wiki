@@ -71,13 +71,15 @@ Call it "HelloWorld.nf". This script should contain:
 
 **a)** A parameter named *greeting* equal to "Hello world!" and a queue channel built from the previous parameter;
 
-**b)** A process that includes:
-    - An input declaration block built from the queue channel
-    - An output declaration block that creates a channel from the outputs of the "echo" command
-    - A bash process that should "echo" the input channel's value
-    - The output channel must be printed
+**b)** A "sayhello" process that includes:
 
-**c)** Run this script with the command line: `nextflow run HelloWorld.nf`. 
+    - An input declaration block taking a single variable parameter x
+    - An output declaration block containing the standard output (stdout)
+    - A shell block that should "echo" the value of variable x
+
+**c)** A workflow that calls the sayhello process on the queue channel created in (a) and prints the result
+
+**d)** Run this script
 
 **Expected output:**
 
