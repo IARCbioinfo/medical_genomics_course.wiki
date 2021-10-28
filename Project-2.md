@@ -28,4 +28,5 @@ Needs large memory for preprocessing (for methylation alone, ~1Gb RAM/100 sample
 
 
 ## Resources
-- [the methylation pre-processing R script](https://github.com/IARCbioinfo/Methylation_analysis_scripts) that was used to process the array data
+- [Methylation pre-processing R script](https://github.com/IARCbioinfo/Methylation_analysis_scripts) 
+- [ConsensusClusterPlus](https://bioconductor.org/packages/release/bioc/vignettes/ConsensusClusterPlus/inst/doc/ConsensusClusterPlus.pdf) tutorial 
