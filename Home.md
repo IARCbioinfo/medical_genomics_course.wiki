@@ -39,7 +39,7 @@ The **code** used to perform the analyses will be annotated and given to the sup
 
 Projects are the following:
 - [Project 1: Assessing the clinical relevance of variability in mutational signatures](https://github.com/nalcala/medical_genomics_course/wiki/Project-1) 
-- [Project 2: Building a methylation map and multi-omic map for lung cancers](https://github.com/nalcala/medical_genomics_course/wiki/Project-2)
+- [Project 2: Building a methylation map of rare lung cancers](https://github.com/nalcala/medical_genomics_course/wiki/Project-2)
 - [Project 3: Implement a bioinformatic workflow to detect differential RNA splicing](https://github.com/nalcala/medical_genomics_course/wiki/Project-3)
 - [Project 4: Metabolomics](https://github.com/adam-amara/Metabolomics-tutorial)
 
