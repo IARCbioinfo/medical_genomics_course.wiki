@@ -16,7 +16,7 @@ singularity pull docker://iarcbioinfo/medical_genomics_course:practical1
 ```
 Start a shell within the container:
 ```
-singularity shell practical1.sif
+singularity shell medical_genomics_course_practical1.sif
 ```
 
 ### **Alternative: install software manually**
