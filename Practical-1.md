@@ -189,19 +189,12 @@ expression/
 ## Part V: Process the lung tumor data from Lhadda et al. 2019
 You will adapt the previous pipeline to quantify RNAseq from dataset [SRP156394](https://www.ncbi.nlm.nih.gov/sra?term=SRP156394)
 
-<span style='color:#0000b3'>**Question 8:**</span>  Create a Nextflow script to quantify the sets of paired reads from an SRA dataset using Salmon:
+<span style='color:#0000b3'>**Question 8:**</span>  Pimp your script:
+Adapt your previous script (refer to the nextflow documentation):
+**a)** to use either a user-supplied index or, if no parameter is supplied, to compute an index as previously (use "if{}else{}" statements)
 
-**a)** Download a pre-built partial decoy transcriptome reference (see salmon documentation) into an appropriate folder
+**b)** Add cpus and memory directive in each process, that take a user supplied value
 
-**b)** Adapt your previous script to use this index instead of generating a new one
+**c)** Add an output folder parameter
 
-**c)** Ensure that the work directory is set to a folder appropriate for handling large data
-
-**d)** Adapt the Channel to retrieve data directly from SRA (restrict to a few files; students can use different ones)
-
-**e)** Run!
-
-<span style='color:#0000b3'>**Question 9:**</span>  Check the work directory during runtime
-- where are the files downloaded?
-- how can we access the current output (stdout) of the salmon run? how many fragments have been processed so far?
-- what is the current resource usage (memory and cpu) on your machine? 
+**d)** Add a process that aggregates the individual sample outputs into a single matrix file (look at the channel operators in the nextflow documentation for the appropriate one)
