@@ -101,9 +101,9 @@ Similarly to the script of Q4, the script should enable nextflow dsl2, and:
 
 **c)** the process buildIndex should contain the directive `publishDir` to **copy** the output files in a folder named `index`
 
-**d)** the process buildIndex should contain a shell directive that runs the salmon command ("salmon index [options]", see Salmon doc)
+**d)** the process buildIndex should contain a shell directive that runs the salmon command (of the form `salmon index -t ref.fasta -i transcripts_index`, see Salmon doc)
 
-You can test the script using the reference fasta file "17_7572000-7591000.fasta" from the "REF" folder of the "data_test" downloaded Q2.
+**e)** test the script using the reference fasta file "17_7572000-7591000.fasta" from the "REF" folder of the "data_test" downloaded Q2.
 
 **Expected outputs:**
 ```
@@ -135,24 +135,55 @@ index
 
 
 <span style='color:#0000b3'>**Question 6:**</span>  Create a Nextflow script to quantify the sets of paired reads using Salmon:
+Starting from the script of Q5,
 
-**a)** Write a new process in the previous script;
+**a)** Add a channel reading fastq file pairs (see channel factory slides) of the form "tumorA_1.fastq.gz" and "tumorA_2.fastq.gz"
 
-**b)** Create an input section including the index and the reads;
+**b)** Write a new process "quant"
 
-**c)** Create a directive specifying the number of threads (CPUs) to use;
+**c)** Create an input section including the index, and the channel with reads pairs (be mindful of the input type)
 
-**d)** The output files should be in a directory named `Quantification`
+**d)** The output files should be published in a directory named `expression`
+
+**e)** Create a shell directive that runs the salmon command and outputs a directory named after the sample (of the form `salmon quant -i transcripts_index -l A -1 tumorA_1.fastq.gz -2 tumorA_2.fastq.gz -o tumorA`, see Salmon doc)
+
+**f)** Update the workflow to run the quant process after the buildIndex process
+
+**g)** Run the script on the fastq files in the "FASTQ" folder of "data_test"
 
 **Expected outputs:**
 
 ```
-N E X T F L O W  ~  version 20.10.0
-Launching `Salmon.nf` [lethal_wright] - revision: 6507edfc84
+N E X T F L O W  ~  version 21.04.0
+Launching `Q6_Salmon.nf` [marvelous_hopper] - revision: 97de621fe6
 executor >  local (3)
-[26/346a47] process > index       [100%] 1 of 1 ✔
-[fa/2c458b] process > quantif (1) [100%] 3 of 3 ✔
+[47/5a6370] process > buildIndex [100%] 1 of 1, cached: 1 ✔
+[8f/8ea465] process > quant (3)  [100%] 3 of 3 ✔
 ```
+
+Additionally, the following folders should have been created:
+```
+expression/
+├── NA06984_T
+│   ├── aux_info
+│   ├── libParams
+│   └── logs
+├── NA06984_T_RG1
+│   ├── aux_info
+│   ├── libParams
+│   └── logs
+├── NA06984_T_RG2
+│   ├── aux_info
+│   ├── libParams
+│   └── logs
+└── transcripts_quant
+    ├── aux_info
+    ├── libParams
+    └── logs
+
+```
+
+
 <span style='color:red'>**Question 7:**</span> How many reads have been mapped for the sample NA06984_T_RG1?
 
 ## Part V: Process the lung tumor data from Lhadda et al. 2019
