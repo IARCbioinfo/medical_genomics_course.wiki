@@ -94,9 +94,13 @@ You will create a pipeline aiming at mapping RNAseq paired reads to a reference 
 
 <span style='color:#0000b3'>**Question 5:**</span>  Create a Nextflow script allowing indexing the reference genome with Salmon (see Salmon doc for usage).
 Similarly to the script of Q4, the script should enable nextflow dsl2, and:
+
 **a)** create a channel for the reference genome fasta file (see channel factory slides)
+
 **b)** declare a process "buildIndex" that takes a reference channel as input and outputs the folder with transcript index created by salmon (see process slides for correct type declaration)
+
 **c)** the process buildIndex should contain the directive `publishDir` to **copy** the output files in a folder named `index`
+
 **d)** the process buildIndex should contain a shell directive that runs the salmon command ("salmon index [options]", see Salmon doc)
 
 You can test the script using the reference fasta file "17_7572000-7591000.fasta" from the "REF" folder of the "data_test" downloaded Q2.
