@@ -93,12 +93,42 @@ Hello world!
 You will create a pipeline aiming at mapping RNAseq paired reads to a reference genome using the [Salmon](https://salmon.readthedocs.io/en/latest/) pseudo aligner.
 
 <span style='color:#0000b3'>**Question 5:**</span>  Create a Nextflow script allowing indexing the reference genome with Salmon (see Salmon doc for usage).
+Similarly to the script of Q4, the script should enable nextflow dsl2, and:
+**a)** create a channel for the reference genome fasta file (see channel factory slides)
+**b)** declare a process "buildIndex" that takes a reference channel as input and outputs the folder with transcript index created by salmon (see process slides for correct type declaration)
+**c)** the process buildIndex should contain the directive `publishDir` to **copy** the output files in a folder named `index`
+**d)** the process buildIndex should contain a shell directive that runs the salmon command ("salmon index [options]", see Salmon doc)
 
-**a)** Use the directive `publishDir` to **copy** the output files in a folder named `INDEX`;
+You can test the script using the reference fasta file "17_7572000-7591000.fasta" from the "REF" folder of the "data_test" downloaded Q2.
 
-**b)** The input declarative block targets the reference genome file;
+**Expected outputs:**
+```
+N E X T F L O W  ~  version 21.04.0
+Launching `Salmon.nf` [distracted_hawking] - revision: 4bef0a1a68
+executor >  local (1)
+[bd/bdca51] process > buildIndex [100%] 1 of 1 ✔
+```
+Additionally, the following folders should have been created:
+```
+index
+└── transcripts_index
+    ├── complete_ref_lens.bin
+    ├── ctable.bin
+    ├── ctg_offsets.bin
+    ├── duplicate_clusters.tsv
+    ├── info.json
+    ├── mphf.bin
+    ├── pos.bin
+    ├── pre_indexing.log
+    ├── rank.bin
+    ├── refAccumLengths.bin
+    ├── ref_indexing.log
+    ├── reflengths.bin
+    ├── refseq.bin
+    ├── seq.bin
+    └── versionInfo.json
+```
 
-**c)** The output declarative block creates a channel receiving the outputs from Salmon.
 
 <span style='color:#0000b3'>**Question 6:**</span>  Create a Nextflow script to quantify the sets of paired reads using Salmon:
 
