@@ -186,8 +186,6 @@ expression/
 
 <span style='color:red'>**Question 7:**</span> How many reads have been mapped for the sample NA06984_T_RG1?
 
-## Part V: Process the lung tumor data from Lhadda et al. 2019
-You will adapt the previous pipeline to quantify RNAseq from dataset [SRP156394](https://www.ncbi.nlm.nih.gov/sra?term=SRP156394)
 
 <span style='color:#0000b3'>**Question 8:**</span>  Pimp your script:
 Adapt your previous script (refer to the nextflow documentation):
@@ -198,3 +196,5 @@ Adapt your previous script (refer to the nextflow documentation):
 **c)** Add an output folder parameter
 
 **d)** Add a process that aggregates the individual sample outputs into a single matrix file (look at the channel operators in the nextflow documentation for the appropriate one)
+
+**e)** Save processes into individual scripts and use modules (see DSL2 nextflow documentation) to load them. What is the advantage of this strategy?
