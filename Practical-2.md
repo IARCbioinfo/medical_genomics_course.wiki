@@ -47,6 +47,7 @@ MOFAmodel <- run_mofa(MOFAmodel)
 
 
 ## Steps
+### Data preprocessing
 <span style='color:#0000b3'>**Question 1: Loading the data**</span> 
 Get the clinical data and the methylation data: https://drive.google.com/drive/folders/1-b39__wIc8yQVBUaN8NNQCDIRQmW8BHd?usp=sharing
 
