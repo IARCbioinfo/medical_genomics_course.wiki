@@ -6,27 +6,32 @@
 The slides, along with the relevant slides from lecture 2 are available [here](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Medical_Genomics_TP2_MOFA2_alcalan_2Dec2020.pdf).
 
 ## Prerequisites
+- The data for the practical is in the github repository, in medical_genomics/Practical2/Data (e.g., retrieved with the command line `git clone https://github.com/IARCbioinfo/medical_genomics_course`)
 - R (v>=4.0) and python (v>3.0) installed
 - [MOFA+ installed](https://biofam.github.io/MOFA2/installation.html)
-- [DESeq2 installed](http://bioconductor.org/packages/release/bioc/html/DESeq2.html)
 
-### conda install
-If you want, to avoid conflicts with your existing R version and packages, you can use the singularity container. 
+### Singularity 
+You can use the singularity container to avoid installing R and MOFA2
 
+```
+singularity pull docker://iarcbioinfo/medical_genomics_course:practical2
+```
+Then run R within the container: 
+```
+singularity shell medical_genomics_course_practical2.sif
+```
 
-### Use rstudio cloud
+*Note: if you want a particular folder to be visible within singularity (in particular shared drives not in your working computer), use the singularity option "-B path:/mnt", where path is the original path of the folder in your computer, and /mnt is the location you will see within the singularity container*
+
+### Alternative: use rstudio cloud
 On https://rstudio.cloud/, login and create a session
 
 ```
-install.packages("reticulate")
-library(reticulate)
-py_discover_config()
 if (!requireNamespace("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
 BiocManager::install("MOFA2")
-system("pip install mofapy2")
 ```
-To retrieve the data for the practical, you can type inside your rstudio session:
+Note: To retrieve the data for the practical within rstudio server cloud, you can type inside your rstudio session:
 ```
 system("git clone https://github.com/IARCbioinfo/medical_genomics_course")
 ```
@@ -49,23 +54,19 @@ MOFAmodel <- run_mofa(MOFAmodel)
 ## Steps
 ### Data preprocessing
 <span style='color:#0000b3'>**Question 1: Loading the data**</span> 
-Get the clinical data and the methylation data: https://drive.google.com/drive/folders/1-b39__wIc8yQVBUaN8NNQCDIRQmW8BHd?usp=sharing
+Get the clinical data and the methylation data 
 
-**1** Load the csv files using **read.table** function with `sep = ","` as argument. Load the txt files using the same function but setting `sep = "\t"`.
+**1** Load the tab-separated-values files containing the clinical data (medical_genomics_course/Practical2/Data/Data.Clin.txt), the RNA expression data matrix (medical_genomics_course/Practical2/Data/RNA.tsv), and the 3 DNA mehtylation matrices (medical_genomics_course/Practical2/Data/DNAMeth_promoter.tsv , DNAMeth_genebody.tsv , and DNAMeth_enhancer.tsv) using your favorite file reading function (e.g., the `read.table` function from base R with `sep = "\t"` as argument, or the `read_tsv` function from package dplyr)
 
-**2** Check the objects you just created by using **head** and **dim** functions.
+**2** Check the objects you just created by using **head** and **dim** functions. What does each dimension represent? Does it matter if they do not?
 
 Get the expression data: https://github.com/IARCbioinfo/medical_genomics_course/tree/main/Data_TP2 
 
 <span style='color:#0000b3'>**Question 2: Create a MOFA object**</span> 
 
-**a)** For all the omic data sets, create matrices, with samples as columns and features as rows, containing the same samples and make sure they are added in the same order. Of note, if one omic data is not available for one sample, add this sample in the corresponding matrix with NA. 
+**a)** Check that each data set distribution approximately follows a Gaussian distribution. Why is this assumption important?
 
-One way can be to create empty matrices full of NA and then, add the values of samples which do have values in the methylation matrices...
-
-**b)** Check that each data set distribution approximately follows a Gaussian distribution. Why is this assumption important?
-
-**c)** Using the **create_mofa** function, create a MOFA object containing the resulting data sets.
+**b)** Using the **create_mofa** function, create a MOFA object containing the resulting data sets.
 
 ### Training the model
 
