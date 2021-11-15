@@ -84,7 +84,7 @@ Get the clinical data and the methylation data https://github.com/IARCbioinfo/me
 
 **b)** Check for outliers on all the MOFA axes, in your opinion, which axes should be removed from the downstream analyses? What can be the cause of such outliers?
 
-**c)** Using the **plot_factors_cor** function, assess the uniqueness of each MOFA axis. What would you do if some factors were highly correlated?
+**c)** Using the **plot_factor_cor** function, assess the uniqueness of each MOFA axis. What would you do if some factors were highly correlated?
 
 <span style='color:#0000b3'>**Bonus question: Comparison with uni-omic unsupervised analyses**</span> 
 
