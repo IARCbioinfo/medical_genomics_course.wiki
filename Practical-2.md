@@ -54,13 +54,13 @@ MOFAmodel <- run_mofa(MOFAmodel)
 ## Steps
 ### Data preprocessing
 <span style='color:#0000b3'>**Question 1: Loading the data**</span> 
-Get the clinical data and the methylation data 
+Get the clinical data and the methylation data https://github.com/IARCbioinfo/medical_genomics_course/tree/main/Practical2/Data 
+
 
 **1** Load the tab-separated-values files containing the clinical data (medical_genomics_course/Practical2/Data/Data.Clin.txt), the RNA expression data matrix (medical_genomics_course/Practical2/Data/RNA.tsv), and the 3 DNA mehtylation matrices (medical_genomics_course/Practical2/Data/DNAMeth_promoter.tsv , DNAMeth_genebody.tsv , and DNAMeth_enhancer.tsv) using your favorite file reading function (e.g., the `read.table` function from base R with `sep = "\t"` as argument, or the `read_tsv` function from package dplyr)
 
 **2** Check the objects you just created by using **head** and **dim** functions. What does each dimension represent? Does it matter if they do not?
 
-Get the expression data: https://github.com/IARCbioinfo/medical_genomics_course/tree/main/Data_TP2 
 
 <span style='color:#0000b3'>**Question 2: Create a MOFA object**</span> 
 
