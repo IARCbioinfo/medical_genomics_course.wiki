@@ -63,7 +63,7 @@ Get the clinical data and the methylation data https://github.com/IARCbioinfo/me
 
 <span style='color:#0000b3'>**Question 2: Create a MOFA object**</span> 
 
-**a)** Check that each data set distribution approximately follows a Gaussian distribution. Why is this assumption important?
+**a)** Visually check that each data set distribution approximately follows a Gaussian or a mixture of Gaussian distributions. Why is this assumption important?
 
 **b)** Using the **create_mofa** function, create a MOFA object containing the resulting data sets.
 
