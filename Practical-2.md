@@ -95,9 +95,11 @@ Get the clinical data and the methylation data https://github.com/IARCbioinfo/me
 ### Analysis and interpretation
 <span style='color:#0000b3'>**Question 5: Downstream analyses - part 1**</span> 
 
-**a)** Which parameter drives the MOFA latent factors (LFs) order? Plot the LF1-LF2 space and describe the distribution of the samples. 
+**a)** Which parameter drives the MOFA latent factors (LFs) order? 
 
-**b)** Using the **umap** package, compare your first observation of the LF1-LF2 space with umap using the 5 first LFs defined by MOFA.
+**b)** Plot the LF1-LF2 space and describe the distribution of the samples. Are histopathological types separated on LF1-LF2? What about molecular clusters?
+
+**b)** Using the **run_umap** function, compare your first observation of the LF1-LF2 space with umap using the 5 first LFs defined by MOFA. Are histopathological types better separated? What about molecular clusters?
 
 **c)** Using **plot_weights** function, identify the 10 genes for which the expression data contribute the most to LF1 and LF2, respectively. What are the top 10 enhancer CpGs contributing the most to LF1? Give the related genes using the Manifest file.
 
