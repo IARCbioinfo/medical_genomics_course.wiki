@@ -75,7 +75,7 @@ Get the clinical data and the methylation data https://github.com/IARCbioinfo/me
 
 **b)** Using the **prepare_mofa** function, prepare the created MOFA object for proper training.
 
-**c)** Run MOFA using the **run_mofa** function and save the resulting MOFA model locally.
+**c)** Run MOFA using the **run_mofa** function and save the resulting MOFA model locally. What is printed during the model training? When does the training stop?
 
 ### Quality control
 <span style='color:#0000b3'>**Question 4: MOFA run quality controls**</span> 
