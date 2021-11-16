@@ -22,6 +22,8 @@ if (!requireNamespace("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
 BiocManager::install("MOFA2")
  system("pip install mofapy2")
+library(reticulate)
+use_python(system("which python",intern=T), required=TRUE)
 ```
 Note: To retrieve the data for the practical within rstudio server cloud, you can type inside your rstudio session:
 ```
