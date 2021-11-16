@@ -41,7 +41,7 @@ singularity shell medical_genomics_course_practical2.sif R
 
 *Note: if you want a particular folder to be visible within singularity (in particular shared drives not in your working computer), use the singularity option "-B path:/mnt", where path is the original path of the folder in your computer, and /mnt is the location you will see within the singularity container*
 
-### Check MOFA2 install
+## Check MOFA2 install
 Tu make sure that MOFA2 is well installed with all dependencies, you can run the simple code from the help from the `run_mofa` function:
 ```
 library(MOFA2)
