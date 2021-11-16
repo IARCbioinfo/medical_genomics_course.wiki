@@ -16,9 +16,10 @@ You can use the singularity container to avoid installing R and MOFA2
 ```
 singularity pull docker://iarcbioinfo/medical_genomics_course:practical2
 ```
-Then run R within the container: 
+Then run the container and R within the container: 
 ```
 singularity shell medical_genomics_course_practical2.sif
+R
 ```
 
 *Note: if you want a particular folder to be visible within singularity (in particular shared drives not in your working computer), use the singularity option "-B path:/mnt", where path is the original path of the folder in your computer, and /mnt is the location you will see within the singularity container*
@@ -30,6 +31,7 @@ On https://rstudio.cloud/, login and create a session
 if (!requireNamespace("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
 BiocManager::install("MOFA2")
+ system("pip install mofapy2")
 ```
 Note: To retrieve the data for the practical within rstudio server cloud, you can type inside your rstudio session:
 ```
