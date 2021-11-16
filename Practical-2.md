@@ -10,20 +10,11 @@ The slides, along with the relevant slides from lecture 2 are available [here](h
 - R (v>=4.0) and python (v>3.0) installed
 - [MOFA+ installed](https://biofam.github.io/MOFA2/installation.html)
 
-### Singularity 
-You can use the singularity container to avoid installing R and MOFA2
+### Preferred way of running the practical: mybinder
 
-```
-singularity pull docker://iarcbioinfo/medical_genomics_course:practical2
-```
-Then run the container and R within the container: 
-```
-singularity shell medical_genomics_course_practical2.sif R
-```
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/IARCbioinfo/medical_genomics_course/HEAD?urlpath=rstudio)
 
-*Note: if you want a particular folder to be visible within singularity (in particular shared drives not in your working computer), use the singularity option "-B path:/mnt", where path is the original path of the folder in your computer, and /mnt is the location you will see within the singularity container*
-
-### Alternative: use rstudio cloud
+### Alternative 1: use rstudio cloud
 On https://rstudio.cloud/, login and create a session
 
 ```
@@ -36,6 +27,19 @@ Note: To retrieve the data for the practical within rstudio server cloud, you ca
 ```
 system("git clone https://github.com/IARCbioinfo/medical_genomics_course")
 ```
+
+### Alternative 2: Singularity 
+You can use the singularity container to avoid installing R and MOFA2
+
+```
+singularity pull docker://iarcbioinfo/medical_genomics_course:practical2
+```
+Then run the container and R within the container: 
+```
+singularity shell medical_genomics_course_practical2.sif R
+```
+
+*Note: if you want a particular folder to be visible within singularity (in particular shared drives not in your working computer), use the singularity option "-B path:/mnt", where path is the original path of the folder in your computer, and /mnt is the location you will see within the singularity container*
 
 ### Check MOFA2 install
 Tu make sure that MOFA2 is well installed with all dependencies, you can run the simple code from the help from the `run_mofa` function:
@@ -50,6 +54,8 @@ MOFAmodel <- prepare_mofa(MOFAmodel)
 # Run the MOFA model
 MOFAmodel <- run_mofa(MOFAmodel)
 ```
+
+Note: if you run into an error, try installing the mofapy2 python package `system("pip install mofapy2")`
 
 ## Steps
 ### Data preprocessing
