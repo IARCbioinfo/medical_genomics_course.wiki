@@ -10,11 +10,8 @@ The slides, along with the relevant slides from lecture 2 are available [here](h
 - R (v>=4.0) and python (v>3.0) installed
 - [MOFA+ installed](https://biofam.github.io/MOFA2/installation.html)
 
-### Preferred way of running the practical: mybinder
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/IARCbioinfo/medical_genomics_course/HEAD?urlpath=rstudio)
-
-### Alternative 1: use rstudio cloud
+### Preferred way: use rstudio cloud
 On https://rstudio.cloud/, login and create a session
 
 ```
@@ -27,6 +24,11 @@ Note: To retrieve the data for the practical within rstudio server cloud, you ca
 ```
 system("git clone https://github.com/IARCbioinfo/medical_genomics_course")
 ```
+
+### Alternative 1: mybinder
+
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/IARCbioinfo/medical_genomics_course/HEAD?urlpath=rstudio)
+
 
 ### Alternative 2: Singularity 
 You can use the singularity container to avoid installing R and MOFA2
