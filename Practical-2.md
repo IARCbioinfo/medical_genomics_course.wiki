@@ -22,8 +22,6 @@ if (!requireNamespace("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
 BiocManager::install("MOFA2")
  system("pip install mofapy2")
-library(reticulate)
-use_python(system("which python",intern=T), required=TRUE)
 ```
 Note: To retrieve the data for the practical within rstudio server cloud, you can type inside your rstudio session:
 ```
@@ -47,6 +45,8 @@ singularity shell medical_genomics_course_practical2.sif R
 Tu make sure that MOFA2 is well installed with all dependencies, you can run the simple code from the help from the `run_mofa` function:
 ```
 library(MOFA2)
+library(reticulate)
+use_python(system("which python",intern=T), required=TRUE)
 file <- system.file("extdata", "test_data.RData", package = "MOFA2")
 load(file)
 # Create the MOFA object
