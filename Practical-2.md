@@ -3,7 +3,7 @@
 - interpreting the results and finding clinical implications
 
 # Intro
-The slides, along with the relevant slides from lecture 2 are available [here](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Medical_Genomics_TP2_MOFA2_alcalan_2Dec2020.pdf).
+The slides, along with the relevant slides from lecture 2 are available [here](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Medical_Genomics_TP2_MOFA2_alcalan_17Nov2021.pdf).
 
 ## Prerequisites
 - The data for the practical is in the github repository, in medical_genomics/Practical2/Data (e.g., retrieved with the command line `git clone https://github.com/IARCbioinfo/medical_genomics_course`)
