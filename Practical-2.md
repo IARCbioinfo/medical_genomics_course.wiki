@@ -106,15 +106,15 @@ Get the clinical data and the methylation data https://github.com/IARCbioinfo/me
 ### Analysis and interpretation
 <span style='color:#0000b3'>**Question 5: Downstream analyses - part 1**</span> 
 
-**a)** Which parameter drives the MOFA latent factors (LFs) order? 
+**a)** Plot the LF1-LF2 space and describe the distribution of the samples. **Note: mofa factors can either be plotted using the plot_factors function or accessed using the get_factors function**
 
-**b)** Plot the LF1-LF2 space and describe the distribution of the samples. Are histopathological types separated on LF1-LF2? What about molecular clusters?
+**b)** Using the clinical data in *medical_genomics_course/Practical2/Data/Data.Clin.txt*, plot the LFs using different colors or shapes for each variable. Are histopathological types separated on the different LFs? What about molecular clusters? *Note: Typical carcinoids is the lowest grade, least aggressive type, while atypical carcinoids are higher grade and more aggressive*
 
-**b)** Using the **run_umap** function, compare your first observation of the LF1-LF2 space with umap using the 5 first LFs defined by MOFA. Are histopathological types better separated? What about molecular clusters?
+**c)** Using the **run_umap** function, compare your first observation of the LF1-LF2 space with umap using the 5 first LFs defined by MOFA. Are histopathological types better separated? What about molecular clusters?
 
-**c)** Using **plot_weights** function, identify the 10 genes for which the expression data contribute the most to LF1 and LF2, respectively. What are the top 10 enhancer CpGs contributing the most to LF1? Give the related genes using the Manifest file.
+**d)** Using the **plot_weights**, **plot_top_weights**, and **get_weights** functions, identify the 10 genes for which the expression data contribute the most to LF1 and LF2, respectively. What are the top 10 enhancer CpGs contributing the most to LF1? Give the related genes using the Manifest file.
 
-**d)** Using the GOrilla web page and the RNA-seq data set, perform a GSEA giving the most contributing pathways to the LF1 and LF2 definition, respectively. What are the common pathways?
+**e)** Using the GOrilla web page and the RNA-seq data set, perform a GSEA giving the most contributing pathways to the LF1 and LF2 definition, respectively. What are the common pathways?
 
 <span style='color:#0000b3'>**Question 6: Downstream analyses - part 2**</span> 
 
