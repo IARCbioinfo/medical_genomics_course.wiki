@@ -104,7 +104,7 @@ Get the clinical data and the methylation data https://github.com/IARCbioinfo/me
 **b)** Compare the resulting PCA-exp and PCA-meth with MOFA. Complete your quality control on MOFA.
 
 ### Analysis and interpretation
-<span style='color:#0000b3'>**Question 5: Downstream analyses - part 1**</span> 
+<span style='color:#0000b3'>**Question 5: Data visualisation**</span> 
 
 **a)** Plot the LF1-LF2 space and describe the distribution of the samples. **Note: mofa factors can either be plotted using the plot_factors function or accessed using the get_factors function**
 
@@ -112,22 +112,17 @@ Get the clinical data and the methylation data https://github.com/IARCbioinfo/me
 
 **c)** Using the **run_umap** function, compare your first observation of the LF1-LF2 space with umap using the 5 first LFs defined by MOFA. Are histopathological types better separated? What about molecular clusters?
 
-**d)** Using the **plot_weights**, **plot_top_weights**, and **get_weights** functions, identify the 10 genes for which the expression data contribute the most to LF1 and LF2, respectively. What are the top 10 enhancer CpGs contributing the most to LF1? Give the related genes using the Manifest file.
+<span style='color:#0000b3'>**Question 6: Biological interpretation of the latent factors**</span> 
 
-**e)** Using the GOrilla web page and the RNA-seq data set, perform a GSEA giving the most contributing pathways to the LF1 and LF2 definition, respectively. What are the common pathways?
+**a)** Using the **plot_weights**, **plot_top_weights**, and **get_weights** functions, and the gene annotation file *medical_genomics_course/Practical2/Data/RNA_gene_annotation.tsv*, identify the 10 genes for which the expression data contribute the most to LF1. Using google and google scholar, what can you say about the gene with the strongest weight?
 
-<span style='color:#0000b3'>**Question 6: Downstream analyses - part 2**</span> 
+**b)** Same with the top 10 enhancer CpGs contributing the most to LF1 (annotations in "medical_genomics_course/Practical2/Data/DNAMeth_enhancer_annotation.tsv")?
 
-**a)** In a table, provide the statistical association test results between clinical annotations given in the Clinical table and the 10 LFs defined by MOFA. Don’t forget the multiple-testing correction. Which clinical associations can you underline? 
+**c)** Using the *run_enrichment* function with the pathway database *MSigDB_v6.0_C2_human* from the *MOFAdata* package (`data("MSigDB_v6.0_C2_human")`) and the RNA-seq data set, perform a gene set enrichment analysis giving the most contributing pathways to LF1. What are the most significant pathways? What is your interpretation given the tumor type we are investigating?
 
-**b)** Using k-means clustering, identify the clusters of samples in the LF1-LF2 space. What kind of supervised analyses can be used to characterise these groups of samples?
+<span style='color:#0000b3'>**Question 7: Clinical profile and latent factors**</span> 
 
-
-<span style='color:#0000b3'>**Bonus question: Downstream analyses - bonus**</span> 
-
-**a)** Identify COSMIC genes, highly involved in the definition of LF1 and LF2 by their expression data using **plot_weights** function. 
-
-**b)** Using the **DESeq2** package, perform a differential expression analyses on two of the clusters you identify in Question 7. What are the COSMIC genes in common between the list of differentially expressed genes and the one identified in point **a)**?
+Provide the statistical association test results between clinical annotations given in the Clinical table and the first 3 LFs defined by MOFA. Which clinical associations can you underline? 
 
 ## Resources
 - [MOFA article](https://www.embopress.org/doi/full/10.15252/msb.20178124) and [MOFA+ article](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-02015-1)
