@@ -21,7 +21,7 @@ In this project, students will process LNEN DNA methylation array data, perform 
 
 2. Perform processing and quality control of data to generate methylation matrices for analysis following the workflow [available here](https://github.com/IARCbioinfo/Methylation_analysis_scripts)
 
-3. Create the dataset for consensus clustering and UMAP by a) separating methylation probes into gene body, promoter, and enhancer regions, b) selecting the 5,000 most variable sites in each (using the array annotation package: IlluminaHumanMethylationEPICmanifest), and c) combining into a single dataset
+3. Create the dataset for consensus clustering and UMAP by separating methylation probes into gene body, promoter, and enhancer regions, selecting the 5,000 most variable sites in each (using the array annotation package: IlluminaHumanMethylationEPICmanifest), and combining into a single dataset
 
 3. Perform consensus clustering using R package ConsensusClusterPlus
 
