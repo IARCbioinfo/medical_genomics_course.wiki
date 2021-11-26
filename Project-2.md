@@ -18,9 +18,18 @@ In this project, students will process LNEN DNA methylation array data, perform 
 
 ## **Steps**
 1. Download the IDAT files and sample characteristics file
+
 2. Perform processing and quality control of data to generate methylation matrices for analysis following the workflow [available here](https://github.com/IARCbioinfo/Methylation_analysis_scripts)
-3. Create the dataset for consensus clustering and UMAP by separating methylation probes into gene body, promoter, and enhancer regions, and selecting the 5,000 most variable sites in each (using the array annotation package: IlluminaHumanMethylationEPICmanifest) 
+
+3. Create the dataset for consensus clustering and UMAP by separating methylation probes into gene body, promoter, and enhancer regions, selecting the 5,000 most variable sites in each (using the array annotation package: IlluminaHumanMethylationEPICmanifest), and combining into a single dataset
+* Promoter probes are defined as ann$Regulatory_Feature_Group == "Promoter_Associated"
+* Enhancer probes are defined as ann$Phantom5_Enhancers != ""
+* Gene body probes are defined as grepl("Body|Exon", ann$UCSC_RefGene_Group)
+* Probes which fall into multiple categories must be labelled in this preference order: promoter then enhancer then gene body
+
+
 3. Perform consensus clustering using R package ConsensusClusterPlus
+
 4. Create tumour maps with UMAP (R package umap) coloring tumour samples by different features of interest including consensus cluster groups
 
 ## **Expected difficulties**
