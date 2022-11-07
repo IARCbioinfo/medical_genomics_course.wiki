@@ -38,10 +38,10 @@ The **code** used to perform the analyses will be annotated and given to the sup
 - a **presentation grade** given by all supervisors, accounting for 50% of the final grade. It is based on the results from the project and the students' ability to clearly communicate them
 
 Projects are the following:
-- [Project 1: Identifying tumor evolutionary trajectories from genomic data](https://github.com/nalcala/medical_genomics_course/wiki/Project-1) 
-- [Project 2: Build a "sarcoma index" and assess its clinical relevance using RNA-seq data](https://github.com/nalcala/medical_genomics_course/wiki/Project-2)
-- [Project 3: Compare the transcriptomic profiles of adult and pediatric sarcomas using RNA-seq data](https://github.com/nalcala/medical_genomics_course/wiki/Project-2)
-- [Project 4: Implement a bioinformatic workflow](https://github.com/nalcala/medical_genomics_course/wiki/Project-3)
+- Project 1: Identifying tumor evolutionary trajectories from genomic data
+- Project 2: Build a "sarcoma index" and assess its clinical relevance using RNA-seq data
+- Project 3: Compare the transcriptomic profiles of adult and pediatric sarcomas using RNA-seq data
+- Project 4: Implement a bioinformatic workflow
 - [Project 5: Metabolomics](https://github.com/adam-amara/Metabolomics-tutorial)
 
 # Resources
