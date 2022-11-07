@@ -6,7 +6,7 @@
 
 ## Part I: Lecture
 
-The slides are available [here](https://github.com/IARCbioinfo/medical_genomics_course/blob/8599834fff0880a15be9611c23ded717ea50f57d/Practical1/Medical_Genomics_TP1_Nextflow_alcalan_3Nov2021.pdf).
+The slides are available [here](https://github.com/IARCbioinfo/medical_genomics_course/blob/a69b70e5f11b1dd92a804a80ca6decdcf7b15ac8/Practical1/Medical_Genomics_TP1_Nextflow_alcalan_9Nov2022.pdf).
 
 ## Prerequisites
 - Launch a terminal
