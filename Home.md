@@ -40,8 +40,9 @@ The **code** used to perform the analyses will be annotated and given to the sup
 Projects are the following:
 - [Project 1: Identifying tumor evolutionary trajectories from genomic data](https://github.com/nalcala/medical_genomics_course/wiki/Project-1) 
 - [Project 2: Build a "sarcoma index" and assess its clinical relevance using RNA-seq data](https://github.com/nalcala/medical_genomics_course/wiki/Project-2)
-- [Project 3: Implement a bioinformatic workflow](https://github.com/nalcala/medical_genomics_course/wiki/Project-3)
-- [Project 4: Metabolomics](https://github.com/adam-amara/Metabolomics-tutorial)
+- [Project 3: Compare the transcriptomic profiles of adult and pediatric sarcomas using RNA-seq data](https://github.com/nalcala/medical_genomics_course/wiki/Project-2)
+- [Project 4: Implement a bioinformatic workflow](https://github.com/nalcala/medical_genomics_course/wiki/Project-3)
+- [Project 5: Metabolomics](https://github.com/adam-amara/Metabolomics-tutorial)
 
 # Resources
 
