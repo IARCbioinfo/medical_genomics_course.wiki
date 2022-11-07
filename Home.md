@@ -17,23 +17,23 @@ In this course, you will learn the basics of medical genomics, with a special fo
 - basics of programming
 
 # Course organization
-[**Introduction**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Medical_Genomics_Lecture0_introduction_3Nov2021.pdf): course objectives and organization
+[**Introduction**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Medical_Genomics_Lecture0_introduction_9Nov2022.pdf): course objectives and organization
 ## Lectures
-1. [**Genomics**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/medical_genomics_lecture_1.pdf): germline and somatic variation (SNVs, indels, structural variants, mutational signatures, cf DNA), resources (genome references, annotation, databases), sequencing strategies (whole-genome sequencing, whole-exome sequencing, arrays)
-2. [**Transcriptomics, multi-omics and beyond**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Medical_Genomics_Lecture2_RNAseq_alcalan_10Nov2021.pdf): heterogeneity and microenvironment, resources (tissue expression reference databases), sequencing strategies (bulk, single-cell), deconvolution, multi-omic integration, deep learning and integration with image analysis
-3. [**Metabolomics** Part 1](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Medical_Genomics_Lecture3_Metabolomics_part1.pdf) and [Part 2](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Medical_Genomics_Lecture3_Metabolomics_part2-compressed.pdf): Overview of metabolome and biomarkers, mass-spectrometry, metabolomics data processing and analysis, metabolite identification and metabolic pathway analysis, resources (databases, workflow repositories)
-4. [**Epigenomics**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Medical_Genomics_Lecture4_Epigenomics.pdf): chromatin and histone modification, resources (annotations and databases for tissue-specific profiles), ATAC-seq, bisulfite sequencing, methylation arrays, methylation quantification, peak calling, differentially methylated positions and regions, deconvolution and identification of cell types, inference of environmental risk factors
+1. **Genomics**: germline and somatic variation (SNVs, indels, structural variants, mutational signatures, cf DNA), resources (genome references, annotation, databases), sequencing strategies (whole-genome sequencing, whole-exome sequencing, arrays)
+2. **Transcriptomics, multi-omics and beyond**: heterogeneity and microenvironment, resources (tissue expression reference databases), sequencing strategies (bulk, single-cell), deconvolution, multi-omic integration, deep learning and integration with image analysis
+3. **Metabolomics**: Overview of metabolome and biomarkers, mass-spectrometry, metabolomics data processing and analysis, metabolite identification and metabolic pathway analysis, resources (databases, workflow repositories)
+4. **Epigenomics**: chromatin and histone modification, resources (annotations and databases for tissue-specific profiles), ATAC-seq, bisulfite sequencing, methylation arrays, methylation quantification, peak calling, differentially methylated positions and regions, deconvolution and identification of cell types, inference of environmental risk factors
 
-**Bonus**: [course on cancer evolution](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Bonus_alcala_omics30_evolution_v2.pdf)
+**Bonus**: [Cancer ecology and evolution lecture for the "Precision medicine in oncology" Master 2 from Lyon 1 University](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/Alcala_omics30_2022_Cancer_EcoEvo.pdf)
 
 ## Practicals
 - [TP1: Developing and deploying an open-source medical genomic bioinformatic workflow](https://github.com/nalcala/medical_genomics_course/wiki/Practical-1)
 - [TP2: Performing a multi-omic analysis of cancer data with R](https://github.com/nalcala/medical_genomics_course/wiki/Practical-2)
 
 ## Projects
-Several projects will be proposed to process (bioinformatic workflow development) and analyze cancer data, related to the interests of researchers of the International Agency for Research on Cancer - WHO. Students will work in small groups (~3-5 people). Weekly meetings (in person or remotely) will take place with the supervisor. 
+Several projects will be proposed to process (bioinformatic workflow development) and analyze cancer data, related to the interests of researchers of the International Agency for Research on Cancer - WHO. Students will work in small groups (~3-4 people). Weekly meetings (in person or remotely) will take place with the supervisor. 
 
-The **code** used to perform the analyses will be annotated and given to the supervisor (e.g., R code for projects 1, 2, and 4, nextflow code for project 3). A **final project restitution** and debriefing will be held at the end of the module (Friday December the 18th at 10 am), consisting of **10 min presentations** by each group. **Grades** will be given to each group averaging:
+The **code** used to perform the analyses will be annotated and given to the supervisor (e.g., R code for projects 1, 2, and 4, nextflow code for project 3). A **final project restitution** and debriefing will be held at the end of the module (January the 18th at 10 am), consisting of **10 min presentations** by each group. **Grades** will be given to each group averaging:
 - a **project grade** given by the supervisor, accounting for 50% of the final grade. It is based on the supervisor's assessment of how students addressed the project and related issues (focusing on the process rather than the end results).
 - a **presentation grade** given by all supervisors, accounting for 50% of the final grade. It is based on the results from the project and the students' ability to clearly communicate them
 
@@ -44,8 +44,6 @@ Projects are the following:
 - [Project 4: Metabolomics](https://github.com/adam-amara/Metabolomics-tutorial)
 
 # Resources
-
-## Don't forget to join the Slack channel: https://join.slack.com/t/medicalgenomics2021/shared_invite/zt-xvmqb2x0-XU~TF0lha5n9bW9C7D4Caw
 
 ## Domain-Specific programming Languages for bioinformatic workflows
 - [nextflow](https://www.nextflow.io/)
