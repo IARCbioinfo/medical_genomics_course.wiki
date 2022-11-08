@@ -1,8 +1,8 @@
-# **Project 3: Implement a bioinformatic workflow to detect differential RNA splicing**
+# **Project 4: Implement a bioinformatic workflow to detect viral infections in tumors**
 
 ## **Background**
 
-Many cancers are at least partly initiated by the expression of aberrant transcript isoforms. RNA-seq is often analyzed using known annotated isoforms but tumors can also express novel isoforms that can only detected using dedicated tools.
+Some viruses such as HPV are known to be associated with cancer. Nevertheless, the association between viral infection and rare cancers is unknown.
 
 ## **Data**
 - simple fastq file, available at https://github.com/IARCbioinfo/data_test
@@ -14,7 +14,7 @@ Many cancers are at least partly initiated by the expression of aberrant transcr
 ## **Steps**
 1. download the https://github.com/IARCbioinfo/data_test
 2. download and test software [SUPPA2](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-018-1417-1) (see [documentation](https://github.com/comprna/SUPPA))
-3. write a nextflow pipeline, following the IARCbioinfo template ([IARCbioinfo/template-nf](https://github.com/IARCbioinfo)). The script would require (1) a process that trims reads, (2) a process to run RNA-seq quantification with salmon; (2) a process that runs SUPPA2. 
+3. write a nextflow pipeline, following the IARCbioinfo template ([IARCbioinfo/template-nf](https://github.com/IARCbioinfo)). 
 4. Optional, if time left: running the script on an actual cancer case from SRA
 
 ## **Expected difficulties**
