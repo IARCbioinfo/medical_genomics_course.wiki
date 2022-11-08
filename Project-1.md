@@ -1,10 +1,11 @@
-# **Project 1: Assessing the clinical relevance of variability in mutational signatures**
+# **Project 1: Assessing the repeatability of tumor evolutionary histories**
 
 ## **Background**
-Somatic mutational processes are numerous, both due to endogenous (e.g., DNA repair defects) and exogenous processes (e.g., tobacco and UV light), generating characteristic mutational signatures (see review by [Koh et al. 2021](https://www.nature.com/articles/s41568-021-00377-7)). Although the activity of each mutational signature has been shown to vary strongly among cancers, their variability have not been rigorously investigated. We recently developed summary and test statistics to assess the variability of stochastic matrices allowing to test hypotheses about the variability of a the proportions of feature among individuals ([Morrison et al. 2021](https://www.biorxiv.org/content/10.1101/2021.09.24.461741v1.full)) that allows to tackle these questions.
+Normal cells transform into cancerous cells by acquiring biological capabilities summarized into 10 hallmarks of cancer (Hanahan and Weinberg 2000). Hallmarks of cancer are usually acquired through somatic genomic alterations in cancer genes, whereby a DNA alteration (SNV, indel, structural variant) appears in the tumor due to intrinsic errors in DNA copy during mitosis or due to extrinsic factors such as environmental exposures (smoking, UV light, etc). Although the influence of cancer genes on each hallmark of cancer is well documented, and although recent large-scale genomic studies have revealed the temporal acquisition of somatic alterations in suche cancer genes, whether there is a necessary sequence of acquisition of cancer hallmarks is unknown.
 
 ## **Data**
-- Mutational signatures for cancers from 37 cancer types (https://dcc.icgc.org/api/v1/download?fn=/PCAWG/mutational_signatures/Signatures_in_Samples/SP_Signatures_in_Samples/PCAWG_sigProfiler_SBS_signatures_in_samples.csv , https://dcc.icgc.org/api/v1/download?fn=/PCAWG/mutational_signatures/Signatures_in_Samples/SP_Signatures_in_Samples/PCAWG_SigProfiler_ID_signatures_in_samples.csv , https://dcc.icgc.org/api/v1/download?fn=/PCAWG/mutational_signatures/Signatures_in_Samples/SP_Signatures_in_Samples/PCAWG_sigProfiler_DBS_signatures_in_samples.csv)
+- Timed mutational data for cancers from 37 cancer types from the PCAWG consortium
+- Hallmarks of cancer from the cosmic database
 - corresponding clinical data at https://dcc.icgc.org/releases/PCAWG/clinical_and_histology
 
 ## **Requirements**
@@ -12,11 +13,12 @@ Scripting in R, understanding of hypothesis testing and data exploration
 
 ## **Steps**
 1. download the data
-2. Install the R package FSTruct https://github.com/MaikeMorrison/FSTruct
-3. Compute the statistic 
+2. annotate mutations for their respective hallmarks
+3. Enumerate the hallmark trajectories
+4. Test for general enrichment of trajectories
+5. Test for association between trajectories and cancer type and survival
 
 ## **Expected difficulties**
 
 
 ## Resources
-- COSMIC signatures (https://cancer.sanger.ac.uk/signatures/)
