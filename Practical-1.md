@@ -14,12 +14,6 @@ The slides are available [here](https://github.com/IARCbioinfo/medical_genomics_
 ```
 singularity pull docker://iarcbioinfo/medical_genomics_course:practical1
 ```
-Start a shell within the container:
-```
-singularity shell medical_genomics_course_practical1.sif
-```
-
-**Note: if you want a particular folder to be visible within singularity (in particular shared drives not in your working computer), use the singularity option "-B path:/mnt"**, where path is the original path of the folder in your computer, and /mnt is the location you will see within the singularity container
 
 ### **Alternative: install software manually**
 - Nextflow should already be installed in your machine. Otherwise, you can install it manually: type `wget -qO- https://get.nextflow.io | bash`
@@ -56,7 +50,7 @@ You can have a look at the [NextFlow tutorial](https://seqera.io/training/). And
 
 **a)** Browse the repository https://github.com/IARCbioinfo/fastqc-nf for information on how to run the pipeline on some of the test data from https://github.com/IARCbioinfo/data_test
 
-**b)** Run the pipeline (note: you do not need to specify "-profile singularity" if you are running nextflow from the singularity container).
+**b)** Run the pipeline.
 
 **Expected outputs:**
 ```[4b/a37d19] process > fastqc_pretrim (NA06984_T_RG1) [100%] 3 of 3 ✔
@@ -64,12 +58,13 @@ You can have a look at the [NextFlow tutorial](https://seqera.io/training/). And
 [9b/f34b11] process > multiqc (multiqc)              [100%] 1 of 1 ✔
 ```
 
+**c)** Run the pipeline a second time with a different output folder. Why is it much faster?
 
 ## Part III: Create your first nextflow script
 
 **Question 4:**</span> Try to create your first Nexflow script. 
 
-Call it "HelloWorld.nf". This script should contain, in addition to the `nextflow.enable.dsl=2` line specifying that we will use the newest version of the language:
+Call it "HelloWorld.nf". This script should contain:
 
 **a)** A parameter named *greeting* equal to "Hello world!" and a queue channel built from the previous parameter;
 
