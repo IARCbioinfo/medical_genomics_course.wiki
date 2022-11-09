@@ -22,7 +22,7 @@ singularity shell medical_genomics_course_practical1.sif
 **Note: if you want a particular folder to be visible within singularity (in particular shared drives not in your working computer), use the singularity option "-B path:/mnt"**, where path is the original path of the folder in your computer, and /mnt is the location you will see within the singularity container
 
 ### **Alternative: install software manually**
-- Install nextflow: type `wget -qO- https://get.nextflow.io | bash`
+- Nextflow should already be installed in your machine. Otherwise, you can install it manually: type `wget -qO- https://get.nextflow.io | bash`
 - Intall fastqc (https://www.bioinformatics.babraham.ac.uk/projects/download.html#fastqc)
 - Install salmon (https://combine-lab.github.io/salmon/getting_started/)
 
