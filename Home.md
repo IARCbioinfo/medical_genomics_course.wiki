@@ -42,7 +42,8 @@ Projects are the following:
 - [Project 2: Build a "sarcoma index" and assess its clinical relevance using RNA-seq data](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-2)
 - [Project 3: Compare the transcriptomic profiles of adult and pediatric sarcomas using RNA-seq data](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-3)
 - [Project 4: Implement a bioinformatic workflow to detect viral infections in tumors](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-4)
-- [Project 5: Machine learning for metabolomics](https://github.com/adam-amara/Metabolomics-tutorial)
+- [Project 5: Single-cell RNA-seq analyses of malignant pleural mesothelioma](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-5)
+- [Project 6: Machine learning for metabolomics](https://github.com/adam-amara/Metabolomics-tutorial)
 
 # Resources
 
