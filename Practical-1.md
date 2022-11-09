@@ -62,7 +62,7 @@ You can have a look at the [NextFlow tutorial](https://seqera.io/training/). And
 
 ## Part III: Create your first nextflow script
 
-**Question 4:**</span> Try to create your first Nexflow script. 
+**Question 4:**</span> Create your first Nexflow script (with a simple text editor such as nano, vim, or emacs). 
 
 Call it "HelloWorld.nf". This script should contain:
 
