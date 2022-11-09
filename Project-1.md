@@ -22,3 +22,5 @@ Scripting in R, understanding of hypothesis testing and data exploration
 
 
 ## Resources
+- [Hallmarks of cancer paper](https://www.cell.com/fulltext/S0092-8674(11)00127-9)
+- [The Catalog of somatic mutations in cancer (COSMIC)](https://cancer.sanger.ac.uk/cosmic/census-page/MET) 
