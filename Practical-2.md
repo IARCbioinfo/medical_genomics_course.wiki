@@ -11,7 +11,13 @@ The slides, along with the relevant slides from lecture 2 are available [here](h
 - [MOFA+ installed](https://biofam.github.io/MOFA2/installation.html)
 
 
-### Preferred way: use rstudio cloud
+### Preferred way: local machine
+MOFA should already be installed in your local machine. Check the installation of mofapy2 in python3.7:
+```
+pip3.7 install mofapy2
+```
+
+### Alternative: use rstudio cloud
 On https://rstudio.cloud/, login and create a session
 
 ```
@@ -25,12 +31,12 @@ Note: To retrieve the data for the practical within rstudio server cloud, you ca
 system("git clone https://github.com/IARCbioinfo/medical_genomics_course")
 ```
 
-### Alternative 1: mybinder
+### Alternative 2: mybinder
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/IARCbioinfo/medical_genomics_course/HEAD?urlpath=rstudio)
 
 
-### Alternative 2: Singularity 
+### Alternative 3: Singularity 
 You can use the singularity container to avoid installing R and MOFA2
 
 ```
@@ -48,7 +54,7 @@ Tu make sure that MOFA2 is well installed with all dependencies, you can run the
 ```
 library(MOFA2)
 library(reticulate)
-use_python(system("which python",intern=T), required=TRUE)
+use_python(system("which python3.7",intern=T), required=TRUE)
 file <- system.file("extdata", "test_data.RData", package = "MOFA2")
 load(file)
 # Create the MOFA object
@@ -58,8 +64,6 @@ MOFAmodel <- prepare_mofa(MOFAmodel)
 # Run the MOFA model
 MOFAmodel <- run_mofa(MOFAmodel)
 ```
-
-Note: if you run into an error, try installing the mofapy2 python package `system("pip install mofapy2")`
 
 ## Steps
 ### Data preprocessing
