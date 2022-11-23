@@ -4,7 +4,9 @@
 
 The [Sarcomics](http://rarecancersgenomics.com/sarcomics/) project aims to characterize soft tissue sarcoma, a rare and mysterious cancer type that can happen in all parts of the body, and affects all ages--from children to elderly. Although seemingly radically different from other cancer types, a recent study on small-cell lung cancer showed that a certain number of tumors from other cancer types presented a signature of small-cell lung cancer and might thus benefit from treatments usually reserved to small-cell lung cancer. Recent pan cancer studies similarly suggest that some non-sarcomas are also actually molecularly closer to sarcomas than to their own tumor type. 
 
-In this project, students will use RNA-seq expression data of sarcomas to compute a sarcoma score, and then apply it to cancer from the most common tumor types to identify cryptic sarcomas.
+![](https://www.cell.com/cms/attachment/59387cc8-c6ff-43e1-b32b-77e3c8a7bf97/fx1.jpg) ![](https://ars.els-cdn.com/content/image/1-s2.0-S153561081930296X-fx1.jpg)
+
+In this project, students will use RNA-seq expression data of sarcomas and related cancers (carcinosarcomas and mesothelioma) to compute a sarcoma score, and then apply it to cancer from the most common tumor types to identify cryptic sarcomas.
 
 ## **Data**
 - matrices of RNA expression
