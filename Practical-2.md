@@ -87,6 +87,9 @@ Get the clinical data and the methylation data https://github.com/IARCbioinfo/me
 
 **c)** Run MOFA using the **run_mofa** function and save the resulting MOFA model locally. What is printed during the model training? When does the training stop?
 
+***Note: if MOFA crashes or does not run, load the already trained model in the github repo with 
+``` MOFAmodel <- load_model("medical_genomics_course/Practical2/Data/MOFA.hdf5")```***
+
 ### Quality control
 <span style='color:#0000b3'>**Question 4: MOFA run quality controls**</span> 
 
