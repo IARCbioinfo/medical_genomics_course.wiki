@@ -2,7 +2,12 @@
 
 ## **Background**
 
-The [Sarkidomics](http://rarecancersgenomics.com/sarcomics/) project aims to characterize pediatric soft tissue sarcoma, a rare and mysterious cancer type that can happen in all parts of the body. 
+The [Sarkidomics](http://rarecancersgenomics.com/sarcomics/) project aims to characterize pediatric sarcomas, a very heterogeneous group of tumors that account for 10% of childhood cancers. Although sarcomas also occur in adults, they are much rarer (<3% of cancers) and present a different cell morphology than childhood cancers.
+
+<p align="center">
+<img src="https://nci-media.cancer.gov/pdq/media/images/776690.jpg" width="700"> 
+</p>
+
 
 In this project, students will use RNA-seq expression data of adult and pediatric sarcomas to compare their profiles.
 
