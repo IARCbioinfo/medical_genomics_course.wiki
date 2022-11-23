@@ -7,6 +7,8 @@ Viruses can promote cancer through the integration to the human genome or throug
 This project consists in implementing a viral detection workflow from next-generation sequencing data (RNA-seq or whole-genome sequencing) that could be used routinely in projects from the rare cancers genomics initiative. In particular, we will apply the pipeline to check for the importance of such infections in the carcinogenesis of the subtypes of the rare lung neuroendocrine tumors we recently identified ([Alcala, Leblay, Gabriel et al. 2019](https://www.nature.com/articles/s41467-019-11276-9)). 
 
 <p align="center">
+<img src="https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/nargab/4/2/10.1093_nargab_lqac032/1/lqac032fig1.jpeg?Expires=1672235404&Signature=GQTKjnfqvOE5dsO58hgOKVg6C15R3ibFkB1b-H2pN~UZLnTcrnFsh7i0FcPc2nR1JME4j3vt4XyAphkzVqhj7u5SgrrEh3rbUXAcbdj8L5UzXQxzY4tW~sNXskZzXzjIv8-kJC0xCDhZwrCw92~ItdlcjDm9ZWlWiSwHMCI0-CVI2OqyKD0RvNDfmQeCaV-DJ8KfUIiWGW-FFZhTU0twc~3w3Z42PRBnCl63tzR-8vWCnFW6AyR8BB~MYVjyCbeBDUBn3eqW6rHxKJ1Tp1e1IzJggI6dI-Y0VuoIP1PCl-SDav-0HjEpLBnKg4ScvZnjuoig7BMwP7vqMmSELtGZ7Q__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" width="800">  
+
 <img src="https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-019-11276-9/MediaObjects/41467_2019_11276_Fig1_HTML.png" width="500"> 
 </p>
 
