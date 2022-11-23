@@ -24,7 +24,7 @@ Malignant pleural mesothelioma (MPM) is a deadly disease, with a median survival
 ## **Expected difficulties**
 
 **Tips**:
-- look at tutorials
+- look at the seurat tutorial
 
 ## Resources
 - [seurat documentation](https://satijalab.org/seurat/)
