@@ -14,7 +14,7 @@ The slides, along with the relevant slides from lecture 2 are available [here](h
 ### Preferred way: local machine
 MOFA should already be installed in your local machine. Check the installation of mofapy2 in python3.7:
 ```
-pip3.7 install mofapy2
+pip3.7 install mofapy2==0.6.4
 ```
 
 ### Alternative: use rstudio cloud
