@@ -9,7 +9,7 @@ The [Sarcomics](http://rarecancersgenomics.com/sarcomics/) project aims to chara
 In this project, students will use RNA-seq expression data of sarcomas and related cancers (carcinosarcomas and mesothelioma) to compute a sarcoma score, and then apply it to cancer from the most common tumor types to identify cryptic sarcomas.
 
 ## **Data**
-- matrices of RNA expression
+- matrices of RNA expression for TCGA cohorts
 - clinical data
 
 ## **Requirements**
