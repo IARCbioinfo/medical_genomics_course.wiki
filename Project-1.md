@@ -34,4 +34,5 @@ Scripting in R, understanding of hypothesis testing (permutation tests) and data
 
 ## Resources
 - [Hallmarks of cancer paper](https://www.cell.com/fulltext/S0092-8674(11)00127-9)
+- [Cancer evolution paper from the PCAWG consortium](https://www.nature.com/articles/s41586-019-1907-7)
 - [The Catalog of somatic mutations in cancer (COSMIC)](https://cancer.sanger.ac.uk/cosmic/census-page/MET) 
