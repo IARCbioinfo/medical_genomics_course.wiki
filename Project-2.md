@@ -17,9 +17,9 @@ In this project, students will use RNA-seq expression data of sarcomas and relat
 - statistics (survival analyses)
 
 ## **Steps**
-1. Download the matrices and 
+1. Download the expression matrices for several TCGA cohorts (see with supervisor) 
 
-2. Perform a PCA of the data and identify a component associated with sarcomagenesis, and retrieve the weights of this component.
+2. Perform a PCA of the data, identify a principal component associated with sarcomagenesis, and retrieve the weights of this component.
 
 3. Use the weights to compute a score across all tumor types
 
@@ -27,6 +27,8 @@ In this project, students will use RNA-seq expression data of sarcomas and relat
 
 
 ## **Expected difficulties**
-
+- handling large datasets (thousand of tumor transcriptomes)
 
 ## Resources
+- [A paper using a similar approach to compute a small-cell score](https://www.sciencedirect.com/science/article/pii/S153561081930296X)
+- [The soft tissue sarcoma TCGA study](https://www.cell.com/cell/fulltext/S0092-8674(17)31203-5?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0092867417312035%3Fshowall%3Dtrue)
