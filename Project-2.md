@@ -18,10 +18,18 @@ In this project, students will use RNA-seq expression data of sarcomas and relat
 
 ## **Steps**
 1. Download the expression matrices for several TCGA cohorts (see with supervisor) 
+* The `VST50` R data contains the expression of the most variable genes across multiple patients from different cancer types
+* The `Attributes_samples_v5.csv` will tell you the tumor types for all these samples
 
 2. Perform a PCA of the data, identify a principal component associated with sarcomagenesis, and retrieve the weights of this component.
+If necessary, install the `ade4` r package.
+* MME, MMB and MMS correspond to malignant pleural mesothelioma with the Epithelioid, Biphasic, and Sarcomatoid types that we expect to be gradually more similar to Sarcomas
+* UCS corresponds to Uterine Carcinosarcomas, and we expect them to be intermediate between uterine carcinomas (UCEC) and Sarcomas.
+* All other types are different types of Sarcomas
+You should obtain something similar to the "SCN convergence" plot above (potentially rotated)
 
 3. Use the weights to compute a score across all tumor types
+* Use the same matrices as in [Project 3](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-3) 
 
 4. Test for an association between the sarcoma score and survival
 
