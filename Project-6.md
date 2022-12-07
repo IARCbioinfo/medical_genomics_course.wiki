@@ -28,7 +28,7 @@ The main objective of this projetc is for you to be able to understand how to an
 If you face an issue with getting access to the Binder server send a message on Slack to Adam Amara 
 
 ## Resources
-- Project 5 GitHub page: https://github.com/adam-amara/Metabolomics-tutorial
+- Project 6 GitHub page: https://github.com/OMB-IARC/MetaboPipeline_bioinfo
 - [XCMS documentation](https://www.bioconductor.org/packages/release/bioc/html/xcms.html)
 - [R in Jupyter Notebook](https://docs.anaconda.com/anaconda/navigator/tutorials/r-lang/)
 - [install Jupyter Notebook](https://jupyter.org/install)
