@@ -20,7 +20,7 @@ In this project, students will use RNA-seq expression data of adult and pediatri
 - statistics (linear and non-linear regression)
 
 ## **Steps**
-1. Download the matrices and link with clinical data [here](https://xenabrowser.net/datapages/?dataset=TumorCompendium_v11_PolyA_hugo_log2tpm_58581genes_2020-04-09.tsv&host=https%3A%2F%2Fxena.treehouse.gi.ucsc.edu%3A443) and [here](https://xenabrowser.net/datapages/?dataset=TreehousePEDv9_Ribodeplete_clinical_metadata.2019-03-25.tsv&host=https%3A%2F%2Fxena.treehouse.gi.ucsc.edu%3A443)
+1. Download the matrices and link with clinical data [here](https://xenabrowser.net/datapages/?dataset=TumorCompendium_v11_PolyA_hugo_log2tpm_58581genes_2020-04-09.tsv&host=https%3A%2F%2Fxena.treehouse.gi.ucsc.edu%3A443) and [here](https://xenabrowser.net/datapages/?dataset=clinical_TumorCompendium_v11_PolyA_2020-04-09.tsv&host=https%3A%2F%2Fxena.treehouse.gi.ucsc.edu%3A443)
 
 2. Perform a PCA and UMAP of the data (if necessary, install the umap and ade4 r packages)
 
