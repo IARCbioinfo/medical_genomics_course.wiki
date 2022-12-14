@@ -35,9 +35,9 @@ You should obtain something similar to Figure 4A from the [small cell convergenc
 
 4. Applications and interpretation
 * Do you observe a correlation between your score and the percentage of carcinomatous component in UCS? (you can find the percentages in this paper: https://www.cell.com/cancer-cell/fulltext/S1535-6108(17)30053-3)
-* Histopathologists have identified sarcomatoid components in some kidney cancer patients based on microscopic tissue examination (see https://www.nature.com/articles/s41467-021-21068-9). Do these patients also have a unusually high molecular sarcoma score as you defined it?
-* Test for an association between the sarcoma score and survival (see clinical data download in [Project 3 step 1](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-3))
-* Find the biological processes associated with the sarcoma score using a similar approach to the [small cell convergence paper](https://www.cell.com/cancer-cell/fulltext/S1535-6108(19)30296-X) (Figure 1C-D-E)
+* Histopathologists have identified sarcomatoid components in some kidney cancer patients based on microscopic tissue examination (see https://www.nature.com/articles/s41467-021-21068-9). Do these patients also have an unusually high molecular sarcoma score as you defined it?
+* Test for an association between the sarcoma score and survival. You can easily do survival analyses for TCGA patients using the [TCGABiolinks](https://bioconductor.org/packages/release/bioc/html/TCGAbiolinks.html) package (see functions `GDCquery_clinic` and `TCGAanalyze_survival` [here](https://bioconductor.org/packages/release/bioc/vignettes/TCGAbiolinks/inst/doc/analysis.html#TCGAanalyze_survival:_Survival_Analysis) for example)
+* Find the biological processes associated with the sarcoma score using a similar approach to the [small cell convergence paper](https://www.cell.com/cancer-cell/fulltext/S1535-6108(19)30296-X) (Figure 1C-D-E). A quick way to do it is to use the [STRING database](http://string-db.org).
 
 ## **Expected difficulties**
 - handling large datasets (thousand of tumor transcriptomes)
