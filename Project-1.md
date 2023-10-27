@@ -8,29 +8,18 @@ Normal cells transform into cancerous cells by acquiring biological capabilities
 </p>
 
 \
-In this project, you will take advantage of a recent pan-cancer somatic mutation data obtained by the vast pan-cancer whole-genome sequencing consortium (PCAWG) and of detailed annotations of cancer genes as contributing to each of the 10 hallmarks of cancer to compute sequences of acquisition of hallmarks for each individual tumor, and look for over- or under-represented sequences. Important questions are: 
-
-- are there some particular sequential acquisition of hallmarks that prevent or systematically lead to severe disease? 
-- are hallmarks acquired tissue or cancer type dependent or shared by very different diseases?
 
 ## **Data**
-- [Timed mutational data for cancers from 37 cancer types from the PCAWG consortium](https://dcc.icgc.org/releases/PCAWG/evolution-heterogeneity)
-- [corresponding clinical data](https://dcc.icgc.org/releases/PCAWG/clinical_and_histology)
-- Hallmarks of cancer annotation of cancer genes from the cosmic database
 
 ## **Requirements**
-Scripting in R, understanding of hypothesis testing (permutation tests) and data exploration.
+Scripting in R, data exploration.
 
 ## **Steps**
 1. download the data
-2. annotate mutations for their respective hallmarks
-3. Enumerate the hallmark trajectories
-4. Test for general enrichment of certain trajectories
-5. Test for association between trajectories and cancer type and survival
 
 ## **Expected difficulties**
 - Conceptual understanding of the subject (reading the hallmarks papers is essential)
-- Statistics (properly setting up the permutation tests)
+- Statistics 
 
 ## Resources
 - [Hallmarks of cancer paper](https://www.cell.com/fulltext/S0092-8674(11)00127-9)
