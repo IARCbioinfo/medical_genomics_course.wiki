@@ -7,7 +7,6 @@ Normal cells transform into cancerous cells by acquiring biological capabilities
 <img src="https://www.cell.com/cms/attachment/41dcc706-dfff-4e15-8b5c-f071f908d8ea/gr4.jpg" width="500"> <img src="https://cosmic-blog.sanger.ac.uk/media/images/PTEN.width-1000.png" width="500">
 </p>
 
-\
 
 ## **Data**
 
