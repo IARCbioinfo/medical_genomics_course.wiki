@@ -25,7 +25,7 @@ singularity pull docker://iarcbioinfo/medical_genomics_course:practical1
 
 ## Resources
 
-You can also have a look at the [official NextFlow tutorial](https://seqera.io/training/) (note that it is ). And the official [Nextflow documentation](https://www.nextflow.io/docs/latest/index.html), in particular that related to the [DSL2 syntax](https://www.nextflow.io/docs/latest/dsl2.html#).
+For additional information, you can also have a look at the [official NextFlow tutorial](https://seqera.io/training/) (note that while they are related, questions are different from the that in this practical). And the official [Nextflow documentation](https://www.nextflow.io/docs/latest/index.html).
 
 
 ## Part II: using Nextflow
