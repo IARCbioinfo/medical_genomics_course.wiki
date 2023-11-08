@@ -13,8 +13,8 @@ Nextflow and its dependencies should already be installed locally on your machin
 
 ### **Alternative: install software manually**
 - Nextflow should already be installed in your machine. Otherwise, you can install it manually: type `wget -qO- https://get.nextflow.io | bash`
-- Intall fastqc (https://www.bioinformatics.babraham.ac.uk/projects/download.html#fastqc)
-- Install salmon (https://combine-lab.github.io/salmon/getting_started/)
+- Intall fastqc, for example with the command line "conda install -c bioconda fastqc" (https://www.bioinformatics.babraham.ac.uk/projects/download.html#fastqc)
+- Install salmon, for example with the command line "conda install -c bioconda salmon" (https://combine-lab.github.io/salmon/getting_started/)
 
 ### **Alternative 2: use a docker image with all dependencies**
 - Launch a terminal
