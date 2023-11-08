@@ -9,20 +9,23 @@
 The slides are available [here](https://github.com/IARCbioinfo/medical_genomics_course/blob/a69b70e5f11b1dd92a804a80ca6decdcf7b15ac8/Practical1/Medical_Genomics_TP1_Nextflow_alcalan_9Nov2022.pdf).
 
 ## Prerequisites
-- Launch a terminal
-- Download the singularity container with all necessary software:
-```
-singularity pull docker://iarcbioinfo/medical_genomics_course:practical1
-```
+Nextflow and its dependencies should already be installed locally on your machine
 
 ### **Alternative: install software manually**
 - Nextflow should already be installed in your machine. Otherwise, you can install it manually: type `wget -qO- https://get.nextflow.io | bash`
 - Intall fastqc (https://www.bioinformatics.babraham.ac.uk/projects/download.html#fastqc)
 - Install salmon (https://combine-lab.github.io/salmon/getting_started/)
 
+### **Alternative 2: use a docker image with all dependencies**
+- Launch a terminal
+- Download the singularity container with all necessary software:
+```
+singularity pull docker://iarcbioinfo/medical_genomics_course:practical1
+```
+
 ## Resources
 
-You can have a look at the [NextFlow tutorial](https://seqera.io/training/). And the official [Nextflow documentation](https://www.nextflow.io/docs/latest/index.html), in particular that related to the [DSL2 syntax](https://www.nextflow.io/docs/latest/dsl2.html#).
+You can also have a look at the [official NextFlow tutorial](https://seqera.io/training/) (note that it is ). And the official [Nextflow documentation](https://www.nextflow.io/docs/latest/index.html), in particular that related to the [DSL2 syntax](https://www.nextflow.io/docs/latest/dsl2.html#).
 
 
 ## Part II: using Nextflow
