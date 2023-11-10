@@ -6,7 +6,7 @@
 
 ## Part I: Lecture
 
-The slides are available [here](https://github.com/IARCbioinfo/medical_genomics_course/blob/a69b70e5f11b1dd92a804a80ca6decdcf7b15ac8/Practical1/Medical_Genomics_TP1_Nextflow_alcalan_9Nov2022.pdf).
+The slides are available [here](https://github.com/IARCbioinfo/medical_genomics_course/blob/773b89f62a81935db3588ed6b0d76d47d95f961d/Practical1/Medical_Genomics_TP1_Nextflow_alcalan_8Nov2023.pdf).
 
 ## Prerequisites
 Nextflow and its dependencies should already be installed locally on your machine
