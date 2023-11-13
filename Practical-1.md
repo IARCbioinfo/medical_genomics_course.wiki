@@ -12,7 +12,7 @@ The slides are available [here](https://github.com/IARCbioinfo/medical_genomics_
 Nextflow and its dependencies should already be installed locally on your machine
 
 ### **Alternative: install software manually**
-- Nextflow should already be installed in your machine. Otherwise, you can install it manually: type `wget -qO- https://get.nextflow.io | bash`
+- Nextflow should already be installed in your machine. Otherwise, you can install it manually: type `wget -qO- https://get.nextflow.io | bash` or `wget https://github.com/nextflow-io/nextflow/releases/download/v23.10.0/nextflow-23.10.0-all -O nextflow`
 - Intall fastqc, for example with the command line "conda install -c bioconda fastqc" (https://www.bioinformatics.babraham.ac.uk/projects/download.html#fastqc)
 - Install salmon, for example with the command line "conda install -c bioconda salmon" (https://combine-lab.github.io/salmon/getting_started/)
 - install multiqc, "conda install -c bioconda multiqc" (https://multiqc.info/)
