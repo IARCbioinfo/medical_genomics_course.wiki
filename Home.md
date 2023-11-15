@@ -40,7 +40,7 @@ The **code** used to perform the analyses will be annotated and given to the sup
 Projects are the following:
 - [Project 1: Genomic analysis of the hallmarks of cancer](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-1)
 - [Project 2: Assessing the ability of the WHO classification of tumors to account for inter-patient molecular variation](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-2)
-- [Project 3: TBD](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-3)
+- [Project 3: Compute a small‐cell neuroendocrine score to predict cancer aggressiveness across lung cancers](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-3)
 - [Project 4: Implement a bioinformatic workflow to reconstruct cell phylogenies from single-cell sequencing data](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-4)
 - [Project 5: Machine learning for metabolomics](https://github.com/adam-amara/Metabolomics-tutorial)
 
