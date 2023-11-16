@@ -60,6 +60,18 @@ MOFAmodel <- prepare_mofa(MOFAmodel)
 MOFAmodel <- run_mofa(MOFAmodel)
 ```
 
+If this does not work, try using the use_basilisk = T option to install all necessary dependencies:
+```
+file <- system.file("extdata", "test_data.RData", package = "MOFA2")
+load(file)
+# Create the MOFA object
+MOFAmodel <- create_mofa(dt)
+# Prepare the MOFA object with default options
+MOFAmodel <- prepare_mofa(MOFAmodel)
+# Run the MOFA model
+MOFAmodel <- run_mofa(MOFAmodel,use_basilisk = T)
+```
+
 ## Steps
 ### Data preprocessing
 <span style='color:#0000b3'>**Question 1: Loading the data**</span> 
