@@ -140,5 +140,5 @@ Provide the statistical association test results between clinical annotations gi
 
 ## Resources
 - [MOFA article](https://www.embopress.org/doi/full/10.15252/msb.20178124) and [MOFA+ article](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-02015-1)
-- [MOFA+ R vignette](https://bioconductor.org/packages/devel/bioc/vignettes/MOFA/inst/doc/MOFA.html)
+- [MOFA+ documentation](https://biofam.github.io/MOFA2/)
 - [MOFA slack channel](https://join.slack.com/t/mofahelp/shared_invite/enQtMjcxNzM3OTE3NjcxLWNhZmM1MDRlMTZjZWRmYWJjMGFmMDkzNDBmMDhjYmJmMzdlYzU4Y2EzYTI1OGExNzM2MmUwMzJkZmVjNDkxNGI), with very responsive developers and a very active community
