@@ -1,4 +1,4 @@
-# **Project 6: Processing and analysing metabolomics data to help understand human metabolism**
+# **Project 5: Processing and analysing metabolomics data to help understand human metabolism**
 
 ## **Background**
 
