@@ -8,8 +8,8 @@ Small cell lung cancer is a very aggressive type of lung cancer with stem cell c
 The project aims to check whether some rare lung cancers also acquire such a small cell phenotype, by computing a transcriptomic small cell score to test whether tumors with high scores also exist in these tumor types, and test if it also correlates with survival and known molecular groups.
 
 ## **Data**
-- weights of genes to compute stemness score
-- transcriptomic data for neuroendocrine neoplasms
+- weights of genes to compute stemness score (Varimax PCA Loadings from Table S1 of Balanis et al. 2019, https://ars.els-cdn.com/content/image/1-s2.0-S153561081930296X-mmc2.xlsx )
+- transcriptomic data for neuroendocrine neoplasms (https://github.com/IARCbioinfo/DRMetrics/tree/NextJournalH/data)
 
 ## **Requirements**
 Scripting in R
