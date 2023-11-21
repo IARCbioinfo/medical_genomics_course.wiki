@@ -5,6 +5,8 @@ Copy number variations (CNVs), ranging from focal gains or losses of chromosome 
 
 This project consists in implementing a workflow to call CNVs from single-cell sequencing data (RNA-seq or ATAC-seq) using such a method, implemented in software numbat. The goal is to provide a tool that could be used routinely in projects from the rare cancers genomics initiative. 
 
+<img src="https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41587-022-01468-y/MediaObjects/41587_2022_1468_Fig3_HTML.png" width="1000">
+
 ## **Data**
 - simple fastq file, available at https://github.com/IARCbioinfo/data_test
 
