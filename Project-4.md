@@ -8,17 +8,18 @@ This project consists in implementing a workflow to call CNVs from single-cell s
 <img src="https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41587-022-01468-y/MediaObjects/41587_2022_1468_Fig3_HTML.png" width="1000">
 
 ## **Data**
-- simple fastq file, available at https://github.com/IARCbioinfo/data_test
+- test files from the numbat doc (e.g., https://kharchenkolab.github.io/numbat/articles/spatial-rna.html)
 
 ## **Requirements**
 - basic bash scripting (running a software in command line)
 - nextflow programming (good understanding of practical 1)
 
 ## **Steps**
-1. download the https://github.com/IARCbioinfo/data_test
+1. download the test data
 2. download and test software https://kharchenkolab.github.io/numbat/articles/numbat.html
-3. write a nextflow pipeline, following the model seen in Practical 1
-4. Optional, if time left: running the script on an actual cancer case
+3. create the bash files to run each step
+4. write a nextflow pipeline, following the model seen in Practical 1
+5. Optional, if time left: running the script on an actual cancer case
 
 ## **Expected difficulties**
 - setting up all dependencies and references for running the software
