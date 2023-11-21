@@ -10,18 +10,26 @@ Normal cells transform into cancerous cells by acquiring biological capabilities
 One way to study the temporal acquisition of hallmarks is to separate them in "clonal" or "subclonal" stages. Clonal evolution is a process that drives tumor heterogeneity, and can help pinpoint certain events in time. In summary, normal cells can acquire "clonal" mutations which gives them a selective advantage and initiate a tumor. As they multiply, some of these clonal cells can acquire other mutations, known as "subclonal" mutations, which adds a new cell population in the tumor as the subclones multiply. See https://missionbio.com/resources/learning-center/clonal-evolution-in-cancer/ for more explanations and visual examples.
 
 ## **Data**
+- stage_data : PCAWG data giving clonal or subclonal status/stage to driver genes
+- hm_data : COSMIC+IntOGen data giving all the currently known drivers with the corresponding hallmarks affected when the drivers are mutated
 
 ## **Requirements**
-Scripting in R, data exploration.
+Scripting in R, data exploration, statistics
 
 ## **Steps**
-1. download the data
+1. Download the data
+2. Combine the 2 datasets to have 1 dataframe with at least, for each driver, the corresponding : site, cohort, clonal/subclonal status and affected hallmarks (careful with duplicates)
+3. Become familiar with the data : plots, tables… for example : most/least common site/cohort/stage/hallmark ? Understand the data from a biological point of view as well
+4. Per site : Show the number of genes affecting each hallmark in both stages, and comment on the results
+5. Statistically : are any hallmarks significantly more or less often affected in one of the 2 stages in particular ?
+6. Discuss limitations/biases in the study
 
 ## **Expected difficulties**
 - Conceptual understanding of the subject (reading the hallmarks papers is essential)
-- Statistics 
+- Learning to make nicer plots in R  
 
 ## Resources
 - [Hallmarks of cancer paper](https://www.cell.com/fulltext/S0092-8674(11)00127-9)
 - [Cancer evolution paper from the PCAWG consortium](https://www.nature.com/articles/s41586-019-1907-7)
 - [The Catalog of somatic mutations in cancer (COSMIC)](https://cancer.sanger.ac.uk/cosmic/census-page/MET) 
+- [IntOGen database with all the known drivers](https://www.intogen.org/search)
