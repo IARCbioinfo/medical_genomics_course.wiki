@@ -1,8 +1,9 @@
-# **Project 4: Implement a bioinformatic workflow to reconstruct cell phylogenies from single-cell sequencing data**
+# **Project 4: Implement a bioinformatic workflow to call copy number variants reconstruct cell phylogenies from single-cell sequencing data**
 
 ## **Background**
+Copy number variations (CNVs), ranging from focal gains or losses of chromosome segments to aneuploidy---the presence of an abnormal number of chromosomes in a cell---are a common feature of numerous cancers. In addition to contributing to tumor initiation, both losses of tumor suppressor genes and gains of oncogenes can also influence tumor evolution, that is tumor progression and resistance to therapy. To detect ongoing tumor evolution, it is necessary to detect tumor subclones---groups of cells sharing specific somatic alterations. Recently, several bioinformatic methods have been proposed to detect CNVs from single-cell RNA sequencing data.
 
-This project consists in implementing a workflow from single-cell sequencing data (RNA-seq or ATAC-seq) that could be used routinely in projects from the rare cancers genomics initiative. 
+This project consists in implementing a workflow to call CNVs from single-cell sequencing data (RNA-seq or ATAC-seq) using such a method, implemented in software numbat. The goal is to provide a tool that could be used routinely in projects from the rare cancers genomics initiative. 
 
 ## **Data**
 - simple fastq file, available at https://github.com/IARCbioinfo/data_test
@@ -13,7 +14,7 @@ This project consists in implementing a workflow from single-cell sequencing dat
 
 ## **Steps**
 1. download the https://github.com/IARCbioinfo/data_test
-2. download and test software
+2. download and test software https://kharchenkolab.github.io/numbat/articles/numbat.html
 3. write a nextflow pipeline, following the model seen in Practical 1
 4. Optional, if time left: running the script on an actual cancer case
 
@@ -28,3 +29,4 @@ This project consists in implementing a workflow from single-cell sequencing dat
 - [Nextflow documentation](https://www.nextflow.io/docs/latest/index.html)
 - [Practical 1](https://github.com/nalcala/medical_genomics_course/wiki/Practical-1)
 - [Nextflow tutorial](https://seqera.io/training/)
+- [numbat paper](https://www.nature.com/articles/s41587-022-01468-y)
