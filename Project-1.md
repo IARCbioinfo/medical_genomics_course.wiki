@@ -17,7 +17,7 @@ One way to study the temporal acquisition of hallmarks is to separate them in "c
 Scripting in R, data exploration, statistics
 
 ## **Steps**
-1. Download the data
+1. Download the data (see with supervisor)
 2. Combine the 2 datasets to have 1 dataframe with at least, for each driver, the corresponding : site, cohort, clonal/subclonal status and affected hallmarks (careful with duplicates)
 3. Become familiar with the data : plots, tables… for example : most/least common site/cohort/stage/hallmark ? Understand the data from a biological point of view as well
 4. Per site : Show the number of genes affecting each hallmark in both stages, and comment on the results
