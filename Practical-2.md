@@ -18,7 +18,7 @@ pip3 install mofapy2==0.6.7
 ```
 
 ### Alternative: use rstudio cloud
-On https://rstudio.cloud/, login and join the practical's workspace at https://posit.cloud/spaces/448143/join?access_code=g7t64WIH7yhm0Id-n0WFyNVuUEVCxiQ6dkTWGOfe or create a session and install relevant packages
+On https://rstudio.cloud/, login and join the practical's workspace at https://posit.cloud/spaces/448143/join?access_code=g7t64WIH7yhm0Id-n0WFyNVuUEVCxiQ6dkTWGOfe or https://posit.cloud/content/7116616 , or create a session and install relevant packages
 
 ```
 if (!requireNamespace("BiocManager", quietly = TRUE))
