@@ -15,6 +15,8 @@ The project aims to check whether some rare lung cancers also acquire such a sma
 Scripting in R
 
 ## **Steps**
+* download the datasets
+* normalize the gene expression following the steps in https://nextjournal.com/rarecancersgenomics/a-molecular-map-of-lung-neuroendocrine-neoplasms/ (until data pre-processing)
 * create a function to compute the small cell score of a tumor transcriptome
     1. for each sample, extract the list of genes with non-zero weights from Balanis et al. Table S1
     2. multiply the gene expression by their weights and sum the total to obtain a score
