@@ -7,12 +7,12 @@ Nevertheless, for many tumor types, the current classification poorly predicts p
 
 <img src="https://github.com/IARCbioinfo/medical_genomics_course/blob/dae4db95665aa4fe4c7af78798f9dbcec1b89aa8/.wiki/R2_meso.png" width="600">
 
-In this project, you will extend our work on mesothelioma, to assess how the current WHO classification of tumors accounts for inter-patient molecular variation in several organs. The results will inform future efforts at integrating molecular and morphological classifications systems and provide guidance as to which organs to prioritize for future classification revisions.
+In this project, you will extend our work on mesothelioma, to assess how the current WHO classification of tumors accounts for inter-patient molecular variation in several organs, with a special focus on gliomas (brain tumors including glioblastoma and low grade glioma). The results will inform future efforts at integrating molecular and morphological classifications systems and provide guidance as to which organs to prioritize for future classification revisions.
 
 
 ## **Data**
-- matrices of RNA expression for selected TCGA cohorts
-- clinical data including official WHO tumor types and molecular classifications
+- matrices of RNA expression for selected TCGA cohorts (GBM and LGG, available in this github folder, subfolder Project2)
+- clinical data including official WHO tumor types and molecular classifications (available in this github folder, subfolder Project2, metadata file)
 
 ## **Requirements**
 - knowledge of multivariate analysis
@@ -20,9 +20,6 @@ In this project, you will extend our work on mesothelioma, to assess how the cur
 
 ## **Steps**
 1. Download the expression matrices for several TCGA cohorts (see with supervisor) 
-* The `Data` R objects contain the features of each omic layer
-* The `Attributes` will tell you the tumor types for all these samples
-
 2. Analyses
 * Fit linear models of the type feature_i ~ type, for each feature_i (e.g., gene, CpG site) of each omic layer (transcriptome, methylome, etc)
 * Compute the R2 (variance explained) for each feature of each omic layer, and the average R2 per omic layer
