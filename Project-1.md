@@ -10,7 +10,7 @@ Normal cells transform into cancerous cells by acquiring biological capabilities
 One way to study the temporal acquisition of hallmarks is to separate them in "clonal" or "subclonal" stages. Clonal evolution is a process that drives tumor heterogeneity, and can help pinpoint certain events in time. In summary, normal cells can acquire "clonal" mutations which gives them a selective advantage and initiate a tumor. As they multiply, some of these clonal cells can acquire other mutations, known as "subclonal" mutations, which adds a new cell population in the tumor as the subclones multiply. See https://missionbio.com/resources/learning-center/clonal-evolution-in-cancer/ for more explanations and visual examples.
 
 ## **Data**
-- [stage_data](https://github.com/IARCbioinfo/medical_genomics_course/blob/f68ef39b2a2e9a5f359bdfe0fd976a393cbc6f1d/Project1/stage_data.tsv) : PCAWG data giving clonal or subclonal status/stage to driver genes
+- [stage_data](https://github.com/IARCbioinfo/medical_genomics_course/blob/3333010edd6926a1b6b818bc348405ebbb0c268c/Project1/stage_data.tsv) : PCAWG data giving clonal or subclonal status/stage to driver genes
 - [hm_data](https://github.com/IARCbioinfo/medical_genomics_course/blob/3333010edd6926a1b6b818bc348405ebbb0c268c/Project1/hm_data.tsv) : COSMIC+IntOGen data giving all the currently known drivers with the corresponding hallmarks affected when the drivers are mutated
 
 ## **Requirements**
