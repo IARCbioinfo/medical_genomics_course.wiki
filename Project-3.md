@@ -9,7 +9,7 @@ The project aims to check whether some rare lung cancers also acquire such a sma
 
 ## **Data**
 - weights of genes to compute small cell score (Varimax PCA Loadings of PC1.v from Table S1 of Balanis et al. 2019, https://ars.els-cdn.com/content/image/1-s2.0-S153561081930296X-mmc2.xlsx )
-- transcriptomic data for neuroendocrine neoplasms (Project3 folder in https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-3/)
+- transcriptomic data for neuroendocrine neoplasms and related clinical data (Project3 folder https://github.com/IARCbioinfo/medical_genomics_course/tree/main/Project3)
 
 ## **Requirements**
 Scripting in R
