@@ -19,10 +19,11 @@ In this project, you will extend our work on mesothelioma, to assess how the cur
 - statistics
 
 ## **Steps**
-1. Download the expression matrices for several TCGA cohorts (see with supervisor) 
+1. Download the expression matrices of glioma, and the metadata. Focus on columns paper_Histology, with the old classification morphological classification, and paper_IDH.codel.subtype with the novel molecular classification.
 2. Analyses
-* Fit linear models of the type feature_i ~ type, for each feature_i (e.g., gene, CpG site) of each omic layer (transcriptome, methylome, etc)
+* Fit linear models of the type feature_i ~ paper_Histology, for each feature_i (e.g., gene, CpG site) of each omic layer (transcriptome, methylome, etc)
 * Compute the R2 (variance explained) for each feature of each omic layer, and the average R2 per omic layer
+* Redo the same thing with the molecular classification, using models of the type feature_i ~ paper_IDH.codel.subtype. Compare it with the R2 of the morphological classification.
 
 4. Applications and interpretation
 * Find an appropriate representation of the results (heatmap, barplots, violin plots, etc)
