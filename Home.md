@@ -3,7 +3,7 @@ In this course, you will learn the basics of medical genomics, with a special fo
 
 <img src="https://github.com/nalcala/medical_genomics_course/blob/main/.wiki/Slide_genomics_v3.png" width="800">
 
-**Fig 1. Schematic of computational analyses used in the Rare Cancers Genomics Initiative**
+**Fig 1. Schematic of computational analyses used in the Computational Cancers Genomics Team**
 
 # What you'll learn
 - medical genomic concepts 
@@ -12,23 +12,22 @@ In this course, you will learn the basics of medical genomics, with a special fo
 
 # Prerequisites
 - basics of molecular biology
-- basics of next-generation sequencing and chip sequencing
+- basics of next-generation sequencing and high-resolution sequencing (single-cell sequencing)
 - R scripting
+- python scripting
 - basics of programming
 
 # Course organization
 [**Introduction**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/lectures/Medical_Genomics_Lecture0_introduction_8Nov2023.pdf): course objectives and organization
 ## Lectures
 1. [**Genomics**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/lectures/Medical_Genomics_Lecture1_Genomics_follm_8Nov2023.pdf): germline and somatic variation (SNVs, indels, structural variants, mutational signatures, cf DNA), resources (genome references, annotation, databases), sequencing strategies (whole-genome sequencing, whole-exome sequencing, arrays)
-2. [**Transcriptomics, multi-omics and beyond**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/lectures/Medical_Genomics_Lecture2_RNAseq_alcalan_15Nov2023.pdf): heterogeneity and microenvironment, resources (tissue expression reference databases), sequencing strategies (bulk, single-cell), deconvolution, multi-omic integration, deep learning and integration with image analysis
-3. [**Epigenomics**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/lectures/Epigenetics_lecture.pdf): chromatin and histone modification, resources (annotations and databases for tissue-specific profiles), ATAC-seq, bisulfite sequencing, methylation arrays, methylation quantification, peak calling, differentially methylated positions and regions, deconvolution and identification of cell types, inference of environmental risk factors
-4. **Metabolomics**: Overview of metabolome and biomarkers, mass-spectrometry, metabolomics data processing and analysis, metabolite identification and metabolic pathway analysis, resources (databases, workflow repositories)
-
-**Bonus**: [Cancer ecology and evolution lecture for the "Precision medicine in oncology" Master 2 from Lyon 1 University](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/lectures/Alcala_omics30_2023_Cancer_EcoEvo.pdf)
+2. [**Transcriptomics**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/lectures/Medical_Genomics_Lecture2_RNAseq_alcalan_15Nov2023.pdf): heterogeneity and microenvironment, resources (tissue expression reference databases), sequencing strategies (single-cell, spatial), deconvolution
+3. [**Epigenomics and multi-modal integration**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/lectures/Epigenetics_lecture.pdf): chromatin and histone modification, resources (annotations and databases for tissue-specific profiles), ATAC-seq, peak calling, differentially methylated positions and regions, deconvolution and identification of cell types, multi-modal integration
+4. **AI**: deep learning and multi-modal learning 
 
 ## Practicals
-- [TP1: Developing and deploying an open-source medical genomic bioinformatic workflow](https://github.com/nalcala/medical_genomics_course/wiki/Practical-1)
-- [TP2: Performing a multi-omic analysis of cancer data with R](https://github.com/nalcala/medical_genomics_course/wiki/Practical-2)
+- [TP1: High-resolution sequencing data analysis in python](https://github.com/nalcala/medical_genomics_course/wiki/Practical-1)
+- [TP2: Deep-learning analysis of patholgical images in python](https://github.com/nalcala/medical_genomics_course/wiki/Practical-2)
 
 ## Projects
 Several projects will be proposed to process (bioinformatic workflow development) and analyze cancer data, related to the interests of researchers of the International Agency for Research on Cancer - WHO. Students will work in small groups (~3-4 people). Weekly meetings (in person or remotely) will take place with the supervisor. 
@@ -46,15 +45,8 @@ Projects are the following:
 
 # Resources
 
-## Domain-Specific programming Languages for bioinformatic workflows
-- [nextflow](https://www.nextflow.io/)
-- [snakemake](https://snakemake.readthedocs.io/en/v4.5.0/#)
-- [wdl](https://openwdl.org/)
 ## Tools and Workflows
 - [GATK Best practices](https://gatk.broadinstitute.org/hc/en-us/articles/360035894751)
-- nextflow: [nf-core](https://nf-co.re/), [IARCbioinfo](https://github.com/IARCbioinfo/IARC-nf)
-- snakemake: [snakemake-workflows](https://github.com/snakemake-workflows/docs)
-- wdl: [GATK](https://github.com/gatk-workflows)
 - jupyter notebook: [jupyter](https://jupyter.org)
 - binder [binder](https://mybinder.org)
 ## Cancer genomics
