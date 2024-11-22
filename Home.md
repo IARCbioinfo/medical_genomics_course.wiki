@@ -37,18 +37,18 @@ The **code** used to perform the analyses will be annotated and given to the sup
 - a **presentation grade** given by all supervisors, accounting for 50% of the final grade. It is based on the results from the project and the students' ability to clearly communicate them
 
 Projects are the following:
-- [Project 1: Genomic analysis of the hallmarks of cancer](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-1)
-- [Project 2: Assessing the ability of the WHO classification of tumors to account for inter-patient molecular variation](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-2)
-- [Project 3: Compute a small‐cell neuroendocrine score to predict cancer aggressiveness across lung cancers](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-3)
-- [Project 4: Implement a bioinformatic workflow to reconstruct cell phylogenies from single-cell sequencing data](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-4)
-- [Project 5: Machine learning for metabolomics](https://github.com/adam-amara/Metabolomics-tutorial)
+- [Project 1: Infering cell-cell interactions from visium](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-1)
+- [Project 2: Call CNVs from single-cell data](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-2)
+- [Project 3: Multimodal analysis of molecular data and encoded medical image data](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-3)
+- [Project 4: Predict molecular alterations from medical image data](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-4)
+- [Project 5: Predict cell types in bulk RNA-seq from single-cell RNAseq reference](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-4)
 
 # Resources
 
 ## Tools and Workflows
 - [GATK Best practices](https://gatk.broadinstitute.org/hc/en-us/articles/360035894751)
 - jupyter notebook: [jupyter](https://jupyter.org)
-- binder [binder](https://mybinder.org)
+
 ## Cancer genomics
 - [TCGA](https://www.cancer.gov/about-nci/organization/ccg/research/structural-genomics/tcga)
 - [Rare cancers genomics initiative](http://rarecancersgenomics.com/)
