@@ -12,7 +12,7 @@ Deconvolution methods allow to leverage the few single-cell datasets available t
 
 ## **Data**
 - Bulk sequencing data from 200+ malignant pleural mesothelioma (public data)
-- Annotated Single-cell reference data from several mesothelioma (protected data)
+- Annotated Single-cell reference data from several mesothelioma (protected data for 2 samples in R singleCellExperiment objects at /data/Training-MG/files/data/Project5_deconvolution_mesothelioma/*_sce_object.rds)
 
 ## **Requirements**
 - R programming 
