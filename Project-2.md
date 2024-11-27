@@ -10,20 +10,24 @@ In this project, you will apply a newly developed method (Xclone, https://github
 **Fig. 1 | The XClone pipeline.** From https://xclone-cnv.readthedocs.io/en/latest/about.html 
 
 ## **Data**
-- single cell alignment data (bam file) and annotated 
+- test data from the XClone module Glioma tumors (e.g., https://xclone-cnv.readthedocs.io/en/latest/BCH869_XClone_tutorials.html). Data in the python module, e.g., accessible with xclone.data.bch869_rdr() and xclone.data.bch869_baf()
+- single cell alignment data (bam file), expression data (count matrix), and annotated data (anndata object). Available on osiris at /data/Training-MG/files/data/Project2_CNVcalling_mesothelioma
 
 ## **Requirements**
 - bash and python scripting
 
 ## **Steps**
-1. Download the software and all dependencies
-2. Run software on test dataset
-3. Check relevant parameters
-4. Run on mesothelioma sample
-5. Interpret the results
+1. Install the module and all dependencies following instructions on https://github.com/single-cell-genetics/XClone 
+2. Run software on demo dataset from the XClone module (e.g., the glioma sample)
+3. Run preprocessing of mesothelioma sample following instructions (https://xclone-cnv.readthedocs.io/en/latest/preprocessing.html) to generate the inputs to the XClone method
+4. Run the XClone method on the IARC HPC (SLURM scheduler, see with supervisor for further instructions http://collab.iarc.fr/communities/ScientificComputing/_layouts/15/start.aspx#/SitePages/Community%20Home.aspx)
+5. Interpret the results. Compare the detected CNVs to that reported in [Mangiante et al. Fig. 3](https://www.nature.com/articles/s41588-023-01321-1/figures/3). 
 
 ## **Expected difficulties**
-- handling genomic data
+- data preparation (will require data wrangling skills)
+- python coding
+- using HPC
 
 ## Resources
 - see software documentation https://xclone-cnv.readthedocs.io/en/latest/# 
+- mesomics project information https://rarecancersgenomics.com/mesomics/
