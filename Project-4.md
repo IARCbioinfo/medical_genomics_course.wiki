@@ -31,4 +31,4 @@ In our study, we have validated our findings using two additional cohorts: the [
 - WSI encoding could require CPU or GPU time.
 
 ## Resources
-- 
+- For step 4, you will need to choose a pathology foundation model. Fine tuning a model for each task could be difficult and time consuming. A simple version is to get WSI embedding and use them for prediction in 5. We suggest you to have a quick look at [Giga-SSL paper](https://openaccess.thecvf.com/content/CVPR2023W/CVMI/papers/Lazard_Giga-SSL_Self-Supervised_Learning_for_Gigapixel_Images_CVPRW_2023_paper.pdf) and associated [GitHub repository](https://github.com/trislaz/gigassl?tab=readme-ov-file#compute-the-giga-ssl-representations). Luckily the entire TCGA cohort has been already encoded as described [in this paper](https://www.biorxiv.org/content/10.1101/2023.12.04.569894v1.full) and can be dowloaded [here](https://data.mendeley.com/datasets/d573xfd9fg/3). Encoding additional images using the same approach is also quite simple and described in the associated [GitHub repository](https://github.com/trislaz/Democratizing_WSI).
