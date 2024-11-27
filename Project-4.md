@@ -12,15 +12,23 @@ In our study, we have validated our findings using two additional cohorts: the [
 - Diagnostic whole-slide images (H&E) files are only available for TCGA cases in the [TCGA data portal](https://portal.gdc.cancer.gov) in [`svs` (Aperio) format](https://openslide.org/formats/aperio/).
 
 ## **Requirements**
-- python scripting
+- Python/bash scripting.
+- Understanding of histopathology deep-learning concepts covered in the lecture.
+- Access to a GPU (optional but could be interesting).
 
 ## **Steps**
-1. download the data
-2. download and test software se
+1. Get familiar with the problem (read papers).
+2. Identify the labels to predict (eg loss of BAP1, acinar morphology).
+3. Download and extract the data needed.
+4. Embed WSI or download the already embedded vectors using a pathology foundation model.
+5. Train a model to predict the labels from 2.
+6. Evaluate the performance of the algorithm.
 
 ## **Expected difficulties**
-- setting up all dependencies and references for running the software
-- coding
+- Setting up all dependencies and references for running the software.
+- Coding.
+- Limited sample size in the TCGA cohort, cross-validation will be needed (eg leave-one-out, k-fold).
+- WSI encoding could require CPU or GPU time.
 
 ## Resources
 - 
