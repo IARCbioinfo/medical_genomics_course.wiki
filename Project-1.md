@@ -1,4 +1,4 @@
-# **Project 1: Inferring cell-cell interactions from visium**
+# **Project 1: Exploring cell-cell interaction in spatial transcriptomics data**
 
 ## **Background**
 Tumor cells form complex ecosystems with other stromal cells. These ecosystems influence tumor initiation and progression as well as response to treatment. Single-cell and spatial transcriptomics data allows to investigate the interactions between cell types by leveraging information about receptor and ligand gene expression.
@@ -12,10 +12,10 @@ In the context of the lungNENomics project, we have performed spatial transcript
 Scripting in R, data exploration, statistics
 
 ## **Steps**
-1. Install cell-cell interaction software
-2. Load the data
-3. Run the method
-4. Visualise and interpret the results
+1. Install the cell-cell interaction R package CellChat v2 (see dependencies and instructions at https://github.com/jinworks/CellChat)
+2. Load the data for the 4 tumors
+3. Run the method following the tutorial for analyzing multiple spatial samples (https://htmlpreview.github.io/?https://github.com/jinworks/CellChat/blob/master/tutorial/CellChat_analysis_of_multiple_spatial_transcriptomics_datasets.html); see also procedure 1 for single-cell analysis from the paper for detailed explanations about some steps (https://www.nature.com/articles/s41596-024-01045-4#Sec22)
+4. Visualise and interpret the results. Are there domains with particularly complex interactions?
 5. Discuss limitations/biases in the study
 
 ## **Expected difficulties**
@@ -23,4 +23,5 @@ Scripting in R, data exploration, statistics
 - R scripting
 
 ## Resources
-- [Cell-cell interaction method]()
+- [The lungNENomics project website](https://rarecancersgenomics.com/lungnenomics/)
+- [The cellchat v2 doc]()
