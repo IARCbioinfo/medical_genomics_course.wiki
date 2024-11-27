@@ -5,6 +5,9 @@ Copy number alterations, where a whole segment of chromosome is duplicated are d
 
 In this project, you will apply a newly developed method (Xclone, https://github.com/single-cell-genetics/XClone) on mesothelioma, a rare and deadly disease often triggered by copy number alterations affecting key genes.
 
+![image](https://github.com/single-cell-genetics/XClone/blob/master/docs/image/XClone_overview_150dpi.png)
+
+**Fig. 1 | The XClone pipeline.** From https://xclone-cnv.readthedocs.io/en/latest/about.html 
 
 ## **Data**
 - single cell alignment data (bam file) 
