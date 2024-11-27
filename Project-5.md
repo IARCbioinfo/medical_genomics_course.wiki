@@ -11,7 +11,7 @@ Deconvolution methods allow to leverage the few single-cell datasets available t
 
 
 ## **Data**
-- Bulk sequencing data from 200+ malignant pleural mesothelioma (public data)
+- Bulk sequencing data from 200+ malignant pleural mesothelioma (public data, copied from https://github.com/IARCbioinfo/MESOMICS_data/ into /data/Training-MG/files/data/Project5_deconvolution_mesothelioma/MESOMICS_bulk_gene_count_matrix_1pass.csv for MESOMICS samples)
 - Annotated Single-cell reference data from several mesothelioma (protected data for 2 samples in R singleCellExperiment objects at /data/Training-MG/files/data/Project5_deconvolution_mesothelioma/*_sce_object.rds). These 2 objects come from preprocessed, clustered and annotated samples. These analyses were done in Python following the "Single-cell best practices" guide (https://www.sc-best-practices.org/cellular_structure/annotation.html).
 
 ## **Requirements**
