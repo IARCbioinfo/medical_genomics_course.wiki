@@ -3,7 +3,10 @@
 ## **Background**
 Tumor cells form complex ecosystems with other stromal cells. These ecosystems influence tumor initiation and progression as well as response to treatment. Single-cell and spatial transcriptomics data allows to investigate the interactions between cell types by leveraging information about receptor and ligand gene expression.
 
-In the context of the lungNENomics project, we have performed spatial transcriptomics (VISIUM) on 4 "supra-carcinoid" samples, the most aggressive molecular subtype of lung neuroendocrine tumors. Bulk sequencing analyses suggest that supra-carcinoids experience a very specific microenvironmental niche, with many tumor cells. The project consists in investigating the cellular interactions between tumor and stromal cells.
+In the context of the lungNENomics project, we have performed spatial transcriptomics (VISIUM) on 4 "supra-carcinoid" samples, the most aggressive molecular subtype of lung neuroendocrine tumors resembling the high-grade and deadly large-cell neuroendocrine carcinomas although they have the morphology of lower-grade carcinoids ([Alcala et al. Nat Commun 2019](https://www.nature.com/articles/s41467-019-11276-9) ). Bulk sequencing analyses suggest that supra-carcinoids experience a very specific microenvironmental niche, with many immune cells. The project consists in investigating the cellular interactions between tumor and its microenvironment.
+
+![image](https://github.com/user-attachments/assets/41ed6c90-4f49-4a4d-abbe-56043a712d0f)
+
 
 ## **Data**
 - Processed VISIUM data (R object) for 4 samples
