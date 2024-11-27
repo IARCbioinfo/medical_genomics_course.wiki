@@ -5,10 +5,11 @@ The goal of the project is to predict clinically relevant molecular alterations 
 
 The [MESOMICS paper](https://www.nature.com/articles/s41588-023-01321-1) published by our team has described several molecular features, which together with previously know morphological features pave the way toward a morph-molecular classification of MPM. Being able to identify these features from WSI would accelerate the translation of these findings into the clinical practice. 
 
-In our study, we have validated our findings using two additional cohorts: the ["Bueno" cohort](https://www.nature.com/articles/ng.3520) and the [TCGA cohort](https://aacrjournals.org/cancerdiscovery/article/8/12/1548/191708/Integrative-Molecular-Characterization-of).
+In our study, we have validated our findings using two additional cohorts: the ["Bueno" cohort](https://www.nature.com/articles/ng.3520) and the [TCGA cohort](https://aacrjournals.org/cancerdiscovery/article/8/12/1548/191708/Integrative-Molecular-Characterization-of). 
 
 ## **Data**
-- Image files from TCGA cases
+- The integration of the molecular data from the three sources is described in detail in our [data note](https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giac128/7007909), and the corresponding [GitHub page](https://github.com/IARCbioinfo/MESOMICS_data). In particular, the harmonised [supplementary table S2](https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/gigascience/12/10.1093_gigascience_giac128/3/giac128_supplemental_files.zip?Expires=1734862264&Signature=R3n68BnqR7N1ewLCnxi~kR6J9m74ZtuRtDyohSJXJSEcc9DszyZ2ozYTPYVRXWEOOvE2wb86hBEvpEIqVovufKl43uZl8F6gZUITHMxxRc2OnzcdF1z~9UKKptv-~6V~abu7Y1lxtETMNcrEpg-BgLIRAiCRR-9kiOx2klp~kIAPdaJfJ76XBUD4mtH8mQTJxbZ1L9eZt7H6t44DA4FbHsbAD9Stuv5W-f0~nUbtryjjf05MggRPO8UvP8hk6IFw3lb91LYUSIx5IbZJ5BJ9rlxwTaHghUg-tNNFp5zwJn3GlwnAT7w95ZPRokHKa~TIoJY6L3T37NC74Sy9k5a~7w__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA) containing  clinical, epidemiologic, morphologic, and molecular data will be very useful. 
+- Diagnostic whole-slide images (H&E) files are only available for TCGA cases in the [TCGA data portal](https://portal.gdc.cancer.gov) in [`svs` (Aperio) format](https://openslide.org/formats/aperio/).
 
 ## **Requirements**
 - python scripting
