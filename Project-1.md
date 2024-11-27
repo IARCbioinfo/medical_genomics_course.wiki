@@ -9,17 +9,17 @@ In the context of the lungNENomics project, we have performed spatial transcript
 
 
 ## **Data**
-- Processed VISIUM data (R object) for 4 samples
+- Processed VISIUM data (R object) for 4 samples, available on osiris in /data/Training-MG/files/data/Project1_spatial_lnets/data/adatas_scanpy_copykat_06082024.Rdata (annotated data) and IRIS_object.rdata (IRIS object containing sptaial domains) . Caution, data is read only and should stay on the server (no copy).
 
 ## **Requirements**
 Scripting in R, data exploration, statistics
 
 ## **Steps**
 1. Install the cell-cell interaction R package CellChat v2 (see dependencies and instructions at https://github.com/jinworks/CellChat)
-2. Load the data for the 4 tumors
-3. Run the method following the tutorial for analyzing multiple spatial samples (https://htmlpreview.github.io/?https://github.com/jinworks/CellChat/blob/master/tutorial/CellChat_analysis_of_multiple_spatial_transcriptomics_datasets.html); see also procedure 1 for single-cell analysis from the paper for detailed explanations about some steps (https://www.nature.com/articles/s41596-024-01045-4#Sec22)
+2. Load the data for the 4 tumors, prepare the input for cellchat v2
+3. Run the method following the tutorial for analyzing multiple spatial samples (https://htmlpreview.github.io/?https://github.com/jinworks/CellChat/blob/master/tutorial/CellChat_analysis_of_multiple_spatial_transcriptomics_datasets.html); see also procedure 1 for single-cell analysis from the paper for detailed explanations about some steps (https://www.nature.com/articles/s41596-024-01045-4#Sec22). Note : first use the spatial domains in the IRIS_object file as labels for the spots. You might explore using the cell types obtained with spot deconvolution (in adatas_scanpy_copykat_06082024) as a second step, assigning as a label the most prevalent cell type in each spot
 4. Visualise and interpret the results. Are there domains with particularly complex interactions?
-5. Discuss limitations/biases in the study
+5. Discuss limitations/biases in the study and importance for these aggressive lung neuroendocrine tumors.
 
 ## **Expected difficulties**
 - Conceptual understanding of the subject (reading the papers to understand the method is essential)
