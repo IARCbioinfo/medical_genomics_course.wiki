@@ -10,10 +10,10 @@ In this project, you will apply a newly developed method (Xclone, https://github
 **Fig. 1 | The XClone pipeline.** From https://xclone-cnv.readthedocs.io/en/latest/about.html 
 
 ## **Data**
-- single cell alignment data (bam file) 
+- single cell alignment data (bam file) and annotated 
 
 ## **Requirements**
-- bash scripting
+- bash and python scripting
 
 ## **Steps**
 1. Download the software and all dependencies
