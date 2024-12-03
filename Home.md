@@ -20,10 +20,10 @@ In this course, you will learn the basics of medical genomics, with a special fo
 # Course organization
 [**Introduction**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/lectures/Medical_Genomics_Lecture0_introduction_8Nov2023.pdf): course objectives and organization
 ## Lectures
-1. [**Genomics**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/lectures/Medical_Genomics_Lecture1_Genomics_follm_8Nov2023.pdf): germline and somatic variation (SNVs, indels, structural variants, mutational signatures, cf DNA), resources (genome references, annotation, databases), sequencing strategies (whole-genome sequencing, whole-exome sequencing, arrays)
-2. [**Transcriptomics**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/lectures/Medical_Genomics_Lecture2_RNAseq_alcalan_15Nov2023.pdf): heterogeneity and microenvironment, resources (tissue expression reference databases), sequencing strategies (single-cell, spatial), deconvolution
-3. [**Epigenomics and multi-modal integration**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/lectures/Epigenetics_lecture.pdf): chromatin and histone modification, resources (annotations and databases for tissue-specific profiles), ATAC-seq, peak calling, differentially methylated positions and regions, deconvolution and identification of cell types, multi-modal integration
-4. **AI**: deep learning and multi-modal learning 
+1. [**Genomics**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/lectures/Lecture1_genomics.pdf): germline and somatic variation (SNVs, indels, structural variants, mutational signatures, cf DNA), resources (genome references, annotation, databases), sequencing strategies (whole-genome sequencing, whole-exome sequencing, arrays)
+2. [**Transcriptomics**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/lectures/Lecture2_sc_spatial_mangel_26Nov2024.pdf): heterogeneity and microenvironment, resources (tissue expression reference databases), sequencing strategies (single-cell, spatial), deconvolution
+3. [**Epigenomics and multi-modal integration**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/lectures/Lecture3_epigenomics_multiomics_alcalan_27Nov2024.pdf): chromatin and histone modification, resources (annotations and databases for tissue-specific profiles), ATAC-seq, peak calling, differentially methylated positions and regions, deconvolution and identification of cell types, multi-modal integration
+4. [**AI**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/lectures/Lecture_4_AI.pdf): deep learning analysis of patholgical images and multi-modal learning 
 
 ## Practicals
 - [TP1: High-resolution sequencing data analysis in python](https://github.com/nalcala/medical_genomics_course/wiki/Practical-1)
