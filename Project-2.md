@@ -1,4 +1,4 @@
-# **Project 2:  **
+# Project 2: Analyse spatial transcriptomic data
 
 ## **Background**
 Tumor cells form complex ecosystems with other stromal cells. These ecosystems influence tumor initiation and progression as well as response to treatment. Single-cell and spatial transcriptomics data allows to investigate the interactions between cell types by leveraging information about receptor and ligand gene expression.
