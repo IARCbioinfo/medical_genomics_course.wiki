@@ -7,11 +7,11 @@ In this project, you will apply a newly developed method (scVar, https://github.
 
 ![image](https://www.biorxiv.org/content/biorxiv/early/2025/10/14/2025.10.12.681753/F1.large.jpg)
 
-**Fig. 1 | The XClone pipeline.** From https://xclone-cnv.readthedocs.io/en/latest/about.html 
+**Fig. 1 | The scVar pipeline.** From https://www.biorxiv.org/content/10.1101/2025.10.12.681753v1.full 
 
 ## **Data**
-- test data from the XClone module Glioma tumors (e.g., https://xclone-cnv.readthedocs.io/en/latest/BCH869_XClone_tutorials.html). Data in the python module, e.g., accessible with xclone.data.bch869_rdr() and xclone.data.bch869_baf()
-- single cell alignment data (bam file), expression data (count matrix), and annotated data (anndata object). Available on osiris at /data/Training-MG/files/data/Project2_CNVcalling_mesothelioma
+- test data from the scVar method (see https://github.com/WeiZhaoLuck/scVar?tab=readme-ov-file#1-raw-data-fastq-files ). 
+- single cell alignment data (bam file). Available on osiris at /data/Training-MG/files/data/Project1
 
 ## **Requirements**
 - bash and python scripting
