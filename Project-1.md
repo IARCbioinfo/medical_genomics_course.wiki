@@ -1,32 +1,34 @@
-# **Project 1: Exploring cell-cell interaction in spatial transcriptomics data**
+# **Project 1: Call somatic variants from single-cell data**
 
 ## **Background**
-Tumor cells form complex ecosystems with other stromal cells. These ecosystems influence tumor initiation and progression as well as response to treatment. Single-cell and spatial transcriptomics data allows to investigate the interactions between cell types by leveraging information about receptor and ligand gene expression.
+Small somatic variants, single-nucleotide variants and indels present in a subset of cells in a tissue, form one of the main types of genomic instability responsible for carcinogenesis. Although small variant detection was traditionally performed on whole-genome sequencing data, small variant calling methods for single-cell and spatial transcriptomic data provide a cell-level resolution of small variants, allowing to identify tumor subclones and their genealogy and reconstruct spatial patterns of DNA damage. 
 
-In the context of the lungNENomics project, we have performed spatial transcriptomics (VISIUM) on 4 "supra-carcinoid" samples, the most aggressive molecular subtype of lung neuroendocrine tumors resembling the high-grade and deadly large-cell neuroendocrine carcinomas although they have the morphology of lower-grade carcinoids ([Alcala et al. Nat Commun 2019](https://www.nature.com/articles/s41467-019-11276-9), see Figure below ). Bulk sequencing analyses suggest that supra-carcinoids experience a very specific microenvironmental niche, with many immune cells. The project consists in investigating the cellular interactions between tumor and its microenvironment.
+In this project, you will apply a newly developed method (scVar, https://github.com/WeiZhaoLuck/scVar) on malignant pleural mesothelioma single-cell data obtain in the context of the MESOMICS project (https://rarecancersgenomics.com/mesomics/). Mesothelioma is a rare and deadly disease often triggered by copy number alterations affecting key genes (see [Mangiante et al. Nat Genet 2023](https://www.nature.com/articles/s41588-023-01321-1) and its short [research briefing](https://www.nature.com/articles/s41588-023-01322-0)).
 
-![image](https://github.com/user-attachments/assets/41ed6c90-4f49-4a4d-abbe-56043a712d0f)
+![image](https://www.biorxiv.org/content/biorxiv/early/2025/10/14/2025.10.12.681753/F1.large.jpg)
 
-**Fig. 1 | Low-dimensional representation of lung neuroendocrine neoplasms from the lungNENomics cohort (multi-omic factor analysis).** From Alcala et al. Nat Commun 2019.
-
+**Fig. 1 | The XClone pipeline.** From https://xclone-cnv.readthedocs.io/en/latest/about.html 
 
 ## **Data**
-- Processed VISIUM data (R object) for 4 samples, available on osiris in /data/Training-MG/files/data/Project1_spatial_lnets/data/adatas_scanpy_copykat_06082024.Rdata (annotated data) and IRIS_object.rdata (IRIS object containing sptaial domains) . Caution, data is read only and should stay on the server (no copy).
+- test data from the XClone module Glioma tumors (e.g., https://xclone-cnv.readthedocs.io/en/latest/BCH869_XClone_tutorials.html). Data in the python module, e.g., accessible with xclone.data.bch869_rdr() and xclone.data.bch869_baf()
+- single cell alignment data (bam file), expression data (count matrix), and annotated data (anndata object). Available on osiris at /data/Training-MG/files/data/Project2_CNVcalling_mesothelioma
 
 ## **Requirements**
-Scripting in R, data exploration, statistics
+- bash and python scripting
 
 ## **Steps**
-1. Install the cell-cell interaction R package CellChat v2 (see dependencies and instructions at https://github.com/jinworks/CellChat)
-2. Load the data for the 4 tumors, prepare the input for cellchat v2
-3. Run the method following the tutorial for analyzing multiple spatial samples (https://htmlpreview.github.io/?https://github.com/jinworks/CellChat/blob/master/tutorial/CellChat_analysis_of_multiple_spatial_transcriptomics_datasets.html); see also procedure 1 for single-cell analysis from the paper for detailed explanations about some steps (https://www.nature.com/articles/s41596-024-01045-4#Sec22). Note : first use the spatial domains in the IRIS_object file as labels for the spots. You might explore using the cell types obtained with spot deconvolution (in adatas_scanpy_copykat_06082024) as a second step, assigning as a label the most prevalent cell type in each spot
-4. Visualise and interpret the results. Are there domains with particularly complex interactions?
-5. Discuss limitations/biases in the study and importance for these aggressive lung neuroendocrine tumors.
+1. Install the module and all dependencies following instructions on https://github.com/WeiZhaoLuck/scVar 
+2. Run software on demo dataset 
+3. Run preprocessing of mesothelioma sample to generate the inputs to the scVar method
+4. Run the method on the IARC HPC (SLURM scheduler, see with supervisor for further instructions http://collab.iarc.fr/communities/ScientificComputing/_layouts/15/start.aspx#/SitePages/Community%20Home.aspx)
+5. Interpret the results. Compare the detected small variants and mutational signatures to that reported in [Mangiante et al. Fig. 3](https://www.nature.com/articles/s41588-023-01321-1/figures/3). 
 
 ## **Expected difficulties**
-- Conceptual understanding of the subject (reading the papers to understand the method is essential)
-- R scripting
+- data preparation (will require data wrangling skills)
+- python coding
+- using HPC
 
 ## Resources
-- [The lungNENomics project website](https://rarecancersgenomics.com/lungnenomics/)
-- [The cellchat v2 doc]()
+- see software documentation https://github.com/WeiZhaoLuck/scVar 
+- see preprint https://www.biorxiv.org/content/10.1101/2025.10.12.681753v1.full 
+- mesomics project information https://rarecancersgenomics.com/mesomics/
