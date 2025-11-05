@@ -5,7 +5,7 @@ Small somatic variants, single-nucleotide variants and indels present in a subse
 
 In this project, you will apply a newly developed method (scVar, https://github.com/WeiZhaoLuck/scVar) on malignant pleural mesothelioma single-cell data obtain in the context of the MESOMICS project (https://rarecancersgenomics.com/mesomics/). Mesothelioma is a rare and deadly disease often triggered by copy number alterations affecting key genes (see [Mangiante et al. Nat Genet 2023](https://www.nature.com/articles/s41588-023-01321-1) and its short [research briefing](https://www.nature.com/articles/s41588-023-01322-0)).
 
-![image](https://www.biorxiv.org/content/biorxiv/early/2025/10/14/2025.10.12.681753/F1.large.jpg)
+![F1 large](https://github.com/user-attachments/assets/94dd48ad-1c0b-4e5e-a8c6-9249c3bf5d7f)
 
 **Fig. 1 | The scVar pipeline.** From https://www.biorxiv.org/content/10.1101/2025.10.12.681753v1.full 
 
