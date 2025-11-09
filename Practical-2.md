@@ -53,18 +53,29 @@ WSIs encode tumour morphology, microenvironment, and spatial organization that c
 
 ### Patho-Bench — Standardized benchmark for pathology FMs
   👉 https://github.com/mahmoodlab/Patho-Bench  
-**Dataset hub:** https://huggingface.co/datasets/MahmoodLab/Patho-Bench  
+**Dataset hub:** https://huggingface.co/datasets/MahmoodLab/Patho-Bench
+
+### Scikit-learn: Machine learning in Python
+  👉  https://scikit-learn.org/stable/
+
+### Scikit-survival: a Python module for survival analysis
+  👉  https://scikit-survival.readthedocs.io/en/stable/
 
 ### Preprint (arXiv) (introduces **TRIDENT** and **Patho-Bench**)
 *Accelerating Data Processing and Benchmarking of AI Models for Pathology* , [arXiv:2502.06750](https://arxiv.org/abs/2502.06750).
 
 ## 5. What you will do
 
-1. **Unsupervised exploration**  
+1. **WSI preprocessing**
+   - Separate tissue and background
+   - Split slides into tiles
+   - Create tile and slide embeddings
+
+2. **Unsupervised exploration**  
    - Extract **foundation-model embeddings** from LUAD WSIs with TRIDENT.  
    - Visualize structure (e.g., PCA, UMAP), cluster slides/tiles, and relate clusters to clinical variables.
 
-2. **Supervised prediction**  
+3. **Supervised prediction**  
    - **EGFR mutation:** train and evaluate slide-level models to predict mutation status from H&E.  
    - **Survival:** build and assess models for risk stratification (e.g., Cox loss, C-index).
 
