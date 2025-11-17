@@ -1,30 +1,86 @@
-# **Project 5: Predict cell types in bulk RNA-seq from single-cell RNAseq reference**
+# Project 5: Multimodal analysis of molecular data and encoded medical image data
 
-## **Background**
-Single-cell data provides an in depth estimate of the cell composition of tumor tissues. Nevertheless, the complexity and price of such data prevents the large scale analysis of such data. On the other hand, bulk RNA-seq is relatively cheap and data for thousands of tumors, including rare tumors, are available. 
+## 1. Overview
 
-Deconvolution methods allow to leverage the few single-cell datasets available to infer the composition of bulk RNA-seq data. The project consists in setting up a pipeline to systematically perform deconvolution on bulk sequencing data using the [omnideconv R package](https://github.com/omnideconv/omnideconv) that allows to easily run multiple deconvolution methods. You will run the pipeline on malignant pleural mesothelioma samples from the MESOMICs project (see [Mangiante et al. Nat Genet 2023](https://www.nature.com/articles/s41588-023-01321-1) and its short [research briefing](https://www.nature.com/articles/s41588-023-01322-0)), a rare and deadly disease arising in the linings of the lungs. The MESOMICS project revealed that mesothelioma can be decomposed into three archetypes that seem to experience vastly different microenvironments. Nevertheless, these analyses relied on first-generation deconvolution methods based on sorted cells unspecific to mesothelioma; using next-generation deconvolution methods such as omnideconv will allow a much more precise assessment of the internal composition of mesothelioma.
+This research project extends the computational pathology techniques introduced in the LUAD practical to a new question:  
+**Can whole-slide image (WSI) foundation model embeddings be integrated with transcriptomics to generate a morpho-molecular classification of malignant pleural mesothelioma (MPM)?**
 
-![image](https://github.com/user-attachments/assets/99dd9464-26cf-420d-8d84-e98a2a5da109)
+Students will use **TCGA-MESO** samples — for which both **RNA sequencing** data and **digital pathology WSIs** are available — and will compare multiple strategies for **multimodal integration**, including early and late data fusion approaches.  
+The project builds on the **MESOMICS** framework and the integrated molecular classification presented in:
 
-**Fig. 1 | Multi-omic analyses reveal three molecular archetypes of malignant pleural mesothelioma with different tumor microenvironments**
+- **Mangiante et al., *Nature Genetics* 2023**  
+  *Multiomic analysis of malignant pleural mesothelioma identifies molecular axes and specialized tumor profiles driving intertumor heterogeneity”*  
+  https://www.nature.com/articles/s41588-023-01321-1  
 
+The goal is to determine whether **computational pathology foundation models** can capture axes of variation identified in the MESOMICS project, and whether these representations can support a new, data-driven, morpho-molecular taxonomy.
 
-## **Data**
-- Bulk sequencing data from 200+ malignant pleural mesothelioma (public data, copied from https://github.com/IARCbioinfo/MESOMICS_data/ into /data/Training-MG/files/data/Project5_deconvolution_mesothelioma/MESOMICS_bulk_gene_count_matrix_1pass.csv for MESOMICS samples). Corresponding sample information data MangianteEtAl2023_TableS2-3_SamplesOverview.xlsx is available in the same folder (copied from the supplementary data of Mangiante et al. Nat Genet 2023). Robject MESOMICS.gene.RData also contains the expression data as a SummarizedExperiment R bioconductor object in different formats (read counts, TPMs).
-- Annotated Single-cell reference data from several mesothelioma (protected data for 2 samples in R singleCellExperiment objects at /data/Training-MG/files/data/Project5_deconvolution_mesothelioma/*_sce_object.rds). These 2 objects come from preprocessed, clustered and annotated samples. These analyses were done in Python following the "Single-cell best practices" guide (https://www.sc-best-practices.org/cellular_structure/annotation.html).
+Pre-computed TRIDENT embeddings of all WSIs will be provided.
 
-## **Requirements**
-- R programming 
+## 2. Background and rationale
 
-## **Steps**
-1. Install omnideconv and all dependencies following instructions here https://github.com/omnideconv/omnideconv
-2. load all data
-3. create the different inputs
-3. Perform the deconvolution
-4. Visualise and analyse results
-5. Clean the script to make it easily reusable with more samples
+Malignant pleural mesothelioma (MPM) is a **rare**, **asbestos-associated** cancer with **poor prognosis**, marked **intra-tumour heterogeneity**, and a **complex tumour–microenvironment interplay**. Traditional histopathological classification distinguishes:
 
-## Resources
-- omnideconv documentation https://omnideconv.org/ 
-- MESOMICS project https://rarecancersgenomics.com/mesomics/
+- **Epithelioid**,  
+- **Sarcomatoid**, and  
+- **Biphasic** subtypes,
+
+but these categories incompletely reflect biological diversity and have limited prognostic value.
+
+The **MESOMICS** project (Nature Genetics 2023) generated deep molecular profiling (genomics–epigenomics–transcriptomics) for MPM and identified:
+
+- **Continuous molecular axes** rather than discrete subtypes,  
+- Strong variation along **genomic,**, **proliferation**, **immune**, and **epigenetic** spectra,  
+- Gene-expression-derived archetypes capturing major biological gradients,  
+- A richer and more prognostic landscape than the classic histological labels.
+
+These results strongly suggest that integrative, multi-modal representations reveal more clinically relevant structure than morphology alone.
+
+While MESOMICS relied heavily on transcriptomics for defining archetypes, **computational pathology foundation models (FMs)** now provide high-quality, general-purpose representations of WSIs.  
+This raises key research questions:
+
+- Do WSI embeddings align with transcriptomic axes?  
+- Can early or late fusion of WSIs + RNAseq recover known MESOMICS archetypes?  
+- Which biological programs (EMT, MKI67, immune infiltration, etc.) are encoded in WSI-derived representations?  
+- Can fused morpho-molecular factors improve survival prediction?
+
+This project invites students to explore these questions in an open-ended, research-style manner.
+
+## 3. Objectives
+
+Students will evaluate at least two conceptual strategies for fusing WSI and RNAseq data:
+
+### **A. Late fusion (embedding first, alignment later)**  
+1. Compute (or use provided) **WSI embeddings** from FMs.  
+2. Perform **PCA independently** on:
+   - RNAseq matrix,  
+   - WSI embedding matrix.  
+3. Align the two PCA spaces via **canonical correlation analysis (CCA)**.  
+
+Canonical Correlation Analysis (CCA) is a classical multivariate method that identifies pairs of linear combinations (one per dataset) that are maximally correlated, providing a principled way to align two high-dimensional modalities in a shared latent space.
+
+### **B. Early fusion with Multi-Omics Factor Analysis (MOFA)**  
+Multi-Omics Factor Analysis (MOFA) is an unsupervised framework designed to integrate high-dimensional multi-omics datasets by learning a set of latent factors that capture the principal sources of coordinated variation across modalities. Originally introduced in 2018 (Argelaguet *et al.*, Mol. Syst. Biol. 2018) and later extended in the MOFA+ framework (Argelaguet *et al.*, Genome Biol. 2020), the method is now implemented and documented in the MOFA2 software suite (https://biofam.github.io/MOFA2/).
+
+Use **MOFA+** to jointly model WSI embeddings and RNAseq:
+
+- View 1 = **RNAseq expression matrix**  
+- View 2 = **WSI FM embeddings** (multiple models can be tested)
+
+### Compare the structure of the embedding space from different foundation models:
+
+Analyse whether axes reflect:
+   - MESOMICS gene-expression archetypes,  
+   - histological subtype,  
+   - EMT score, MKI67 expression, immune infiltration,  
+   - patient survival.
+
+## 4. Open questions
+
+You should be able to answer some of these questions, at least partially at the end of the project:
+
+- Are some FMs more aligned with RNA variation than others?  
+- Do CCA and MOFA reveal strong cross-modal correlation?  
+- Are certain foundation models more sensitive to some biological programs?
+- Do WSI embeddings dominate or complement the RNA view?  
+- Does a fused representation reveal new axes beyond those discovered in MESOMICS?  
+- Could such integrative representations support a **new, interpretable morpho-molecular classification** of MPM?
