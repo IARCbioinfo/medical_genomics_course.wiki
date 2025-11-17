@@ -41,7 +41,7 @@ Projects are the following:
 - [Project 2: Analyse spatial transcriptomic data](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-2)
 - [Project 3: Analyse the topology of cell-cell interaction networks](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-3)
 - [Project 4: Exploring morpho-molecular classification of Lung Neuroendocrine Tumours](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-4)
-- [Project 5: Multimodal analysis of molecular data and encoded medical image data](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-4)
+- [Project 5: Multimodal analysis of molecular data and encoded medical image data](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-5)
 
 
 # Resources
