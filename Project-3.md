@@ -1,95 +1,86 @@
-# **Project 3: Multimodal analysis of molecular data and encoded medical image data**
+# Project 3: Multimodal analysis of molecular data and encoded medical image data
 
-## **Background**
-This project aims to create a Multi-Omics Factor Analysis ([MOFA](https://www.embopress.org/doi/full/10.15252/msb.20178124)) by combining molecular data with the results of a self-supervised deep learning process applied to whole slide images (WSIs). The objective is to uncover potential associations between the molecular and morphological profiles of lung neuroendocrine neoplasms (LNENs).
+## 1. Overview
 
+This research project extends the computational pathology techniques introduced in the LUAD practical to a new question:  
+**Can whole-slide image (WSI) foundation model embeddings be integrated with transcriptomics to generate a morpho-molecular classification of malignant pleural mesothelioma (MPM)?**
 
----
+Students will use **TCGA-MESO** samples — for which both **RNA sequencing** data and **digital pathology WSIs** are available — and will compare multiple strategies for **multimodal integration**, including early and late data fusion approaches.  
+The project builds on the **MESOMICS** framework and the integrated molecular classification presented in:
 
-## Molecular MOFA
+- **Mangiante et al., *Nature Genetics* 2023**  
+  *Multiomic analysis of malignant pleural mesothelioma identifies molecular axes and specialized tumor profiles driving intertumor heterogeneity”*  
+  https://www.nature.com/articles/s41588-023-01321-1  
 
-The script `Scripts/Script_ExpMethAltCNV_lungNENomicsCombined.R` (up to line 111) provides an example of how data must be formatted to create input matrices for MOFA. This script generates the R object `Data/MOFA_molecular/MOFAobjectB.RData`, which contains the formatted matrices from multiple omics data, including RNA sequencing, copy number variants, methylation, and mutation data. If you want to explore more precisely how MOFAobjectB was constructed, all raw molecular data are located in the directory `Data/Molecular`. 
+The goal is to determine whether **computational pathology foundation models** can capture axes of variation identified in the MESOMICS project, and whether these representations can support a new, data-driven, morpho-molecular taxonomy.
 
-Use `MOFAobjectB` in `Data/MOFA_molecular/MOFAobjectB.RData` as input for MOFA analysis using the script `Scripts/MOFA_script.R`. The `slurm_script/demo_MOFA.sh` provides an example of how `MOFA_script.R` can be executed using a SLURM cluster.
-The `MOFA_script.R` script generates the following outputs:
-- `Data/MOFA_molecular/MOFAobject_trained.hdf5`
-- `Data/MOFA_molecular/MOFAobject.trained.RData`
+Pre-computed TRIDENT embeddings of all WSIs will be provided.
 
-For exploratory analysis of these outputs, refer to `Scripts/Script_ExpMethAltCNV_lungNENomicsCombined.R` (after line 111). Additional tutorials for MOFA analysis can be found here:
+## 2. Background and rationale
 
-- [MOFA2 Tutorials](https://biofam.github.io/MOFA2/tutorials.html)
-- [Integrative Bioinformatics Practical](https://du-bii.github.io/module-6-Integrative-Bioinformatics/2019/Session2-3/practical_MOFA.html)
+Malignant pleural mesothelioma (MPM) is a **rare**, **asbestos-associated** cancer with **poor prognosis**, marked **intra-tumour heterogeneity**, and a **complex tumour–microenvironment interplay**. Traditional histopathological classification distinguishes:
 
----
+- **Epithelioid**,  
+- **Sarcomatoid**, and  
+- **Biphasic** subtypes,
 
-## Whole Slide Images (WSIs) Data - Morphological features 
+but these categories incompletely reflect biological diversity and have limited prognostic value.
 
-WSIs are large microscopic images of tumours. To process them using deep learning and GPUs, WSIs are divided into smaller patches, referred to as tiles. These tiles are processed using a self-supervised deep learning method called [Barlow Twins](https://proceedings.mlr.press/v139/zbontar21a). This process generates encoded vectors for each tile, which are then clustered to derive morphological partitions.
+The **MESOMICS** project (Nature Genetics 2023) generated deep molecular profiling (genomics–epigenomics–transcriptomics) for MPM and identified:
 
-The file `/Data/WSI_DL_outputs/LeidenComK_75_res3_r1_repartition_by_samples_filtered_projectMG.csv` contains the proportion of tiles in each morphological partition for each sample. These distributions are interpreted as the morphological profiles of the patients, summarising information extracted from approximately 10,000 tiles per WSI.
+- **Continuous molecular axes** rather than discrete subtypes,  
+- Strong variation along **genomic,**, **proliferation**, **immune**, and **epigenetic** spectra,  
+- Gene-expression-derived archetypes capturing major biological gradients,  
+- A richer and more prognostic landscape than the classic histological labels.
 
----
+These results strongly suggest that integrative, multi-modal representations reveal more clinically relevant structure than morphology alone.
 
-## Tasks
+While MESOMICS relied heavily on transcriptomics for defining archetypes, **computational pathology foundation models (FMs)** now provide high-quality, general-purpose representations of WSIs.  
+This raises key research questions:
 
-### Task 1: Generate a New MOFA Input Object
-Create a MOFA input object that combines the molecular and morphological features. To achieve this:
-1. Match the identifiers of each WSI (column `WSI_id` in `/Data/WSI_DL_outputs/LeidenComK_75_res3_r1_repartition_by_samples_filtered_projectMG.csv`) with the `sample_id` of the molecular MOFA. Use the table `Data/TechnicalData/key_clinical_data_patients_with_WSI.csv`.
-2. Adapt `Scripts/Script_ExpMethAltCNV_lungNENomicsCombined.R` to create a new MOFA object.
+- Do WSI embeddings align with transcriptomic axes?  
+- Can early or late fusion of WSIs + RNAseq recover known MESOMICS archetypes?  
+- Which biological programs (EMT, MKI67, immune infiltration, etc.) are encoded in WSI-derived representations?  
+- Can fused morpho-molecular factors improve survival prediction?
 
-### Task 2: Run MOFA with Combined Features
-Adapt and reuse the following scripts to run MOFA on the combined molecular and morphological features:
-- `Scripts/MOFA_script.R`
-- `slurm_script/demo_MOFA.sh`
+This project invites students to explore these questions in an open-ended, research-style manner.
 
-### Task 3: Explore the Latent Space
-Use the output objects from the MOFA analysis to explore the resulting latent space:
+## 3. Objectives
 
-1. Check associations between latent factors and data types (see examples in `Scripts/Script_ExpMethAltCNV_lungNENomicsCombined.R`, after line 111).
-2. Explore associations between the latent space and key clinical variables. Clinical data can be found in:
-   - `Data/TechnicalData/key_clinical_data_patients_with_WSI.csv` (restricted to the 192 patients with both molecular and morphological features).
-   - `Data/TechnicalData/key_clinical_data_patients_all_patients.csv` (all patients).
+Students will evaluate at least two conceptual strategies for fusing WSI and RNAseq data:
 
+### **A. Late fusion (embedding first, alignment later)**  
+1. Compute (or use provided) **WSI embeddings** from FMs.  
+2. Perform **PCA independently** on:
+   - RNAseq matrix,  
+   - WSI embedding matrix.  
+3. Align the two PCA spaces via **canonical correlation analysis (CCA)**.  
 
-Here is a list of the most important variables:
-- `archtype_label_combined` in `Data/TechnicalData/key_clinical_data_patients_with_WSI.csv`, corresponding to the molecular groups. In `Data/TechnicalData/key_clinical_data_patients_all_patients.csv`, this is named `archetype_k4_LF3_label`.
-- `consensus_pathology` in `Data/TechnicalData/key_clinical_data_patients_with_WSI.csv`, representing the histological type. In `Data/TechnicalData/key_clinical_data_patients_all_patients.csv`, it is named `type`.
-- `age_cat` in `Data/TechnicalData/key_clinical_data_patients_all_patients.csv` (age category) or `age_corrected` in `Data/TechnicalData/key_clinical_data_patients_with_WSI.csv`.
-- `sex` (male or female).
-- `localisation_corrected` in `Data/TechnicalData/key_clinical_data_patients_with_WSI.csv` (referred to as `location` in `Data/TechnicalData/key_clinical_data_patients_all_patients.csv`), indicating the tumour's position relative to the trachea.
+Canonical Correlation Analysis (CCA) is a classical multivariate method that identifies pairs of linear combinations (one per dataset) that are maximally correlated, providing a principled way to align two high-dimensional modalities in a shared latent space.
 
-Feel free to explore additional variables based on your analytical goals.
+### **B. Early fusion with Multi-Omics Factor Analysis (MOFA)**  
+Multi-Omics Factor Analysis (MOFA) is an unsupervised framework designed to integrate high-dimensional multi-omics datasets by learning a set of latent factors that capture the principal sources of coordinated variation across modalities. Originally introduced in 2018 (Argelaguet *et al.*, Mol. Syst. Biol. 2018) and later extended in the MOFA+ framework (Argelaguet *et al.*, Genome Biol. 2020), the method is now implemented and documented in the MOFA2 software suite (https://biofam.github.io/MOFA2/).
 
----
+Use **MOFA+** to jointly model WSI embeddings and RNAseq:
 
-## Key Numbers and Information
+- View 1 = **RNAseq expression matrix**  
+- View 2 = **WSI FM embeddings** (multiple models can be tested)
 
-- **319 patients** have at least one type of omics data. The molecular MOFA includes these 319 patients. Their sample IDs can be found in:
-  - `Data/MOFA_molecular/MOFAobjectB.RData` (`MOFAobjectB@samples_metadata`)
-  - `Data/MOFA_molecular/MOFAobject.trained.RData` (`MOFAobject.trained@samples_metadata`)
+### Compare the structure of the embedding space from different foundation models:
 
-- For technical information about these samples, use the file `Data/TechnicalData/combined_public_lungNENomics_technical_data.RData` (column `sample_id`).
+Analyse whether axes reflect:
+   - MESOMICS gene-expression archetypes,  
+   - histological subtype,  
+   - EMT score, MKI67 expression, immune infiltration,  
+   - patient survival.
 
-- **192 patients** are associated with a WSI. Each WSI has a unique identifier in the column `WSI_id` of `/Data/WSI_DL_outputs/LeidenComK_75_res3_r1_repartition_by_samples_filtered_projectMG.csv`.
+## 4. Open questions
 
-- The correspondence between `sample_id` (molecular data) and `WSI_id` is in `Data/TechnicalData/key_clinical_data_patients_with_WSI.csv`.
+You should be able to answer some of these questions, at least partially at the end of the project:
 
-- Clinical data are available in:
-  - `Data/TechnicalData/key_clinical_data_patients_with_WSI.csv`
-  - `Data/TechnicalData/key_clinical_data_patients_all_patients.csv`
-
----
-
-## References
-
-- **MOFA**: Argelaguet, Ricard, Velten, Britta, Arnol, Damien, et al. Multi-Omics Factor Analysis—a framework for unsupervised integration of multi-omics data sets. *Molecular Systems Biology*, 2018, vol. 14, no 6, p. e8124.
-
-- **Deep Learning Pipeline**: [https://www.nature.com/articles/s41467-024-48666-7](https://www.nature.com/articles/s41467-024-48666-7)
-
----
-
-## Good Luck with Your Exploration!
-
-If you encounter any issues, please contact: 
-- [ChatGPT](https://chatgpt.com/) 😉
-- mathiane@iarc.who.int.
+- Are some FMs more aligned with RNA variation than others?  
+- Do CCA and MOFA reveal strong cross-modal correlation?  
+- Are certain foundation models more sensitive to some biological programs?
+- Do WSI embeddings dominate or complement the RNA view?  
+- Does a fused representation reveal new axes beyond those discovered in MESOMICS?  
+- Could such integrative representations support a **new, interpretable morpho-molecular classification** of MPM?
