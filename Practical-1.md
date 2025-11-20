@@ -1,9 +1,33 @@
-# Practical 1: Analysis of single-cell and spatial transcriptomic data from a pleural mesothelioma patient
-## Part 1: Single-cell analysis of pleural mesothelioma (PM) sample
-You will perform clustering, vizualisation, and annotation of 1 PM scRNAseq sample in python. The data has already been preprocessed, so no need for any further filtering.
-## Part 2: Spatial analysis of corresponding sample
-You will perform spatial domain analysis, deconvolution of cell types and cell-cell interaction inference on visium data corresponding to the same sample as the single-cell part.
+Practical 1: Integrative Single-Cell and Spatial Transcriptomics of Pleural Mesothelioma
 
-- all data is in \data\Training-MG\files\data\Practical1
-- scripts (Jupyter notebooks) are in \data\Training-MG\files\scripts\Practical1\2025
-- you can use JupyterLab through Inuvika to access the notebooks
+1. Introduction: Pleural Mesothelioma
+
+Pleural mesothelioma (PM) is a rare, aggressive tumor of the pleural lining, most often associated with asbestos exposure. PM is composed of complex and heterogeneous cell populations, including malignant mesothelial cells, diverse immune infiltrates, and stromal components. Its histological subtypes (epithelioid, sarcomatoid, biphasic) differ strongly in biology and prognosis, however they only explain a portion of inter-patient heterogeneity (Mangiante et al., _Nature Genetics_ 2023). It is therefore important to go beyond histology, and study the microenvironment as well as tumor cell ploidy to more accurately diagnose and potentially offer more effective therapies for patients.  
+
+By integrating scRNA-seq and Visium data, we obtain a powerful framework to study both cellular heterogeneity and spatial context, which is crucial in PM given its marked heterogeneity and microenvironment-driven biology.
+
+3. Summary of analyses you will perform
+
+A. Single-Cell Transcriptomics Analysis
+
+Load and inspect AnnData objects
+
+Perform Clustering, Vizualisation, and Annotation
+
+B. Spatial Transcriptomics Analysis
+
+Load Visium data and visualize expression on the tissue section
+
+Perform domain identification, deconvolution, and cell-cell interaction inference
+
+Link spatial domains to underlying cell-type compositions
+
+Interpret tumor microenvironment structure in PM
+
+4. Data Provided
+
+You can access:
+
+- data in \data\Training-MG\files\data\Practical1
+- scripts (Jupyter notebooks) in \data\Training-MG\files\scripts\Practical1\2025
+- JupyterLab via Inuvika
