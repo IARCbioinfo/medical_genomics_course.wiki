@@ -27,6 +27,34 @@ Use NicheFormer’s embeddings to highlight interaction patterns.
 scGPT is a foundation model for single-cell biology—trained similarly to ChatGPT, but on billions of gene–cell observations.
 It learns universal embeddings for genes and cells, enabling powerful generalization across datasets, tissues, and species. See the corresponding article: https://www.nature.com/articles/s41592-024-02201-0
 
+You can explore any of the following possible analyses (choose freely):
+
+### Embeddings & Cell State Representation
+
+Generate scGPT-derived cell embeddings
+
+Visualize clusters in UMAP
+
+Compare scGPT embeddings to standard PCA/SCANPY embeddings
+
+### Gene Expression Modeling
+
+Use scGPT to predict missing genes in low-coverage or FFPE data
+
+Perform denoising and compare before/after on spatial spots
+
+### Perturbation & “What-If” Predictions
+
+Simulate gene knockouts (e.g., VEGFA, TGFB1, CXCL8)
+
+Predict transcriptomic consequences for tumor vs immune cells
+
+### Annotation & Reference Mapping
+
+Map cells to known references using scGPT embeddings
+
+Evaluate annotation performance on tumor and immune populations
+
 ## Your Task: Explore and Demonstrate What NicheFormer and scGPT Can Do
 
 You will be given matched PM scRNA-seq and Visium spatial data.
