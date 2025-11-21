@@ -1,4 +1,4 @@
-# Project 2a: Exploring NicheFormer on Pleural Mesothelioma scRNA-seq & Spatial Data
+# Project 2: Exploring NicheFormer and scGPT on Pleural Mesothelioma scRNA-seq & Spatial Data
 
 ## What is NicheFormer?
 
@@ -9,12 +9,7 @@ Unlike classical communication tools, it learns continuous niche embeddings, ena
 
 This project asks you to explore what NicheFormer can reveal about PM samples.
 
-## Your Task: Explore and Demonstrate What NicheFormer Can Do
-
-You will be given matched PM scRNA-seq and Visium spatial data.
-Your objective is to demonstrate the capabilities of NicheFormer using this data.
-
-You are encouraged to explore any of the following (choose freely):
+You can explore any of the following possible analyses (choose freely):
 
 ### Spatial niche inference
 
@@ -27,19 +22,26 @@ Compare niche structure across histological regions of the tumor.
 Use NicheFormer’s embeddings to highlight interaction patterns.
 (You can compare to CellChat, Squidpy, etc., but this is optional.)
 
+## What is scGPT?
+
+## Your Task: Explore and Demonstrate What NicheFormer and scGPT Can Do
+
+You will be given matched PM scRNA-seq and Visium spatial data.
+Your objective is to demonstrate the capabilities of either models using this data.
+
 ## What You Will Deliver
 
 You will deliver a short presentation and reproducible code showing:
 
-- what NicheFormer was able to learn from the PM sample,
+- what your chosen method was able to learn from the PM sample,
 
-- example visualizations of niche embeddings and spatial patterns,
+- example visualizations of chosen analyses,
 
 - one or more biological insights relevant to PM microenvironments,
 
 - optional comparisons with alternative methods.
 
-The goal is to show the power and limitations of the method when applied to real tumor data.
+The goal is to show the power and limitations of your chosen method when applied to real tumor data.
 
 ## Data Provided
 
