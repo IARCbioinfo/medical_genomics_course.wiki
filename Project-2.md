@@ -3,15 +3,7 @@
 ## What is NicheFormer?
 
 NicheFormer is a deep learning foundation model designed to extract how the local microenvironment (“niche”) shapes cellular gene expression.
-It integrates single-cell and spatial transcriptomics to model:
-
-neighborhood composition,
-
-spatial structure,
-
-cell–cell interactions,
-
-context-driven gene programs.
+It integrates single-cell and spatial transcriptomics to model: neighborhood composition, spatial structure, cell–cell interactions, context-driven gene programs.
 
 Unlike classical communication tools, it learns continuous niche embeddings, enabling predictions, comparisons, and simulations.
 
@@ -35,21 +27,21 @@ Compare niche structure across histological regions of the tumor.
 Use NicheFormer’s embeddings to highlight interaction patterns.
 (You can compare to CellChat, Squidpy, etc., but this is optional.)
 
-5. What You Will Deliver
+## What You Will Deliver
 
-You will produce a short report and supporting figures showing:
+You will deliver a short presentation and reproducible code showing:
 
-what NicheFormer was able to learn from the PM sample,
+- what NicheFormer was able to learn from the PM sample,
 
-example visualizations of niche embeddings and spatial patterns,
+- example visualizations of niche embeddings and spatial patterns,
 
-one or more biological insights relevant to PM microenvironments,
+- one or more biological insights relevant to PM microenvironments,
 
-optional comparisons with alternative methods.
+- optional comparisons with alternative methods.
 
 The goal is to show the power and limitations of the method when applied to real tumor data.
 
-6. Data Provided
+## Data Provided
 
 You will receive:
 
