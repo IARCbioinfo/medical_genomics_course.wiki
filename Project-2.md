@@ -3,7 +3,7 @@
 ## What is NicheFormer?
 
 NicheFormer is a deep learning foundation model designed to extract how the local microenvironment (“niche”) shapes cellular gene expression.
-It integrates single-cell and spatial transcriptomics to model: neighborhood composition, spatial structure, cell–cell interactions, context-driven gene programs.
+It integrates single-cell and spatial transcriptomics to model: neighborhood composition, spatial structure, cell–cell interactions, context-driven gene programs. See the corresponding article: https://www.nature.com/articles/s41592-025-02814-z
 
 Unlike classical communication tools, it learns continuous niche embeddings, enabling predictions, comparisons, and simulations.
 
