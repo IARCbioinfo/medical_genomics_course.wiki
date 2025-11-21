@@ -24,6 +24,9 @@ Use NicheFormer’s embeddings to highlight interaction patterns.
 
 ## What is scGPT?
 
+scGPT is a foundation model for single-cell biology—trained similarly to ChatGPT, but on billions of gene–cell observations.
+It learns universal embeddings for genes and cells, enabling powerful generalization across datasets, tissues, and species. See the corresponding article: https://www.nature.com/articles/s41592-024-02201-0
+
 ## Your Task: Explore and Demonstrate What NicheFormer and scGPT Can Do
 
 You will be given matched PM scRNA-seq and Visium spatial data.
