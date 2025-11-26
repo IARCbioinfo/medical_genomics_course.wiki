@@ -18,7 +18,7 @@ In this project, you will perform systematic CCI inference and network analysis 
 
 
 ## Data 
-Single-cell and spatial transcriptomics datasets from the study are available at osiris (/data/Training-MG/files/data/Project3_CCI_analysis)
+Single-cell and spatial transcriptomics datasets from the study are available at osiris (/data/Training-MG/files/data/Project3_CCI_analysis)  
 Data source: https://humantumoratlas.org/publications/hta12_2024_nature_chia-kuei-mo?tab=scrna-seq
 
 ## Objectives
