@@ -34,7 +34,10 @@ Do the communication networks have distinct structures for different cancer type
     * CellChat (R package) ([github](https://github.com/jinworks/CellChat), [tutorial](https://htmlpreview.github.io/?https://github.com/jinworks/CellChat/blob/master/tutorial/CellChat_analysis_of_spatial_transcriptomics_data.html), [paper](https://www.nature.com/articles/s41596-024-01045-4))
     * COMMOT (python package) ([tutorial](https://commot.readthedocs.io/en/latest/index.html), [paper](https://www.nature.com/articles/s41592-022-01728-4))
 5.	Compute network centrality metrics (from CellChat or not) of the obtained networks. Compare within cancer type and between cancer types. 
-6.	(Optional) Divide the interactions on pro-tumoral and anti-tumoral interactions based on the immune archetype study (link to the study and page. Add the image ?)
+6.	(Optional) Divide the interactions on pro-tumoral and anti-tumoral interactions based on the immune archetype study (link to the study and page)
+
+<img width="507" height="260" alt="image" src="https://github.com/user-attachments/assets/3be33282-0c59-489a-9dce-d22a91aef359" />
+**Fig. 2 | The dominant tumour-promoting immune archetype serves as a scaffold to identify the reactive tumour-eliminating cellular network.** From [Combes, A.J., Samad, B. & Krummel, M.F.](https://www.nature.com/articles/s41568-023-00578-2), Fig.5.
 
 ## Resources
 
