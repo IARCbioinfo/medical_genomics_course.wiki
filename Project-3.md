@@ -16,7 +16,7 @@ In this project, you will perform systematic CCI inference and network analysis 
 
 
 ## Data 
-Single-cell and spatial transcriptomics datasets available at osiris (/data/Training-MG/files/data/Project3_CCI_analysis)
+Single-cell and spatial transcriptomics datasets from the study are available at osiris (/data/Training-MG/files/data/Project3_CCI_analysis)
 
 ## Objectives
 1.  Obtain cell-cell interaction network for spatial datasets across different tumours and cancer types. 
