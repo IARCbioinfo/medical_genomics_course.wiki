@@ -21,7 +21,7 @@ In this project, you will perform systematic CCI inference and network analysis 
 Single-cell and spatial transcriptomics datasets from the study are available at osiris (/data/Training-MG/files/data/Project3_CCI_analysis)
 
 ## Objectives
-1.  Obtain cell-cell interaction network for spatial datasets across different tumours and cancer types. 
+1.  Obtain cell-cell interaction networks for spatial datasets across different tumours and multiple cancer types (at least 2). 
 2.  Perform comparative analysis of basic topological metrics of cell-cell interaction networks for different types of cancer. 
 Do the communication networks have distinct structures for different cancer types?
 3.  Compute and visualize the distribution of interaction scores for pro-tumoral vs. anti-tumoral interactions.
