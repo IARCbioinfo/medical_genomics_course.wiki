@@ -41,7 +41,7 @@ Do the communication networks have distinct structures for different cancer type
 **Fig. 2 | The dominant tumour-promoting immune archetype serves as a scaffold to identify the reactive tumour-eliminating cellular network.** (From [Combes, A.J., Samad, B. & Krummel, M.F.](https://www.nature.com/articles/s41568-023-00578-2), Fig.5.)
 
 ## Resources
-To learn about network metrics: https://www.annualreviews.org/content/journals/10.1146/annurev-ecolsys-012220-120819#supplementary_data
+To learn about network metrics: https://www.annualreviews.org/content/journals/10.1146/annurev-ecolsys-012220-120819#supplementary_data (Paragraph 4 in Supplementary Material)
 
 
 
