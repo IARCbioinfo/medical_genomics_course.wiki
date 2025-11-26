@@ -1,16 +1,25 @@
 # Project 3: 
 
+## Overview 
+This research project introduces the analysis of cell–cell communication (CCI) in cancer using single-cell and spatial transcriptomics data. By integrating scRNA-seq and Visium ST datasets, the project focuses on inferring ligand–receptor–mediated interactions, constructing CCI networks, and comparing their structural properties across multiple tumor types. It provides hands-on experience with state-of-the-art computational tools for deconvolution, communication inference, and network analysis, providing insights on how different cancers organise and regulate their cellular ecosystems.
 
 ## Background 
+Cell–cell communication (CCC) coordinates cellular activities within tissues and is fundamental to both physiological and pathological processes. CCC occurs through multiple ways, including direct cell contact and the exchange of secreted signalling molecules such as proteins, hormones, and neurotransmitters, and can be modulated by external agents including drugs, chemicals, and pathogens. A primary layer of CCC can be examined through ligand–receptor (LR) interactions, whereby ligand binding activates receptor-mediated signalling cascades that modify cellular states.
 
-Something about cell-cell interaction networks and their structure.  
-Study: https://www.nature.com/articles/s41586-024-08087-4#Abs1
+Advances in single-cell RNA sequencing (scRNA-seq) and Spatial Transcriptomics (ST) have substantially improved the resolution at which cellular heterogeneity and organization can be characterized. These technologies enable systematic, data-driven analysis of CCC by providing detailed measurements of gene expression and spatial context at single-cell resolution.  
 
+Cell–cell interaction (CCI) networks derived from these data provide a useful proxy for the functional organization of the cancer ecosystem. By examining which cell types interact, the strength of these interactions, and the dominant signalling pathways involved, we can infer how tumors coordinate growth, remodel their microenvironment, and evade immune responses. Structural properties of CCI networks therefore highlight critical communication routes and potential therapeutic vulnerabilities that may not be detectable through cell-intrinsic analyses alone.
+
+In this project, you will perform systematic CCI inference and network analysis across an extensive cohort of tumor sections covering six cancer types from the study published in Nature (2024): https://www.nature.com/articles/s41586-024-08087-4
 ## Data 
-put on Training-MG (all samples corresponding to Mo study)
-## Goals
-1.	Compare topological metrics of cell-cell interaction networks for different types of cancer. Do the communication networks have distinct structures for different cancer types?
-2.	Obtain distribution of interaction scores for pro-tumoral vs. anti-tumoral interactions.
+Single-cell and spatial transcriptomics datasets available at osiris (/data/Training-MG/files/data/Project3_CCI_analysis)
+
+## Objectives
+1.  Obtain cell-cell interaction network for spatial datasets across different tumours and cancer types. 
+2.  Perform comparative analysis of basic topological metrics of cell-cell interaction networks for different types of cancer. 
+Do the communication networks have distinct structures for different cancer types?
+3.  Compute and visualize the distribution of interaction scores for pro-tumoral vs. anti-tumoral interactions.
+
 ## Steps
 1.	Select two cancer types from Mo, CK., Liu, J., Chen, S. et al. study (https://www.nature.com/articles/s41586-024-08087-4).
 2.	Load Visium data and corresponding scRNAseq samples (.rds Seurat objects).
