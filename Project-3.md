@@ -27,7 +27,7 @@ Do the communication networks have distinct structures for different cancer type
 3.  Compute and visualize the distribution of interaction scores for pro-tumoral vs. anti-tumoral interactions.
 
 ## Steps
-1.	Select two cancer types from Mo, CK., Liu, J., Chen, S. et al. study (https://www.nature.com/articles/s41586-024-08087-4).
+1.	Select two cancer types from [Mo, CK., et al.](https://www.nature.com/articles/s41586-024-08087-4).
 2.	Load Visium data and corresponding scRNAseq samples (.rds Seurat objects).
 3.	Perform cell type deconvolution of the Visium slides using corresponding scRNAseq as a reference (Example: 1[Seurat spatial tutorial](https://satijalab.org/seurat/articles/spatial_vignette.html)). Perform assignment of cell types to spots in a reasonable way.  
 4.	Apply a CCI inference method on spatial Visium datasets. Obtain cell-cell interaction networks for each tumour sample. For the inference you can choose one of the two methods:
