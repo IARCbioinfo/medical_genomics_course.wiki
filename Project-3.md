@@ -12,6 +12,9 @@ Advances in single-cell RNA sequencing (scRNA-seq) and Spatial Transcriptomics (
 
 In this project, you will perform systematic CCI inference and network analysis across an extensive cohort of tumor sections covering six cancer types from the study published in Nature (2024): https://www.nature.com/articles/s41586-024-08087-4  
 
+<img width="2682" height="1653" alt="image" src="https://github.com/user-attachments/assets/bb3e52a7-4ad2-4bbf-93f2-d3c41ec76908" />
+
+
 ## Data 
 Single-cell and spatial transcriptomics datasets available at osiris (/data/Training-MG/files/data/Project3_CCI_analysis)
 
