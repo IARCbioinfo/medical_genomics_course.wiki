@@ -23,11 +23,11 @@ In this course, you will learn the basics of medical genomics, with a special fo
 1. [**Genomics**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/lectures/Lecture1_Genomics_2025.pdf): germline and somatic variation (SNVs, indels, structural variants, mutational signatures, cf DNA), resources (genome references, annotation, databases), sequencing strategies (whole-genome sequencing, whole-exome sequencing, arrays)
 2. [**Transcriptomics**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/lectures/Lecture2_sc_spatial_mangel_26Nov2024.pdf): heterogeneity and microenvironment, resources (tissue expression reference databases), sequencing strategies (single-cell, spatial), deconvolution
 3. [**Epigenomics and multi-modal integration**](https://github.com/IARCbioinfo/medical_genomics_course/blob/c9a027e23c2f262a1b60549701da76b4ffa79606/lectures/Medical_Genomics_Lecture3_epigenomics_multiomics_alcalan_25Nov2025.pdf): chromatin and histone modification, resources (annotations and databases for tissue-specific profiles), ATAC-seq, peak calling, differentially methylated positions and regions, deconvolution and identification of cell types, multi-modal integration
-4. [**AI**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/lectures/Lecture_4_AI.pdf): deep learning analysis of patholgical images and multi-modal learning 
+4. [**AI**](https://github.com/IARCbioinfo/medical_genomics_course/blob/main/lectures/Lecture4_AI_2025.pdf): deep learning analysis of patholgical images and multi-modal learning 
 
 ## Practicals
-- [TP1: High-resolution sequencing data analysis in python](https://github.com/nalcala/medical_genomics_course/wiki/Practical-1)
-- [TP2: Deep-learning analysis of patholgical images in python](https://github.com/nalcala/medical_genomics_course/wiki/Practical-2)
+- [TP1: High-resolution sequencing data analysis in python](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Practical-1)
+- [TP2: Deep-learning analysis of patholgical images in python](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Practical-2)
 
 ## Projects
 Several projects will be proposed to process (bioinformatic workflow development) and analyze cancer data, related to the interests of researchers of the International Agency for Research on Cancer - WHO. Students will work in small groups (~3 people, several groups can take the same project). 2 in-person project sessions will take place the week of the course, and additional discussions with the supervisor can take place on the teams channel dedicated to the course. 
