@@ -30,18 +30,17 @@ In this course, you will learn the basics of medical genomics, with a special fo
 - [TP2: Deep-learning analysis of patholgical images in python](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Practical-2)
 
 ## Projects
-Several projects will be proposed to process (bioinformatic workflow development) and analyze cancer data, related to the interests of researchers of the International Agency for Research on Cancer - WHO. Students will work in small groups (~3 people, several groups can take the same project). 2 in-person project sessions will take place the week of the course, and additional discussions with the supervisor can take place on the teams channel dedicated to the course. 
+Several projects will be proposed to process and analyze cancer data, related to the interests of researchers of the International Agency for Research on Cancer - WHO. Students will work in small groups (~3 people). 2 in-person project sessions will take place the week of the course, and additional discussions with the supervisor can take place on the teams channel dedicated to the course. 
 
 The **code** used to perform the analyses will be annotated and given to the supervisor (e.g., R code, python code, or nextflow code depending on the project). A **final project restitution** and debriefing will be held at the end of the module, consisting of **10 min presentations** by each group. **Grades** will be given to each group averaging:
 - a **project grade** given by the supervisor, accounting for 50% of the final grade. It is based on the supervisor's assessment of how students addressed the project and related issues (focusing on the process rather than the end results).
 - a **presentation grade** given by all supervisors, accounting for 50% of the final grade. It is based on the results from the project and the students' ability to clearly communicate them
 
 Projects are the following:
-- [Project 1: Call somatic variants from single-cell data](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-1)
-- [Project 2: Exploring NicheFormer and scGPT](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-2)
-- [Project 3: Analyse the topology of cell-cell interaction networks](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-3)
-- [Project 4: Exploring morpho-molecular classification of Lung Neuroendocrine Tumours](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-4)
-- [Project 5: Multimodal analysis of molecular data and encoded medical image data](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-5)
+- [Project 1: Exploring cancer phenotypes](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-1)
+- [Project 2: Analyse the topology of cell-cell interaction networks](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-2)
+- [Project 3: Analyse spatial proteomic data](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-3)
+- [Project 4: Multimodal analysis of molecular data and encoded medical image data](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-4)
 
 
 # Resources
@@ -52,4 +51,4 @@ Projects are the following:
 
 ## Cancer genomics
 - [TCGA](https://www.cancer.gov/about-nci/organization/ccg/research/structural-genomics/tcga)
-- [Rare cancers genomics initiative](http://rarecancersgenomics.com/)
+- [Computational Cancer Genomics Team](http://computationalcancergenomics.com/)
