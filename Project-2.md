@@ -1,84 +1,49 @@
-# Project 2: Exploring NicheFormer and scGPT on Pleural Mesothelioma scRNA-seq & Spatial Data
+# Project 3: Cell-cell interaction networks inference and structural analysis across cancer types.
 
-## What is NicheFormer?
+## Overview 
+This research project introduces the analysis of **cell–cell communication (CCI)** in cancer using single-cell and spatial transcriptomics data. By integrating **scRNA-seq and Visium ST datasets**, the project focuses on inferring ligand–receptor–mediated interactions, constructing CCI networks, and **comparing their structural properties across multiple tumor types**. It provides hands-on experience with state-of-the-art computational tools for deconvolution, communication inference, and network analysis, providing insights on how different cancers organise and regulate their cellular ecosystems.
 
-NicheFormer is a deep learning foundation model designed to extract how the local microenvironment (“niche”) shapes cellular gene expression.
-It integrates single-cell and spatial transcriptomics to model: neighborhood composition, spatial structure, cell–cell interactions, context-driven gene programs. See the corresponding article: https://www.nature.com/articles/s41592-025-02814-z
+## Background 
+**Cell–cell communication (CCC)** coordinates cellular activities within tissues and is fundamental to both physiological and pathological processes. CCC occurs through multiple ways, including direct cell contact and the exchange of secreted signalling molecules such as proteins, hormones, and neurotransmitters, and can be modulated by external agents including drugs, chemicals, and pathogens. A primary layer of CCC can be examined through ligand–receptor (LR) interactions, whereby ligand binding activates receptor-mediated signalling cascades that modify cellular states.
 
-Unlike classical communication tools, it learns continuous niche embeddings, enabling predictions, comparisons, and simulations.
+Advances in single-cell RNA sequencing (scRNA-seq) and Spatial Transcriptomics (ST) have substantially improved the resolution at which cellular heterogeneity and organization can be characterized. These technologies enable systematic, data-driven analysis of CCC by providing detailed measurements of gene expression and spatial context at single-cell resolution.  
 
-This project asks you to explore what NicheFormer can reveal about PM samples.
+**Cell–cell interaction (CCI) networks** derived from these data provide a useful proxy for the functional organization of the cancer ecosystem. By examining which cell types interact, the strength of these interactions, and the dominant signalling pathways involved, we can infer how tumors coordinate growth, remodel their microenvironment, and evade immune responses. Structural properties of CCI networks therefore highlight critical communication routes and potential therapeutic vulnerabilities that may not be detectable through cell-intrinsic analyses alone.
 
-You can explore any of the following possible analyses (choose freely):
+In this project, you will perform systematic CCI inference and network analysis across an extensive cohort of tumor sections covering six cancer types from the study published in Nature (2024): [Mo, CK., et al.](https://www.nature.com/articles/s41586-024-08087-4)
 
-### Spatial niche inference
+<img width="1600" height="500" alt="image" src="https://github.com/user-attachments/assets/bb3e52a7-4ad2-4bbf-93f2-d3c41ec76908" />
 
-Identify niche embeddings for tumor, immune, and stromal regions.
+**Fig. 1 | Overview of snRNAseq and their cell types composition matching Visium ST data (n=48)** From [Mo, CK., et al.](https://www.nature.com/articles/s41586-024-08087-4).
 
-Compare niche structure across histological regions of the tumor.
 
-### Cell–cell communication
+## Data 
+Single-cell and spatial transcriptomics datasets from the study are available at osiris (/data/Training-MG/files/data/Project3_CCI_analysis)  
+Data source: https://humantumoratlas.org/publications/hta12_2024_nature_chia-kuei-mo?tab=scrna-seq
 
-Use NicheFormer’s embeddings to highlight interaction patterns.
-(You can compare to CellChat, Squidpy, etc., but this is optional.)
+## Objectives
+1.  Obtain cell-cell interaction networks for spatial datasets across different tumours and multiple cancer types (at least 2). 
+2.  Perform comparative analysis of basic topological metrics of cell-cell interaction networks for different types of cancer. 
+Do the communication networks have distinct structures for different cancer types?
+3.  Compute and visualize the distribution of interaction scores for pro-tumoral vs. anti-tumoral interactions.
 
-## What is scGPT?
+## Steps
+1.	Select two (or more) cancer types from [Mo, CK., et al.](https://www.nature.com/articles/s41586-024-08087-4).
+2.	Load Visium data and corresponding scRNAseq samples (.rds Seurat objects).
+3.	Perform cell type deconvolution of the Visium slides using corresponding scRNAseq as a reference (Example in R: [Seurat spatial tutorial](https://satijalab.org/seurat/articles/spatial_vignette.html)). Perform assignment of cell types to spots in a reasonable way.  
+4.	Apply a CCI inference method on spatial Visium datasets. Obtain cell-cell interaction networks for each tumour sample. For the inference you can choose one of the two methods:
+    * CellChat (R package) ([github](https://github.com/jinworks/CellChat), [tutorial](https://htmlpreview.github.io/?https://github.com/jinworks/CellChat/blob/master/tutorial/CellChat_analysis_of_spatial_transcriptomics_data.html), [paper](https://www.nature.com/articles/s41596-024-01045-4))
+    * COMMOT (python package) ([tutorial](https://commot.readthedocs.io/en/latest/index.html), [paper](https://www.nature.com/articles/s41592-022-01728-4))
+5.	Compute network centrality metrics (from CellChat or not) of the obtained networks. Compare within cancer type and between cancer types. 
+6.	(Optional) Divide the interactions on pro-tumoral and anti-tumoral interactions based on the immune archetype study ([Combes, A.J., Samad, B. & Krummel, M.F.](https://www.nature.com/articles/s41568-023-00578-2)). Compute and visualize the distributions of interaction scores, by taking anti-tumoral interaction scores with negative sign and pro-tumoral interaction scores with positive sign.
 
-scGPT is a foundation model for single-cell biology—trained similarly to ChatGPT, but on billions of gene–cell observations.
-It learns universal embeddings for genes and cells, enabling powerful generalization across datasets, tissues, and species. See the corresponding article: https://www.nature.com/articles/s41592-024-02201-0
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/3be33282-0c59-489a-9dce-d22a91aef359" />  
 
-You can explore any of the following possible analyses (choose freely):
+**Fig. 2 | The dominant tumour-promoting immune archetype serves as a scaffold to identify the reactive tumour-eliminating cellular network.** (From [Combes, A.J., Samad, B. & Krummel, M.F.](https://www.nature.com/articles/s41568-023-00578-2), Fig.5.)
 
-### Embeddings & Cell State Representation
+## Additional Resources
+To learn about network metrics: https://www.annualreviews.org/content/journals/10.1146/annurev-ecolsys-012220-120819#supplementary_data (Paragraph 4 in Supplementary Material)
 
-Generate scGPT-derived cell embeddings
 
-Visualize clusters in UMAP
 
-Compare scGPT embeddings to standard PCA/SCANPY embeddings
-
-### Gene Expression Modeling
-
-Use scGPT to predict missing genes in low-coverage or FFPE data
-
-Perform denoising and compare before/after on spatial spots
-
-### Perturbation & “What-If” Predictions
-
-Simulate gene knockouts (e.g., VEGFA, TGFB1, CXCL8)
-
-Predict transcriptomic consequences for tumor vs immune cells
-
-### Annotation & Reference Mapping
-
-Map cells to known references using scGPT embeddings
-
-Evaluate annotation performance on tumor and immune populations
-
-## Your Task: Explore and Demonstrate What NicheFormer and scGPT Can Do
-
-You will be given matched PM scRNA-seq and Visium spatial data.
-Your objective is to demonstrate the capabilities of either models using this data.
-
-## What You Will Deliver
-
-You will deliver a short presentation and reproducible code showing:
-
-- what your chosen method was able to learn from the PM sample,
-
-- example visualizations of chosen analyses,
-
-- one or more biological insights relevant to PM microenvironments,
-
-- optional comparisons with alternative methods.
-
-The goal is to show the power and limitations of your chosen method when applied to real tumor data.
-
-## Data Provided
-
-You will receive:
-
-Single-cell RNA-seq (scRNA-seq): fully processed and annotated AnnData object, contains tumor, stromal, and immune cells
-
-Spatial transcriptomics (Visium): processed Visium AnnData
 
