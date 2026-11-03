@@ -29,9 +29,5 @@ Data source: https://humantumoratlas.org/publications/hta12_2024_nature_chia-kue
 4.	Normalize the scores between 0 and 1
 5.      Compute spatial scores and spatial autocorrelation metrics
 
-<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/3be33282-0c59-489a-9dce-d22a91aef359" />  
-
-**Fig. 2 | The dominant tumour-promoting immune archetype serves as a scaffold to identify the reactive tumour-eliminating cellular network.** (From [Combes, A.J., Samad, B. & Krummel, M.F.](https://www.nature.com/articles/s41568-023-00578-2), Fig.5.)
-
 ## Additional Resources
 To learn about archetypes : https://www.nature.com/articles/s41568-020-0241-6
