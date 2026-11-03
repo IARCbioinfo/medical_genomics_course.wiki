@@ -1,4 +1,4 @@
-# Project 3: Cell-cell interaction networks inference and structural analysis across cancer types.
+# Project 2: Cell-cell interaction networks inference and structural analysis across cancer types.
 
 ## Overview 
 This research project introduces the analysis of **cell–cell communication (CCI)** in cancer using single-cell and spatial transcriptomics data. By integrating **scRNA-seq and Visium ST datasets**, the project focuses on inferring ligand–receptor–mediated interactions, constructing CCI networks, and **comparing their structural properties across multiple tumor types**. It provides hands-on experience with state-of-the-art computational tools for deconvolution, communication inference, and network analysis, providing insights on how different cancers organise and regulate their cellular ecosystems.
