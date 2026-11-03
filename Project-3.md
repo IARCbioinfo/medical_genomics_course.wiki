@@ -1,49 +1,66 @@
-# Project 3: Cell-cell interaction networks inference and structural analysis across cancer types.
+# **Project 4: Exploring morpho-molecular classification of Lung Neuroendocrine Tumours (LNETs)**
 
-## Overview 
-This research project introduces the analysis of **cell–cell communication (CCI)** in cancer using single-cell and spatial transcriptomics data. By integrating **scRNA-seq and Visium ST datasets**, the project focuses on inferring ligand–receptor–mediated interactions, constructing CCI networks, and **comparing their structural properties across multiple tumor types**. It provides hands-on experience with state-of-the-art computational tools for deconvolution, communication inference, and network analysis, providing insights on how different cancers organise and regulate their cellular ecosystems.
+## 1. Overview
 
-## Background 
-**Cell–cell communication (CCC)** coordinates cellular activities within tissues and is fundamental to both physiological and pathological processes. CCC occurs through multiple ways, including direct cell contact and the exchange of secreted signalling molecules such as proteins, hormones, and neurotransmitters, and can be modulated by external agents including drugs, chemicals, and pathogens. A primary layer of CCC can be examined through ligand–receptor (LR) interactions, whereby ligand binding activates receptor-mediated signalling cascades that modify cellular states.
+This research project extends the [LUAD practical](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Practical-2) on **AI foundation models in computational pathology** to a rarer and biologically distinct disease: **lung neuroendocrine tumours (LNETs)**, also called **lung carcinoids**.
 
-Advances in single-cell RNA sequencing (scRNA-seq) and Spatial Transcriptomics (ST) have substantially improved the resolution at which cellular heterogeneity and organization can be characterized. These technologies enable systematic, data-driven analysis of CCC by providing detailed measurements of gene expression and spatial context at single-cell resolution.  
+In this project you will reuse similar approaches — unsupervised exploration and supervised prediction from **whole-slide images (WSI)** using **TRIDENT** and **foundation model embeddings** — to investigate the morphological and molecular heterogeneity of lung carcinoids.  
 
-**Cell–cell interaction (CCI) networks** derived from these data provide a useful proxy for the functional organization of the cancer ecosystem. By examining which cell types interact, the strength of these interactions, and the dominant signalling pathways involved, we can infer how tumors coordinate growth, remodel their microenvironment, and evade immune responses. Structural properties of CCI networks therefore highlight critical communication routes and potential therapeutic vulnerabilities that may not be detectable through cell-intrinsic analyses alone.
+## 2. Background and rationale
 
-In this project, you will perform systematic CCI inference and network analysis across an extensive cohort of tumor sections covering six cancer types from the study published in Nature (2024): [Mo, CK., et al.](https://www.nature.com/articles/s41586-024-08087-4)
+Lung neuroendocrine tumours (LNETs) are **rare malignancies**, representing roughly **2–3 % of all lung cancers**.  
+They include **typical carcinoids (TC)** and **atypical carcinoids (AC)** — both *well-differentiated* neuroendocrine tumours — as opposed to **small-cell** and **large-cell neuroendocrine carcinomas (SCLC, LCNEC)**, which are *poorly differentiated* and much more aggressive.
 
-<img width="1600" height="500" alt="image" src="https://github.com/user-attachments/assets/bb3e52a7-4ad2-4bbf-93f2-d3c41ec76908" />
+LNETs typically occur in **non-smokers or light smokers** and are **increasing in incidence**, partly due to improved detection and diagnostic awareness.  Clinically, they often present with **non-specific or hormone-related symptoms** (e.g. cough, recurrent infections, carcinoid syndrome), leading to **delayed diagnosis**.  While many patients have excellent long-term survival, **a subset experience recurrence or metastasis years after surgery**, making **risk stratification and long-term follow-up challenging**.  
 
-**Fig. 1 | Overview of snRNAseq and their cell types composition matching Visium ST data (n=48)** From [Mo, CK., et al.](https://www.nature.com/articles/s41586-024-08087-4).
+Despite their relatively indolent appearance, it remains **difficult to predict which patients will relapse**, as the current histopathological classification based on **mitotic count and necrosis** only partially captures tumour aggressiveness.
 
+### From morphology to molecular taxonomy
 
-## Data 
-Single-cell and spatial transcriptomics datasets from the study are available at osiris (/data/Training-MG/files/data/Project3_CCI_analysis)  
-Data source: https://humantumoratlas.org/publications/hta12_2024_nature_chia-kuei-mo?tab=scrna-seq
+The molecular landscape of LNETs was first comprehensibely characterized by **Alcala N. *et al.*, *Nature Communications* 2019**, [*Integrative and comparative genomic analyses identify molecular subtypes of lung carcinoids*](https://www.nature.com/articles/s41467-019-11276-9).   This landmark study identified three reproducible molecular subtypes — **A1, A2, and B** — associated with distinct genomic alterations, methylation patterns, and clinical behaviours. These molecular groups provided the foundation for a **molecular taxonomy** more predictive of biology and outcome than the classical WHO categories.
 
-## Objectives
-1.  Obtain cell-cell interaction networks for spatial datasets across different tumours and multiple cancer types (at least 2). 
-2.  Perform comparative analysis of basic topological metrics of cell-cell interaction networks for different types of cancer. 
-Do the communication networks have distinct structures for different cancer types?
-3.  Compute and visualize the distribution of interaction scores for pro-tumoral vs. anti-tumoral interactions.
+Building upon this, our team revisited LNET classification in subsequent multi-omics and AI studies:
 
-## Steps
-1.	Select two (or more) cancer types from [Mo, CK., et al.](https://www.nature.com/articles/s41586-024-08087-4).
-2.	Load Visium data and corresponding scRNAseq samples (.rds Seurat objects).
-3.	Perform cell type deconvolution of the Visium slides using corresponding scRNAseq as a reference (Example in R: [Seurat spatial tutorial](https://satijalab.org/seurat/articles/spatial_vignette.html)). Perform assignment of cell types to spots in a reasonable way.  
-4.	Apply a CCI inference method on spatial Visium datasets. Obtain cell-cell interaction networks for each tumour sample. For the inference you can choose one of the two methods:
-    * CellChat (R package) ([github](https://github.com/jinworks/CellChat), [tutorial](https://htmlpreview.github.io/?https://github.com/jinworks/CellChat/blob/master/tutorial/CellChat_analysis_of_spatial_transcriptomics_data.html), [paper](https://www.nature.com/articles/s41596-024-01045-4))
-    * COMMOT (python package) ([tutorial](https://commot.readthedocs.io/en/latest/index.html), [paper](https://www.nature.com/articles/s41592-022-01728-4))
-5.	Compute network centrality metrics (from CellChat or not) of the obtained networks. Compare within cancer type and between cancer types. 
-6.	(Optional) Divide the interactions on pro-tumoral and anti-tumoral interactions based on the immune archetype study ([Combes, A.J., Samad, B. & Krummel, M.F.](https://www.nature.com/articles/s41568-023-00578-2)). Compute and visualize the distributions of interaction scores, by taking anti-tumoral interaction scores with negative sign and pro-tumoral interaction scores with positive sign.
+- **Mathian E. *et al.*, *ESMO Open* 2024** [*Assessment of the current and emerging criteria for the histopathological classification of lung neuroendocrine tumours*](https://www.esmoopen.com/article/S2059-7029(24)01360-7/fulltext)  
+  → Demonstrated the limitations of current morphological criteria (mitotic count, necrosis) and the **low reproducibility** among expert pathologists. Deep-learning models trained directly on H&E slides also **failed to accurately separate typical from atypical carcinoids**, confirming the inherent difficulty of this boundary.
 
-<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/3be33282-0c59-489a-9dce-d22a91aef359" />  
+- **Sexton-Oates A. *et al.*, *medRxiv* 2025** [*A clinically relevant morpho-molecular classification of lung neuroendocrine tumours*](https://www.medrxiv.org/content/10.1101/2025.07.18.25331556v1)  
+  → Better described the molecular groups and the supra-carinoids in particular, and showed that, although morphology poorly captures the TC–AC distinction, **deep-learning representations correlate strongly with the molecular groups A1, A2, B**.
 
-**Fig. 2 | The dominant tumour-promoting immune archetype serves as a scaffold to identify the reactive tumour-eliminating cellular network.** (From [Combes, A.J., Samad, B. & Krummel, M.F.](https://www.nature.com/articles/s41568-023-00578-2), Fig.5.)
+Together, these studies suggest that **morphological signals predictive of molecular identity exist**, but lie beyond the current human visual diagnosis criteria. With the emergence of large-scale **foundation models**, it is now possible to test whether **general-purpose pathology representations** can capture these deeper morpho-molecular axes.
 
-## Additional Resources
-To learn about network metrics: https://www.annualreviews.org/content/journals/10.1146/annurev-ecolsys-012220-120819#supplementary_data (Paragraph 4 in Supplementary Material)
+## 3. Objectives
 
+The project’s main goal is to **re-evaluate lung carcinoids through the lens of foundation model embeddings** and determine whether new AI representations can better reveal molecular and prognostic structure. The core objectives are:
 
+1. **Data exploration**
+   - Use the **provided TRIDENT embeddings** (pre-computed from WSI tiles to save computation time) to perform unsupervised analysis (e.g., UMAP, PCA).  
+   - Examine whether the resulting structure reflects:
+     - histological type (TC vs AC),
+     - molecular groups (A1, A2, B),
+     - recurrence-free survival (RFS).
+     - other important biological or molecular features (see point 3 below)
 
+2. **Predictive modelling**
+   - Train and evaluate simple classifiers to predict:
+     - **Histological type** (TC vs AC)  
+     - **Molecular subtype** (A1, A2, B)  
+     - **Recurrence-free survival group** (high vs low RFS)  
+   - Compare performance with the metrics reported in **Figure 3b–c** of the *medRxiv* preprint (Barlow-Twins and RoFormer-MIL).
 
+3. **Exploratory extensions**
+   - Investigate whether embeddings can predict additional features such as:
+     - **Immune archetypes**  
+     - **MEN1 mutation status**  
+     - **TERT expression level**  
+     - **supra-carcinoids** 
+     - ...
+
+## 4. Open questions
+
+You should be able to answer some of these questions, at least partially at the end of the project:
+- Do modern **foundation model embeddings** (e.g. from CONCH) provide higher separability or generalisation than previous self-supervised approaches?  
+- Why can AI models recover **molecular** but not **histological** distinctions in carcinoids?  
+- Are **supra-carcinoids** morphologically similar or distinct entities?  
+- Can morphological representations reveal **prognostic sub-groups** within the same molecular class?  
+- What implications would such findings have for **patient follow-up and relapse surveillance**?
