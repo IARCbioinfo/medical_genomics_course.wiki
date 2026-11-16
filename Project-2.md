@@ -1,36 +1,43 @@
-# Project 2: Cell-cell interaction networks inference and structural analysis across cancer types.
+# Project 2: Cell-cell interaction inference and identification of pro- and anti-tumoral components
 
 ## Overview 
-This research project introduces the analysis of **cell–cell communication (CCC)** in cancer using single-cell and spatial transcriptomics data. By integrating **scRNA-seq and Visium ST datasets**, the project focuses on inferring ligand–receptor–mediated interactions, constructing CCI networks, and **comparing their structural properties across multiple tumor types**. It provides hands-on experience with state-of-the-art computational tools for deconvolution, communication inference, and network analysis, providing insights on how different cancers organise and regulate their cellular ecosystems.
+This research project introduces the analysis of **cell–cell communication (CCC)** in cancer using single-cell transcriptomics data. The project focuses on inferring ligand–receptor–mediated interactions, constructing CCI networks, and **identifying pro- and anti-tumoral functional components** in the inferred results. It provides hands-on experience of analysing single-cell data from a real study and applying state-of-the-art computational tools for cell-cell interaction inference inference. The project aims to provide insights into how the pro- and anti-tumoral components of the tumor microenvironnement regulate the cellular ecosystem in cancer.
 
 ## Background 
 **Cell–cell communication (CCC)** coordinates cellular activities within tissues and is fundamental to both physiological and pathological processes. CCC occurs through multiple ways, including direct cell contact and the exchange of secreted signalling molecules such as proteins, hormones, and neurotransmitters, and can be modulated by external agents including drugs, chemicals, and pathogens. A primary layer of CCC can be examined through ligand–receptor (LR) interactions, whereby ligand binding activates receptor-mediated signalling cascades that modify cellular states.
 
-Advances in single-cell RNA sequencing (scRNA-seq) and Spatial Transcriptomics (ST) have substantially improved the resolution at which cellular heterogeneity and organization can be characterized. These technologies enable systematic, data-driven analysis of CCC by providing detailed measurements of gene expression and spatial context at single-cell resolution.  
+Advances in single-cell RNA sequencing (scRNA-seq) and spatial transcriptomics (ST) technologies have substantially improved the resolution at which cellular heterogeneity and organization can be characterized. These technologies enable systematic, data-driven analysis of CCC by providing detailed measurements of gene expression and spatial context at single-cell resolution.  
 
 **Cell–cell interaction (CCI) networks** derived from these data provide a useful proxy for the functional organization of the cancer ecosystem. By examining which cell types interact, the strength of these interactions, and the dominant signalling pathways involved, we can infer how tumors coordinate growth, remodel their microenvironment, and evade immune responses. Structural properties of CCI networks therefore highlight critical communication routes and potential therapeutic vulnerabilities that may not be detectable through cell-intrinsic analyses alone.
 
-In this project, you will perform systematic CCI inference and network analysis across an extensive cohort of colorectal tumor samples from the study: [Lee, HO., Hong, Y., Etlioglu, H.E. et al.](https://www.nature.com/articles/s41588-020-0636-z#citeas)
+### The tumor microenvironment as an ecosystem
+A tumor is embedded in a **tumor microenvironment (TME)** of immune, stromal, and endothelial cells, which can be seen as an **ecosystem of interacting cell populations**. Two opposing kinds of actors and interactions coexist in this ecosystem:
+
+- **Pro-tumoral components** promote and protect the tumor: for example, cancer-associated fibroblasts and tumor-associated macrophages that support tumor growth and remodel the tissue, or immune checkpoint interactions (such as PD-L1–PD-1) that suppress the immune attack.
+- **Anti-tumoral components** fight the tumor: for example, cytotoxic T cells and NK cells that kill malignant cells, or chemokine signals (such as CXCL9/10–CXCR3) that recruit these cells into the tumor.
+
+Tumor progression depends on the balance between these two components. Because some cell types and signals can play either role depending on the context, separating them in real data is not trivial, and it is the central question of this project.
+
+
+In this project, you will perform systematic CCI inference and network analysis across an extensive cohort of colorectal tumor samples from the study: [Lee, HO., Hong, Y., Etlioglu, H.E. et al.](https://www.nature.com/articles/s41588-020-0636-z)
 
 ## Data 
 Single-cell datasets from the study are available at osiris (/data/Training-MG/files/data/Project2_2026_CCI_analysis/single_cell_data)  
 Data source: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132465
 
 ## Objectives
-1.  Compute cell-cell interactions from single cell datasets of colorectal cancer in different patients. The obtained interactions approximate a state of the tumor ecosystem. 
+1.  Infer cell-cell interactions from single-cell data of colorectal tumors from different patients. The inferred interactions provide a snapshot of the state of each patient’s tumor ecosystem.
 2.  Identify pro- and anti-tumoral components from the inferred interactions.
-3.  Visualize the cell-cell interaction networks for pro-tumoral vs. anti-tumoral components.
+3.  Visualize the cell-cell interaction networks of the pro-tumoral and anti-tumoral components.
 
 ## Steps
-1.  Load the single-cell dataset. Give an overview of the data: hom many tumor samples, cells, genes it contains? which information we find in the the metadata? which processing steps were already performed?
-2.  At first, select only cells from tumor tissue ("Class"==Tumor). Give a sense of the cell type annotations, which major cell types and subtypes were identified? Which hypotheses are made in the original study of Lee et al. regarding the influence of these cell types on the tumor functioning?
-3.  Apply a CCI inference method for each sample. For the inference we recommend to use CellChat (R package) ([github](https://github.com/jinworks/CellChat), [tutorial](https://htmlpreview.github.io/?https://github.com/jinworks/CellChat/blob/master/tutorial/CellChat_analysis_of_spatial_transcriptomics_data.html), [paper](https://www.nature.com/articles/s41596-024-01045-4)), but you may use another inference method of your choice. However, you may need to use classification of cell-cell interactions, which is not available in every method. 
-Which information do you get from the output? 
-4.  We want to understand which cell types and interactions are pro-tumoral (helping tumor in its growth and progression) and which are anti-tumoral (restrain or attack tumor). Propose a method for identifying pro- and anti-tumoral components from the inferred list of interactions. 	
-5.  Represent the two components as cell-cell interaction networks. What is the distribution of interaction scores for pro- and anti-tumoral interactions? What can we conclude from the scores?
+1.  Load the single-cell dataset and give an overview of the data: How many tumor samples, cells, and genes does it contain? What information is available in the metadata? Which processing steps have already been performed?
+2.  First, select only cells from tumor tissue (Class==Tumor). Give a sense of the cell type annotations: Which major cell types and subtypes were identified? What hypotheses do Lee et al. make in the original study about the influence of these cell types on tumor?
+3.  Apply a CCI inference method to each sample. We recommend using CellChat (R package) ([github](https://github.com/jinworks/CellChat), [tutorial](https://htmlpreview.github.io/?https://github.com/jinworks/CellChat/blob/master/tutorial/CellChat-vignette.html), [paper](https://www.nature.com/articles/s41596-024-01045-4)), but you may use another inference method of your choice. Note, however, that you may need a functional classification of the interactions (e.g., by signalling pathway), which is not available in every method.
+What information does the output provide? 
+4.  We want to understand which cell types and interactions are pro-tumoral (helping the tumor grow and progress) and which are anti-tumoral (restraining or attacking the tumor). Propose a method for identifying pro- and anti-tumoral components from the inferred list of interactions. You may use the original study, the scientific litterature on particular signalling pathways or individual interactions and the interaction scores you've obtained with CCI inference method.	
+5.  Represent the two components as cell-cell interaction networks. What is the distribution of interaction scores for pro- and anti-tumoral interactions? What can we conclude from these scores?
 
-
-## Additional Resources
 
 
 
