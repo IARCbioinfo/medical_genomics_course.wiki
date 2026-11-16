@@ -18,10 +18,8 @@ A tumor is embedded in a **tumor microenvironment (TME)** of immune, stromal, an
 
 Tumor progression depends on the balance between these two components. Because some cell types and signals can play either role depending on the context, separating them in real data is not trivial, and it is the central question of this project.
 
-
+## Data and reference study
 In this project, you will perform systematic CCI inference and network analysis across an extensive cohort of colorectal tumor samples from the study: [Lee, HO., Hong, Y., Etlioglu, H.E. et al.](https://www.nature.com/articles/s41588-020-0636-z)
-
-## Data 
 Single-cell datasets from the study are available at osiris (/data/Training-MG/files/data/Project2_2026_CCI_analysis/single_cell_data)  
 Data source: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132465
 
