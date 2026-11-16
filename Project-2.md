@@ -10,32 +10,27 @@ Advances in single-cell RNA sequencing (scRNA-seq) and Spatial Transcriptomics (
 
 **Cell–cell interaction (CCI) networks** derived from these data provide a useful proxy for the functional organization of the cancer ecosystem. By examining which cell types interact, the strength of these interactions, and the dominant signalling pathways involved, we can infer how tumors coordinate growth, remodel their microenvironment, and evade immune responses. Structural properties of CCI networks therefore highlight critical communication routes and potential therapeutic vulnerabilities that may not be detectable through cell-intrinsic analyses alone.
 
-In this project, you will perform systematic CCI inference and network analysis across an extensive cohort of tumor sections covering six cancer types from the study published in Nature (2024): [Mo, CK., et al.](https://www.nature.com/articles/s41586-024-08087-4)
+In this project, you will perform systematic CCI inference and network analysis across an extensive cohort of colorectal tumor samples from the study: [Lee, HO., Hong, Y., Etlioglu, H.E. et al.](https://www.nature.com/articles/s41588-020-0636-z#citeas)
 
-<img width="1600" height="500" alt="image" src="https://github.com/user-attachments/assets/bb3e52a7-4ad2-4bbf-93f2-d3c41ec76908" />
+%<img width="1600" height="500" alt="image" src="https://github.com/user-attachments/assets/bb3e52a7-4ad2-4bbf-93f2-d3c41ec76908" />
 
-**Fig. 1 | Overview of snRNAseq and their cell types composition matching Visium ST data (n=48)** From [Mo, CK., et al.](https://www.nature.com/articles/s41586-024-08087-4).
+%**Fig. 1 | Overview of snRNAseq and their cell types composition matching Visium ST data (n=48)** From [Mo, CK., et al.]%(https://www.nature.com/articles/s41586-024-08087-4).
 
 
 ## Data 
-Single-cell and spatial transcriptomics datasets from the study are available at osiris (/data/Training-MG/files/data/Project3_CCI_analysis)  
-Data source: https://humantumoratlas.org/publications/hta12_2024_nature_chia-kuei-mo?tab=scrna-seq
+Single-cell datasets from the study are available at osiris (/data/Training-MG/files/data/Project2_2026_CCI_analysis/single_cell_data)  
+Data source: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132465
 
 ## Objectives
-1.  Obtain cell-cell interaction networks for spatial datasets across different tumours and multiple cancer types (at least 2). 
-2.  Perform comparative analysis of basic topological metrics of cell-cell interaction networks for different types of cancer. 
-Do the communication networks have distinct structures for different cancer types?
-3.  Compute and visualize the distribution of interaction scores for pro-tumoral vs. anti-tumoral interactions.
+1.  Compute cell-cell interactions from single cell datasets of colorectal cancer in different patients. The obtained interactions approximate a state of the tumor ecosystem. 
+2.  Identify pro- and anti-tumoral components from the inferred interactions.
+3.  Visualize the cell-cell interaction networks for pro-tumoral vs. anti-tumoral components.
 
 ## Steps
-1.	Select two (or more) cancer types from [Mo, CK., et al.](https://www.nature.com/articles/s41586-024-08087-4).
-2.	Load Visium data and corresponding scRNAseq samples (.rds Seurat objects).
-3.	Perform cell type deconvolution of the Visium slides using corresponding scRNAseq as a reference (Example in R: [Seurat spatial tutorial](https://satijalab.org/seurat/articles/spatial_vignette.html)). Perform assignment of cell types to spots in a reasonable way.  
-4.	Apply a CCI inference method on spatial Visium datasets. Obtain cell-cell interaction networks for each tumour sample. For the inference you can choose one of the two methods:
-    * CellChat (R package) ([github](https://github.com/jinworks/CellChat), [tutorial](https://htmlpreview.github.io/?https://github.com/jinworks/CellChat/blob/master/tutorial/CellChat_analysis_of_spatial_transcriptomics_data.html), [paper](https://www.nature.com/articles/s41596-024-01045-4))
-    * COMMOT (python package) ([tutorial](https://commot.readthedocs.io/en/latest/index.html), [paper](https://www.nature.com/articles/s41592-022-01728-4))
-5.	Compute network centrality metrics (from CellChat or not) of the obtained networks. Compare within cancer type and between cancer types. 
-6.	(Optional) Divide the interactions on pro-tumoral and anti-tumoral interactions based on the immune archetype study ([Combes, A.J., Samad, B. & Krummel, M.F.](https://www.nature.com/articles/s41568-023-00578-2)). Compute and visualize the distributions of interaction scores, by taking anti-tumoral interaction scores with negative sign and pro-tumoral interaction scores with positive sign.
+1.  Load the single-cell dataset. Give an overview of the data: hom many tumor samples, cells, genes it contains? which information we find in the the metadata? which processing steps were already performed?
+2.  At first, select only cells from tumor tissue ("Class"==Tumor). Give a sense of the cell type annotations, which major cell types and subtypes were identified? Which hypotheses are made in the original study of Lee et al. regarding the influence of these cell types on the tumor functioning?
+3.  Apply a CCI inference method for each sample. For the inference we recommend you to use CellChat (R package) ([github](https://github.com/jinworks/CellChat), [tutorial](https://htmlpreview.github.io/?https://github.com/jinworks/CellChat/blob/master/tutorial/CellChat_analysis_of_spatial_transcriptomics_data.html), [paper](https://www.nature.com/articles/s41596-024-01045-4)). Which information do you get from the output? 
+4.  We want to understand which cell types and interactions are pro-tumoral (helping tumor in its growth and progression) and which are anti-tumoral (restrain or attack tumor). Propose a method for identifying pro- and anti-tumoral components from the inferred list of interactions. 	
 
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/3be33282-0c59-489a-9dce-d22a91aef359" />  
 
