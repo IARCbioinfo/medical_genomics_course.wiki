@@ -4,12 +4,31 @@ In this project, you will use RNA sequencing, DNA methylation and precomputed TI
 
 ## 1. Background and rationale
 
-Tumours can vary along several biological axes even within the same diagnostic category. Archetype analysis describes this variation using extreme profiles and places each tumour relative to those profiles. MOFA provides a way to identify the major sources of variation across multiple molecular assays. You will compare what these approaches reveal with what can be learned from a representation of the tumour's histology.
+Tumours with the same diagnosis can differ in their gene expression, methylation and tissue architecture. This project asks whether a small number of extreme molecular profiles can describe some of that variation, and whether the same patterns are visible in histology.
 
-- [Hausser et al., *Nature Communications* (2019)](https://doi.org/10.1038/s41467-019-13195-1) developed a framework for fitting and interpreting archetypes in tumour gene expression.
-- [Argelaguet et al., *Molecular Systems Biology* (2018)](https://doi.org/10.15252/msb.20178124) introduced MOFA for learning and interpreting latent factors across assays.
-- [Mangiante et al., *Nature Genetics* (2023), MESOMICS](https://doi.org/10.1038/s41588-023-01321-1) studied molecular axes and specialised tumour profiles in pleural mesothelioma.
-- [Sexton-Oates et al., *Molecular Cancer* (2026), lungNENomics](https://doi.org/10.1186/s12943-026-02721-7) used molecular and slide data to study lung neuroendocrine tumours.
+### Archetypes in tumour RNA
+
+An archetype is an extreme profile in the space used for analysis. Each tumour is represented by a mixture of archetype profiles, so it can lie near one vertex or between several. Hausser et al. show how to test whether such a geometry is supported and how to use gene sets to interpret its vertices. In panels a and b, look at how the authors go from a fitted geometry to hypotheses about tumour biology. [Hausser et al., *Nature Communications* (2019)](https://doi.org/10.1038/s41467-019-13195-1)
+
+![Pooled RNA archetypes and their pathway profiles in Hausser et al.](https://raw.githubusercontent.com/wiki/IARCbioinfo/medical_genomics_course/project-4-figures/hausser-2019-figure-2.png)
+
+*Hausser et al., Fig. 2, reproduced unchanged under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
+### From multiple assays to interpretable axes
+
+MOFA learns latent factors from several assays measured on the same or overlapping patients. A factor can capture variation shared across assays or largely confined to one. The original MOFA paper shows how to assess variance explained by assay and use feature loadings to interpret a factor. In MESOMICS, we used this approach to study pleural mesothelioma and then related tumour positions in the fitted geometry to molecular pathways and pathology. Compare the factor-space plot in panel a with the patient and feature displays in panels b and c. [Argelaguet et al., *Molecular Systems Biology* (2018)](https://doi.org/10.15252/msb.20178124) · [Mangiante et al., *Nature Genetics* (2023)](https://doi.org/10.1038/s41588-023-01321-1)
+
+![Factor-space fit, patient positions and biological profiles in the MESOMICS study](https://raw.githubusercontent.com/wiki/IARCbioinfo/medical_genomics_course/project-4-figures/mangiante-2023-figure-2.png)
+
+*Mangiante et al., Fig. 2, reproduced unchanged under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
+### Linking molecular structure to histology
+
+In lungNENomics, we combined molecular profiling with whole-slide image analysis to study lung neuroendocrine tumours. Panel a shows a projection of a fitted tetrahedron onto two MOFA factors. Notice how the choice of projection affects what you can see. Panel g asks a different question about how much expression variation is captured by a classification. In this project, you will use precomputed [TITAN embeddings](https://doi.org/10.1038/s41591-025-03982-3), numerical representations of whole-slide images, to make your own comparisons with the molecular data. [Sexton-Oates et al., *Molecular Cancer* (2026)](https://doi.org/10.1186/s12943-026-02721-7)
+
+![LungNENomics molecular archetypes and comparisons with clinical and molecular features](https://raw.githubusercontent.com/wiki/IARCbioinfo/medical_genomics_course/project-4-figures/sexton-oates-2026-figure-1.png)
+
+*Sexton-Oates et al., Fig. 1, reproduced unchanged for non-commercial teaching under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).*
 
 ## 2. Data
 
@@ -37,4 +56,4 @@ Work with pooled **TCGA-LGG and TCGA-GBM** for glioma, **TCGA-COAD** for colon a
 - How well do the patterns you discover account for the glioma classifications?
 - Which conclusions hold up when you change the patients or analytical choices?
 
-Bring annotated code and a short presentation that explains your choices, shows the evidence for your conclusions and discusses the main limitations.
+Before fitting, agree as a group on the main comparison and how you will judge it. Use the papers to justify your choices of preprocessing, axes, geometry and validation. In your presentation, include a cohort summary, plots that show individual patients and the fitted geometry where supported, and a quantitative comparison on clearly defined patients. Explain how you distinguished exploratory findings from results you could evaluate independently. Share your annotated code so another group could reproduce the analysis.
