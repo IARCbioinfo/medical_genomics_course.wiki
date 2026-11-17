@@ -40,7 +40,7 @@ The **code** used to perform the analyses will be annotated and given to the sup
 Projects are the following:
 - [Project 1: Exploring cancer phenotypes](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-1)
 - [Project 2: Analyse the topology of cell-cell interaction networks](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-2)
-- [Project 3: Analyse spatial proteomic data](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-3)
+- [Project 3: Resolving spatial organization, from local neighborhoods to functional domains](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-3)
 - [Project 4: Multimodal analysis of molecular data and encoded medical image data](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Project-4)
 
 
