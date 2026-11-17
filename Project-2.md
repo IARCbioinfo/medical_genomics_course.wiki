@@ -16,7 +16,8 @@ A tumor is embedded in a **tumor microenvironment (TME)** of immune, stromal, an
 - **Pro-tumoral components** promote and protect the tumor: for example, cancer-associated fibroblasts and tumor-associated macrophages that support tumor growth and remodel the tissue, or immune checkpoint interactions (such as PD-L1–PD-1) that suppress the immune attack.
 - **Anti-tumoral components** fight the tumor: for example, cytotoxic T cells and NK cells that kill malignant cells, or chemokine signals (such as CXCL9/10–CXCR3) that recruit these cells into the tumor.
 
-Example of this concept in a study of  oesophageal adenocarcinoma: [Lonie J, Barbour A, Dolcetti R](https://www.cancertreatmentreviews.com/action/showPdf?pii=S0305-7372%2821%2900067-0)
+Example of this concept in a study of  oesophageal adenocarcinoma: [Lonie J, Barbour A, Dolcetti R](https://www.cancertreatmentreviews.com/action/showPdf?pii=S0305-7372%2821%2900067-0)  
+
 Tumor progression depends on the balance between these two components. Because some cell types and signals can play either role depending on the context, separating them in real data is not trivial, and it is the central question of this project.
 
 ## Data and reference study
