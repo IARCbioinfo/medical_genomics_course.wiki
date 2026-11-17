@@ -6,9 +6,9 @@ This project asks whether tumors are mostly made of generalist or specialist can
 ## Background
 
 ### Tumors face trade-offs between tasks
-To grow and survive, tumors carry out several tasks, such as cell division, producing energy and biomass, making lipids, dealing with the immune system, and invading surrounding tissue. A cell can't be best at all of these at once. For example, the gene programs that make a cell divide fast are not the ones that make it good at invading. Hausser et al. (2019) showed that this trade-off shapes tumor gene expression. When tumors are plotted by their expression profiles, they fill a simple shape (a triangle, a tetrahedron, and so on). Each corner of the shape is an **archetype**: the expression profile of a tumor that is best at one task. Each archetype is labeled with its task by finding the gene sets that are most strongly expressed in tumors near that corner.
+To grow and survive, tumors carry out several tasks, such as cell division, producing energy and biomass, making lipids, dealing with the immune system, and invading surrounding tissue. A cell cannot be best at all of these at once. For example, the gene programs that make a cell divide fast are not the ones that make it good at invading. Hausser et al. (2019) showed that this trade-off shapes tumor gene expression. When tumors are plotted by their expression profiles, they fill a simple shape (a triangle, a tetrahedron, and so on). Each corner of the shape is an **archetype**: the expression profile of a tumor that is best at one task. Each archetype is labeled with its task by finding the gene sets that are most strongly expressed in tumors near that corner.
 
-<img width="1000" height="1000" alt="image" src="https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41568-020-0241-6/MediaObjects/41568_2020_241_Fig1_HTML.png" />
+<img width="1000" height="900" alt="image" src="https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41568-020-0241-6/MediaObjects/41568_2020_241_Fig1_HTML.png" />
 
 **Fig. 1 | Evolutionary trade-offs constrain optimal traits (gene expression, morphology) to the geometry of polyhedra.** From [Hausser and Alon Nat Rev Can 2020](https://www.nature.com/articles/s41568-020-0241-6).
 
@@ -19,7 +19,7 @@ Ecology uses the same idea. A specialist species is very well suited to one habi
 - A **specialist** cancer cell is close to one archetype. It strongly expresses the genes for one task (for example cell division) and expresses the genes for the other tasks weakly.
 - A **generalist** cancer cell sits near the center of the shape. It expresses several task programs at moderate levels and trades peak performance at any one task for doing several reasonably well.
 
-Always say which level you are describing: a cell, a Visium spot or a whole tumor. A Visium spot (about 55 µm across) averages several cells. A spot made of neighboring cells that each specialize in a different task can therefore look generalist even if none of its cells are generalists. Comparing single-cell data with spatial data from the same tumors is how you tell these two situations apart.
+The spatial scale of observations--the cell, a Visium spot, or a whole tumor--is critical for the interpretation and the identification of task specialization. A Visium spot (about 55 µm across) averages several cells. A spot made of neighboring cells that each specialize in a different task can therefore look generalist even if none of its cells are generalists. Comparing single-cell data with spatial data from the same tumors is how you tell these two situations apart.
 
 ### Archetype scores
 An **archetype score** measures how strongly a cell or spot expresses the gene program of one archetype. Each archetype has a list of genes (the genes in the gene sets enriched near that archetype). Score each cell or spot for each list with a gene-set scoring method, for example the mean z-score of the genes in the list, or Seurat's `AddModuleScore`. Then scale each score to the range 0 to 1 so that archetypes can be compared. The result is one score per archetype for every cell or spot:
@@ -34,7 +34,7 @@ In this project you will compute archetype scores across a large cohort of tumor
 
 ## Data
 - **Single-cell and spatial transcriptomics** from Mo et al. are on osiris in `/data/Training-MG/files/data/HTAN`. The single-cell data (`single cell/`) are mostly single-nucleus RNA-seq (snRNA-seq). In this project, "cell" also refers to a nucleus. Visium data are in `spatial/breast/` and `spatial/liver/`. The metadata file is `spatial/metadata.tsv`. Data source: https://humantumoratlas.org/publications/hta12_2024_nature_chia-kuei-mo?tab=scrna-seq
-- **Archetype gene sets** are on osiris in `/data/Training-MG/files/data/Project1/HausserEtAl2019_SI1_41467_2019_13195_MOESM4_ESM.xlsx`. This is Supplementary Data 1 from Hausser J, Szekely P, Bar N, et al. *Tumor diversity and the trade-off between universal cancer tasks.* Nat Commun 10, 5423 (2019). https://doi.org/10.1038/s41467-019-13195-1
+- **Archetype gene sets** describing which gene sets are highly expressed in which archetype are on osiris in `/data/Training-MG/files/data/Project1/HausserEtAl2019_SI1_41467_2019_13195_MOESM4_ESM.xlsx`. This is Supplementary Data 1 from Hausser J, Szekely P, Bar N, et al. *Tumor diversity and the trade-off between universal cancer tasks.* Nat Commun 10, 5423 (2019). https://doi.org/10.1038/s41467-019-13195-1
 
 ## Objectives
 1. Compute archetype scores for single-cell and spatial data.
