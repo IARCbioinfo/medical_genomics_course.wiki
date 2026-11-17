@@ -1,66 +1,40 @@
-# **Project 4: Exploring morpho-molecular classification of Lung Neuroendocrine Tumours (LNETs)**
+# Project 4: Comparing molecular and image-derived tumour archetypes
 
-## 1. Overview
+In this project, you will use RNA sequencing, DNA methylation and precomputed TITAN embeddings from whole-slide images to study tumour heterogeneity in **glioma, colon adenocarcinoma and pancreatic ductal adenocarcinoma**. You will look for archetypes in the molecular and image data, interpret what they represent, and test how much of the molecular variation can be recovered from the images. Use the papers below to design and justify your analyses.
 
-This research project extends the [LUAD practical](https://github.com/IARCbioinfo/medical_genomics_course/wiki/Practical-2) on **AI foundation models in computational pathology** to a rarer and biologically distinct disease: **lung neuroendocrine tumours (LNETs)**, also called **lung carcinoids**.
+## 1. Background and rationale
 
-In this project you will reuse similar approaches — unsupervised exploration and supervised prediction from **whole-slide images (WSI)** using **TRIDENT** and **foundation model embeddings** — to investigate the morphological and molecular heterogeneity of lung carcinoids.  
+Tumours can vary along several biological axes even within the same diagnostic category. Archetype analysis describes this variation using extreme profiles and places each tumour relative to those profiles. MOFA provides a way to identify the major sources of variation across multiple molecular assays. You will compare what these approaches reveal with what can be learned from a representation of the tumour's histology.
 
-## 2. Background and rationale
+- [Hausser et al., *Nature Communications* (2019)](https://doi.org/10.1038/s41467-019-13195-1) developed a framework for fitting and interpreting archetypes in tumour gene expression.
+- [Argelaguet et al., *Molecular Systems Biology* (2018)](https://doi.org/10.15252/msb.20178124) introduced MOFA for learning and interpreting latent factors across assays.
+- [Mangiante et al., *Nature Genetics* (2023), MESOMICS](https://doi.org/10.1038/s41588-023-01321-1) studied molecular axes and specialised tumour profiles in pleural mesothelioma.
+- [Sexton-Oates et al., *Molecular Cancer* (2026), lungNENomics](https://doi.org/10.1186/s12943-026-02721-7) used molecular and slide data to study lung neuroendocrine tumours.
 
-Lung neuroendocrine tumours (LNETs) are **rare malignancies**, representing roughly **2–3 % of all lung cancers**.  
-They include **typical carcinoids (TC)** and **atypical carcinoids (AC)** — both *well-differentiated* neuroendocrine tumours — as opposed to **small-cell** and **large-cell neuroendocrine carcinomas (SCLC, LCNEC)**, which are *poorly differentiated* and much more aggressive.
+## 2. Data
 
-LNETs typically occur in **non-smokers or light smokers** and are **increasing in incidence**, partly due to improved detection and diagnostic awareness.  Clinically, they often present with **non-specific or hormone-related symptoms** (e.g. cough, recurrent infections, carcinoid syndrome), leading to **delayed diagnosis**.  While many patients have excellent long-term survival, **a subset experience recurrence or metastasis years after surgery**, making **risk stratification and long-term follow-up challenging**.  
+Use the course files on **Osiris** under `/data/Training-MG/files/data/Project4_AA_on_WSI/data/`.
 
-Despite their relatively indolent appearance, it remains **difficult to predict which patients will relapse**, as the current histopathological classification based on **mitotic count and necrosis** only partially captures tumour aggressiveness.
+| Input | File or directory |
+| --- | --- |
+| RNA expression | `EBPlusPlusAdjustPANCAN_IlluminaHiSeq_RNASeqV2.geneExp.tsv` |
+| 450K DNA methylation | `jhu-usc.edu_PANCAN_HumanMethylation450.betaValue_whitelisted.tsv` |
+| Clinical and sample annotations | `clinical_PANCAN_patient_with_followup.tsv` and `merged_sample_quality_annotations.tsv` |
+| Precomputed TITAN embeddings | `titan_embeddings/` |
 
-### From morphology to molecular taxonomy
-
-The molecular landscape of LNETs was first comprehensibely characterized by **Alcala N. *et al.*, *Nature Communications* 2019**, [*Integrative and comparative genomic analyses identify molecular subtypes of lung carcinoids*](https://www.nature.com/articles/s41467-019-11276-9).   This landmark study identified three reproducible molecular subtypes — **A1, A2, and B** — associated with distinct genomic alterations, methylation patterns, and clinical behaviours. These molecular groups provided the foundation for a **molecular taxonomy** more predictive of biology and outcome than the classical WHO categories.
-
-Building upon this, our team revisited LNET classification in subsequent multi-omics and AI studies:
-
-- **Mathian E. *et al.*, *ESMO Open* 2024** [*Assessment of the current and emerging criteria for the histopathological classification of lung neuroendocrine tumours*](https://www.esmoopen.com/article/S2059-7029(24)01360-7/fulltext)  
-  → Demonstrated the limitations of current morphological criteria (mitotic count, necrosis) and the **low reproducibility** among expert pathologists. Deep-learning models trained directly on H&E slides also **failed to accurately separate typical from atypical carcinoids**, confirming the inherent difficulty of this boundary.
-
-- **Sexton-Oates A. *et al.*, *medRxiv* 2025** [*A clinically relevant morpho-molecular classification of lung neuroendocrine tumours*](https://www.medrxiv.org/content/10.1101/2025.07.18.25331556v1)  
-  → Better described the molecular groups and the supra-carinoids in particular, and showed that, although morphology poorly captures the TC–AC distinction, **deep-learning representations correlate strongly with the molecular groups A1, A2, B**.
-
-Together, these studies suggest that **morphological signals predictive of molecular identity exist**, but lie beyond the current human visual diagnosis criteria. With the emergence of large-scale **foundation models**, it is now possible to test whether **general-purpose pathology representations** can capture these deeper morpho-molecular axes.
+Work with pooled **TCGA-LGG and TCGA-GBM** for glioma, **TCGA-COAD** for colon adenocarcinoma and **TCGA-PAAD** for pancreatic ductal adenocarcinoma. Match the assays and slides by patient and explain which patients are included in each comparison. For glioma, the instructor will provide historical diagnoses, reconstructed WHO CNS5 labels and selected mutation annotations for interpreting the fitted maps. Decide how you will analyse the data before opening those annotations.
 
 ## 3. Objectives
 
-The project’s main goal is to **re-evaluate lung carcinoids through the lens of foundation model embeddings** and determine whether new AI representations can better reveal molecular and prognostic structure. The core objectives are:
-
-1. **Data exploration**
-   - Use the **provided TRIDENT embeddings** (pre-computed from WSI tiles to save computation time) to perform unsupervised analysis (e.g., UMAP, PCA).  
-   - Examine whether the resulting structure reflects:
-     - histological type (TC vs AC),
-     - molecular groups (A1, A2, B),
-     - recurrence-free survival (RFS).
-     - other important biological or molecular features (see point 3 below)
-
-2. **Predictive modelling**
-   - Train and evaluate simple classifiers to predict:
-     - **Histological type** (TC vs AC)  
-     - **Molecular subtype** (A1, A2, B)  
-     - **Recurrence-free survival group** (high vs low RFS)  
-   - Compare performance with the metrics reported in **Figure 3b–c** of the *medRxiv* preprint (Barlow-Twins and RoFormer-MIL).
-
-3. **Exploratory extensions**
-   - Investigate whether embeddings can predict additional features such as:
-     - **Immune archetypes**  
-     - **MEN1 mutation status**  
-     - **TERT expression level**  
-     - **supra-carcinoids** 
-     - ...
+1. **Build molecular reference maps.** Compare RNA alone with an RNA and methylation analysis using MOFA. Use the papers to decide which axes to examine, how to test candidate geometries and how to interpret the patterns you find.
+2. **Compare molecular and image data.** Use the TITAN embeddings to explore the structure of the same patients and assess how well the images recover molecular variation. Choose comparisons and an evaluation design suited to each cohort's sample size.
+3. **Interpret the results.** Relate the molecular profiles to biological pathways and available annotations. In glioma, ask how the patterns relate to the historical and modern classifications.
 
 ## 4. Open questions
 
-You should be able to answer some of these questions, at least partially at the end of the project:
-- Do modern **foundation model embeddings** (e.g. from CONCH) provide higher separability or generalisation than previous self-supervised approaches?  
-- Why can AI models recover **molecular** but not **histological** distinctions in carcinoids?  
-- Are **supra-carcinoids** morphologically similar or distinct entities?  
-- Can morphological representations reveal **prognostic sub-groups** within the same molecular class?  
-- What implications would such findings have for **patient follow-up and relapse surveillance**?
+- When does adding DNA methylation change the molecular picture?
+- Which patterns are shared between molecular and image data? Which depend on the data source?
+- How well do the patterns you discover account for the glioma classifications?
+- Which conclusions hold up when you change the patients or analytical choices?
+
+Bring annotated code and a short presentation that explains your choices, shows the evidence for your conclusions and discusses the main limitations.
