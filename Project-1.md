@@ -14,7 +14,7 @@ In this project, you will perform archetype scoring across an extensive cohort o
 
 
 ## Data 
-Single-cell and spatial transcriptomics datasets from the study are available at osiris (/data/Training-MG/files/data/Project2)  
+Single-cell and spatial transcriptomics datasets from the study are available at osiris (/data/Training-MG/files/data/HTAN)  
 Data source: https://humantumoratlas.org/publications/hta12_2024_nature_chia-kuei-mo?tab=scrna-seq
 
 ## Objectives
