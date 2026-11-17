@@ -8,6 +8,11 @@ This project asks whether tumors are mostly made of generalist or specialist can
 ### Tumors face trade-offs between tasks
 To grow and survive, tumors carry out several tasks, such as cell division, producing energy and biomass, making lipids, dealing with the immune system, and invading surrounding tissue. A cell can't be best at all of these at once. For example, the gene programs that make a cell divide fast are not the ones that make it good at invading. Hausser et al. (2019) showed that this trade-off shapes tumor gene expression. When tumors are plotted by their expression profiles, they fill a simple shape (a triangle, a tetrahedron, and so on). Each corner of the shape is an **archetype**: the expression profile of a tumor that is best at one task. Each archetype is labeled with its task by finding the gene sets that are most strongly expressed in tumors near that corner.
 
+<img width="1000" height="1000" alt="image" src="https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41568-020-0241-6/MediaObjects/41568_2020_241_Fig1_HTML.png" />
+
+**Fig. 1 | Evolutionary trade-offs constrain optimal traits (gene expression, morphology) to the geometry of polyhedra.** From [Hausser and Alon Nat Rev Can 2020](https://www.nature.com/articles/s41568-020-0241-6).
+
+
 ### Generalist and specialist cells
 Ecology uses the same idea. A specialist species is very well suited to one habitat. A generalist does reasonably well in several habitats.
 
@@ -25,7 +30,7 @@ In this project you will compute archetype scores across a large cohort of tumor
 
 <img width="1600" height="500" alt="image" src="https://github.com/user-attachments/assets/bb3e52a7-4ad2-4bbf-93f2-d3c41ec76908" />
 
-**Fig. 1 | Overview of the snRNA-seq data and their cell type composition, matched to the Visium spatial transcriptomics data (n=48).** From [Mo, CK., et al.](https://www.nature.com/articles/s41586-024-08087-4).
+**Fig. 2 | Overview of the snRNA-seq data and their cell type composition, matched to the Visium spatial transcriptomics data (n=48).** From [Mo, CK., et al.](https://www.nature.com/articles/s41586-024-08087-4).
 
 ## Data
 - **Single-cell and spatial transcriptomics** from Mo et al. are on osiris in `/data/Training-MG/files/data/HTAN`. The single-cell data (`single cell/`) are mostly single-nucleus RNA-seq (snRNA-seq). In this project, "cell" also refers to a nucleus. Visium data are in `spatial/breast/` and `spatial/liver/`. The metadata file is `spatial/metadata.tsv`. Data source: https://humantumoratlas.org/publications/hta12_2024_nature_chia-kuei-mo?tab=scrna-seq
