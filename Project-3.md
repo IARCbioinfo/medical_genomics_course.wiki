@@ -42,6 +42,6 @@ Part 2: Ovarian cancer CosMx dataset (spatial transcriptomics)
 - Load the dataset.
 - Apply the kNN neighborhood approach of Schürch et al.
 - Install CellCharter (https://github.com/CSOgroup/cellcharter).
-- Run CellCharter and explain the role of the n_layers parameter.
+- Run CellCharter (see tutorial [here](https://cellcharter.readthedocs.io/en/latest/notebooks/cosmx_human_nsclc.html)) and explain the role of the n_layers parameter.
 - Compare the kNN neighborhoods with the CellCharter domains.
 - Identify the genes that drive the differences between the two.
