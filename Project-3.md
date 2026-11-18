@@ -33,7 +33,7 @@ Compare the two approaches (kNN neighborhoods vs. CellCharter domains) and expla
 ## 5. Steps
 Part 1: Breast cancer IMC dataset (spatial proteomics)
 Load the dataset.
-- Apply the kNN neighborhood approach of Schürch et al., Cell, 2020.
+- Apply the kNN neighborhood approach of [Schürch et al. Cell 2020](https://github.com/nolanlab/NeighborhoodCoordination).
 - Propose and apply a strategy to select the number of nearest neighbors (k) and the number of clusters.
 - Propose and apply a method to compute enrichment scores for each cell type in each neighborhood.
 - Propose at least three additional analyses that would strengthen the biological interpretation of the neighborhoods.
