@@ -18,8 +18,8 @@ Technology: IMC, 37 protein markers
 
 Dataset 2: High-grade serous ovarian cancer, CosMx SMI (spatial transcriptomics)
 Source: Yeh et al., Nature Immunology, 2024 (Jerby lab, Stanford)
-Cohort: 94 patients; the Discovery dataset has 960 genes and about 490,000 cells from 94 tumors
-Technology: CosMx SMI, subcellular resolution
+Cohort: 94 patients; the Discovery dataset has 960 genes and about 490,000 cells from 94 tumors (use the Discovery set)
+Technology: CosMx SMI, subcellular resolution, available as Seurat object on ZENODO
 
 Biological context: immune-infiltrated vs. immune-excluded tumors
 
